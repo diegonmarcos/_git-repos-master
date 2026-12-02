@@ -1,14 +1,21 @@
 name: commit-heatmap-1973
 # README.html commit activity: real per-day history, 7x52 heatmap (#1973). Full checkout (fetch-depth 0) so the test cross-checks
 # commit-days.json against git's own history; the test carries its own mutations (each must go red).
+# #2041: the Repos explorer ends with the CONSOLIDATED heatmap (every registry repo summed per day). Job `refresh` (daily, on dispatch and when the
+# pipeline changes) re-reads the full history of every public registry repo from the GitHub REST API (fetch-commit-days.js; deploy-only commits
+# excluded; private repos are never fetched here: their counts stay out of this public repo), re-renders A0_repos-tree/dist (repos-explorer.html,
+# commit-days-all.json), runs the testers and commits the data to main only when they pass.
 on:
   push:
-    paths: ['0_registry/commit-days.js', '0_registry/fetch-commit-days.js', '0_registry/render-repo-readmes.js', 'A2_repo-readmes/**', '9_others/test/test-commit-heatmap-1973.sh', '.github/workflows/commit-heatmap-1973.yml']
+    paths: ['0_registry/commit-days.js', '0_registry/fetch-commit-days.js', '0_registry/render-repo-readmes.js', '0_registry/render-repos-explorer.js', 'A2_repo-readmes/**', 'A0_repos-tree/src/repos-explorer.html.tmpl', 'A0_repos-tree/dist/repos-explorer.*', 'A0_repos-tree/dist/commit-days-all.json', '9_others/test/test-commit-heatmap-1973.sh', '9_others/test/test-commit-heatmap-all-2041.sh', '.github/workflows/commit-heatmap-1973.yml']
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   test:
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -18,3 +25,37 @@ jobs:
         run: bash 9_others/test/test-commit-heatmap-1973.sh
       - name: readme section tests
         run: bash 9_others/test/test-readme-sections-1961.sh
+      - name: consolidated heatmap test (#2041, + mutations)
+        run: bash 9_others/test/test-commit-heatmap-all-2041.sh
+  refresh:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'push' || !contains(github.event.head_commit.message, '[commit-days refresh]'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: commit-days-refresh
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: fetch the full history of every public registry repo (GitHub REST)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node 0_registry/fetch-commit-days.js
+      - name: render the Repos explorer + consolidated data
+        run: node 0_registry/render-repos-explorer.js
+      - name: testers on the refreshed data
+        run: |
+          bash 9_others/test/test-commit-heatmap-1973.sh
+          bash 9_others/test/test-commit-heatmap-all-2041.sh
+      - name: commit the refreshed data to main
+        run: |
+          F="A2_repo-readmes/src/commit-days.json A0_repos-tree/dist/commit-days-all.json A0_repos-tree/dist/repos-explorer.html A0_repos-tree/dist/repos-explorer.json"
+          if git diff --quiet -- $F; then echo "no change"; exit 0; fi
+          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- $F
+          git commit -q -m "commit-days: refreshed full-history counts + consolidated Repos heatmap (#2041) [commit-days refresh]"
+          for i in 1 2 3; do git pull -q --no-rebase --no-edit origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 10)); done
+          exit 1

@@ -2,7 +2,8 @@
 // fetch-commit-days.js (#1973): the full commit history of every repo of the registry from the GitHub REST API (never a shallow clone),
 // reduced to commits per UTC day (author date): A2_repo-readmes/src/commit-days.json (public repos; master is public) and, for private repos,
 // the file named by $COMMIT_DAYS_PRIV (outside master; deploy-readmes.sh passes a scratch dir). Needs an authenticated `gh`. Any repo that fails
-// is recorded as {error} and rendered as an explicit error, never as a number. Folder targets use commits?path=.
+// is recorded as {error} and rendered as an explicit error, never as a number. Folder targets use commits?path=. Archived repos (z-archived*) are fetched
+// too (#2041, for the consolidated Repos heatmap); an archived failure is recorded as {error} without failing the run.
 //   node 0_registry/fetch-commit-days.js            public repos -> src/commit-days.json
 //   COMMIT_DAYS_PRIV=/x/y.json node ... --private   private repos -> that file
 'use strict';
@@ -14,6 +15,9 @@ if (!OUTF) { console.error('--private needs COMMIT_DAYS_PRIV=<file outside the r
 const OWNER = R.owner;
 const targets = [];
 for (const r of R.live) { if ((r.visibility === 'private') !== priv) continue; targets.push({ key: r.github, repo: r.github }); }
+// #2041: the archived repos of the registry too (the consolidated Repos heatmap sums every registry repo); their failures are recorded, not fatal
+const M = require('./registry-model.js');
+for (const r of M.expand(M.load()).repos) { if (!/^z-archived/.test(r.github) || (r.visibility === 'private') !== priv) continue; targets.push({ key: r.github, repo: r.github, archived: true }); }
 for (const t of R.folderTargets()) { const r = R.live.find(o => o.github === t.repo); if (r && (r.visibility === 'private') === priv) targets.push({ key: `${t.repo}~${t.path}`, repo: t.repo, sub: t.path }); }
 const gh = (args) => new Promise((res, rej) => cp.execFile('gh', args, { encoding: 'utf8', maxBuffer: 512e6, env: { ...process.env, GH_PAGER: '' } }, (e, o, se) => e ? rej(new Error((se || e.message).split('\n')[0].slice(0, 200))) : res(o)));
 async function one(t) {
@@ -27,7 +31,7 @@ async function one(t) {
 }
 (async () => {
   const out = {}, q = [...targets]; let bad = 0;
-  await Promise.all(Array.from({ length: 4 }, async () => { for (let t; (t = q.shift());) { out[t.key] = await one(t); if (out[t.key].error) { bad++; console.error(`FAIL ${t.key}: ${out[t.key].error}`); } } }));
+  await Promise.all(Array.from({ length: 4 }, async () => { for (let t; (t = q.shift());) { out[t.key] = await one(t); if (out[t.key].error) { if (!t.archived) bad++; console.error(`FAIL ${t.key}: ${out[t.key].error}`); } } }));
   const sorted = Object.fromEntries(Object.keys(out).sort().map(k => [k, out[k]]));
   fs.mkdirSync(path.dirname(OUTF), { recursive: true });
   fs.writeFileSync(OUTF, JSON.stringify({ _schema: 'commit-days/1', source: 'GitHub REST /repos/{owner}/{repo}/commits (full history, author date, UTC day; merges included; README deploy commits excluded)', fetched: new Date().toISOString().slice(0, 19) + 'Z', repos: sorted }) + '\n');

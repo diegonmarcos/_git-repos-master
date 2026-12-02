@@ -55,6 +55,16 @@ svg#cv{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 .n text{fill:var(--text);font-size:11px;pointer-events:none}.n text.c{fill:var(--dim);font-size:9px}
 .e{fill:none;stroke:var(--dim);stroke-width:1.1;opacity:.55}
 .empty{padding:24px;color:var(--dim)}
+/* #2041 consolidated commit activity (bottom of the page): the README.html heatmap look (A2_repo-readmes/src/style.css), scoped to #act */
+#act{flex:none;max-height:46vh;overflow:auto;border-top:1px solid var(--line);background:var(--bg);padding:0 10px 8px}
+#act>details>summary{cursor:pointer;padding:7px 0;font-weight:600;font-size:14px;position:sticky;top:0;background:var(--bg);z-index:1}
+#act>details>summary span{font-weight:400;color:var(--dim);font-size:12px;margin-left:6px}
+#act svg.g{display:block;max-width:100%;height:auto;font:10px ui-monospace,Menlo,Consolas,monospace;margin-top:6px}#act svg.g text{fill:var(--text)}#act svg.g .v{fill:var(--dim)}
+/*HMCSS*/#act svg.g.hm rect.h0{stroke:var(--line);stroke-width:.5}
+#act .stats{display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--dim);margin:8px 0}#act .stats b{color:var(--text);font-weight:500}
+#act .note{color:var(--dim);font-size:11px;margin:6px 0}#act p.err{color:#ff7b72;border:1px solid #ff7b72;padding:6px 10px;border-radius:6px}
+#act .cov{font-size:12px;color:var(--dim);margin:6px 0}#act .cov b{color:var(--text);font-weight:600}#act .cov .in{color:var(--pub)}#act .cov .out{color:var(--warn)}
+#act .cov ul{margin:3px 0 6px;padding-left:18px}#act .cov li{margin:1px 0}
 </style></head><body>
 <header>
 <div class="top"><h1>Repos</h1>
@@ -65,6 +75,10 @@ svg#cv{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 </header>
 <main><div id="view"></div><aside id="detail"></aside></main>
 <div class="lg" id="lg" aria-label="icon legend"></div>
+<section id="act" aria-label="commit activity, all repos"><details open><summary>Commit activity, all repos<span id="actsum"></span></summary>
+<div class="frow" id="rowa"><span class="lb">area</span><span class="chips" id="fa"></span></div>
+<div class="frow" id="rowp"><span class="lb">project</span><span class="chips" id="fp"></span></div>
+<div id="acthm"></div><div class="cov" id="actcov"></div></details></section>
 <script>
 var J=/*DATA*/null,R=J.rows,BY={};R.forEach(function(r){BY[r.name]=r});
 var $=function(i){return document.getElementById(i)},esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
@@ -124,6 +138,7 @@ function draw(){document.querySelectorAll("[data-m]").forEach(function(b){b.clas
  $("count").textContent=vis().length+" of "+R.length+" repos · "+COLS.length+" fields";detail();if(st.mode==="canvas")fit(false)}
 function fit(force){var s=$("cv");if(!s)return;var vp=$("vp"),b=vp.getBBox(),w=s.clientWidth,h=s.clientHeight;if(force||!st.fitted){cv.k=Math.min(1,Math.max(.45,(w-40)/(b.width||1)));cv.x=20;cv.y=20;st.fitted=1}vp.setAttribute("transform","translate("+cv.x+","+cv.y+") scale("+cv.k+")")}
 document.addEventListener("click",function(ev){var t=ev.target,b;
+ if(t.closest("#act")){if((b=t.closest("[data-ak]"))){AS[b.dataset.ak]=b.dataset.av;if(b.dataset.ak==="a")AS.p="";actDraw()}return}
  if((b=t.closest("[data-m]"))){st.mode=b.dataset.m;st.fitted=0;draw();return}
  if((b=t.closest("[data-k]"))){st[b.dataset.k]=b.dataset.v;draw();return}
  if((b=t.closest("[data-z]"))){var z=+b.dataset.z;if(!z)fit(true);else{cv.k=Math.max(.1,Math.min(4,cv.k*z));$("vp").setAttribute("transform","translate("+cv.x+","+cv.y+") scale("+cv.k+")")}return}
@@ -139,4 +154,28 @@ document.addEventListener("pointerup",function(){drag=null});
 document.addEventListener("wheel",function(e){if(st.mode==="canvas"&&e.target.closest("#cv")){e.preventDefault();cv.k=Math.max(.1,Math.min(4,cv.k*(e.deltaY<0?1.1:.9)));$("vp").setAttribute("transform","translate("+cv.x+","+cv.y+") scale("+cv.k+")")}},{passive:false});
 $("lg").innerHTML='<b>Icons</b>'+[["pvt","pub"],["lfs","code"],["html","nohtml"],["hub","nohub"]].map(function(p){return'<span class="p">'+ic(p[0])+SV[p[0]][0]+" / "+ic(p[1])+SV[p[1]][0]+"</span>"}).join("")+'<span>HTML = README.html or Pages in the registry; Hub = hub node or has child repos</span>';
 draw();
+// #2041 consolidated commit activity: CA = A0_repos-tree/dist/commit-days-all.json (every registry repo, included or excluded with the reason),
+// CD = the README renderer (0_registry/commit-days.js summarize + heatmap, inlined from its own source). Chips: All / area / project (registry hierarchy).
+var CA=/*ACT*/null/*/ACT*/,CD=/*CDJS*/null/*/CDJS*/,AS={a:"",p:""};
+/*ACTJS*/
+function actSum(ca,a,p){var rs=ca.repos.filter(function(r){return(!a||r.area_code===a)&&(!p||r.project_code===p)}),inc=[],exc=[],days={},tot=0;
+ rs.forEach(function(r){if(!r.included){exc.push(r);return}inc.push(r);Object.keys(r.days).forEach(function(d){days[d]=(days[d]||0)+r.days[d];tot+=r.days[d]})});
+ var sd={};Object.keys(days).sort().forEach(function(d){sd[d]=days[d]});return{repos:rs,inc:inc,exc:exc,days:sd,total:tot}}
+function actCov(x,ca){var by={};x.exc.forEach(function(r){(by[r.reason]=by[r.reason]||[]).push(r.name)});
+ var h='<div><b class="in">Included '+x.inc.length+'</b> of '+x.repos.length+' repos ('+x.total+' commits)'+(x.exc.length?' · <b class="out">missing '+x.exc.length+'</b> (not in the sum):':' · none missing')+'</div>';
+ Object.keys(by).sort().forEach(function(k){h+='<div>'+esc(k)+' ('+by[k].length+'):</div><ul><li>'+by[k].map(esc).join('</li><li>')+'</li></ul>'});
+ h+='<div>Included repos: '+x.inc.slice().sort(function(m,n){return n.total-m.total||(m.name<n.name?-1:1)}).map(function(r){return esc(r.name)+' <b>'+r.total+'</b>'}).join(', ')+'</div>';
+ if(ca.folders_skipped&&ca.folders_skipped.length)h+='<div>Not added again: '+ca.folders_skipped.map(function(f){return esc(f.key)+' ('+esc(f.reason)+')'}).join('; ')+'</div>';
+ return h+'<div>Source: '+esc(ca.source)+', fetched '+esc(ca.fetched)+'.</div>'}
+/*/ACTJS*/
+function actChips(id,key,list){var h='<button class="fchip'+(AS[key]===""?" on":"")+'" data-ak="'+key+'" data-av="">All</button>';list.forEach(function(v){h+='<button class="fchip'+(AS[key]===v[0]?" on":"")+'" data-ak="'+key+'" data-av="'+esc(v[0])+'">'+esc(v[1])+"</button>"});$(id).innerHTML=h}
+function actDraw(){if(!CA||!CD){$("acthm").innerHTML='<p class="err">commit activity data is missing from this page.</p>';return}
+ var ar={},pr={};CA.repos.forEach(function(r){if(r.area_code!=="")ar[r.area_code]=r.area_code+" "+r.area;if(r.project_code!==""&&(!AS.a||r.area_code===AS.a))pr[r.project_code]=r.project_code+" "+r.project});
+ var srt=function(o){return Object.keys(o).sort(function(m,n){return m.localeCompare(n,undefined,{numeric:true})}).map(function(k){return[k,o[k]]})};
+ actChips("fa","a",srt(ar));actChips("fp","p",srt(pr));
+ var x=actSum(CA,AS.a,AS.p),lbl=AS.p?pr[AS.p]:AS.a?ar[AS.a]:"all repos";
+ $("acthm").innerHTML=CD.heatmap(CD.summarize(x.days),"consolidated: "+lbl+", "+x.inc.length+" of "+x.repos.length+" repos summed per day, GitHub REST full history fetched "+String(CA.fetched).slice(0,10));
+ $("actsum").textContent=x.total+" commits · "+x.inc.length+" of "+x.repos.length+" repos"+(x.exc.length?" ("+x.exc.length+" missing, see below)":"");
+ $("actcov").innerHTML=actCov(x,CA)}
+actDraw();
 </script></body></html>

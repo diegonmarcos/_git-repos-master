@@ -48,7 +48,7 @@ if (mode === 'fixture') { // a = module path, b = work dir
   if (n < (+process.env.MIN || 1)) P.push(`only ${n} pages`);
 } else if (mode === 'data') { // a = commit-days.json, b = repo clone dir (full history only)
   const j = JSON.parse(fs.readFileSync(a, 'utf8')), name = process.env.REPO, e = j.repos[name];
-  for (const [k, v] of Object.entries(j.repos)) if (v.error || !v.days) P.push(`${k}: no data (${v.error})`);
+  for (const [k, v] of Object.entries(j.repos)) if ((v.error || !v.days) && !/^z-archived/.test(k)) P.push(`${k}: no data (${v.error})`); // archived repos (#2041 consolidated view) may fail: shown there as excluded with the error
   if (git(b, 'rev-parse', '--is-shallow-repository').trim() === 'true') { console.log('SKIP data cross-check: clone is shallow'); }
   else { const cut = new Date(Date.parse(j.fetched) - 2 * 86400e3).toISOString().slice(0, 10), want = {};
     for (const l of git(b, 'log', '--format=%aI%x09%s', 'HEAD').split('\n').filter(Boolean)) { const [t, s] = l.split('\t'); if (/^README\.html \+ README\.canvas/.test(s)) continue; const k = new Date(t).toISOString().slice(0, 10); if (k <= cut) want[k] = (want[k] || 0) + 1; }
