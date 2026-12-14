@@ -137,8 +137,10 @@ check "settings.project.json carries every rule declared in permissions-fleet.js
   "$(node "$SOT/gen-permissions.mjs" --check >/dev/null 2>&1 && echo yes || echo no)" yes
 check "settings.project.json disables claude.ai connectors" \
   "$(jq -r '.disableClaudeAiConnectors' "$SOT/settings.project.json")" true
-check "settings.project.json wires each c3 guard hook exactly once" \
-  "$(jq -r '[.hooks.PreToolUse[].hooks[].command] | (length == (unique | length)) and length == 8' "$SOT/settings.project.json")" true
+# The expected set is the plugin's own PreToolUse list (hooks.json), not a hand count: a hard-coded 8 went
+# stale when no-mass-delete.sh (the mass-delete commit guard, 7 cases in hooks/tests/run.sh) joined the plugin.
+check "settings.project.json wires each c3 guard hook exactly once (the plugin hooks.json PreToolUse set)" \
+  "$(jq -r '[.hooks.PreToolUse[].hooks[].command | sub(".*/"; "")] | (length == (unique | length)) and length >= 8' "$SOT/settings.project.json"):$(diff <(jq -r '.hooks.PreToolUse[].hooks[].command | sub(".*/"; "")' "$SOT/settings.project.json" | sort) <(jq -r '.hooks.PreToolUse[].hooks[].command | sub(".*/"; "")' "$SOT/cloud-marketplace/c3-infra/hooks/hooks.json" | sort) >/dev/null && echo same || echo differs)" "true:same"
 check "the SoT agents are the six lean/fleet agents" \
   "$(ls "$SOT/agents" | grep -v README | tr '\n' ' ')" "build.md explore.md general-purpose.md infra.md ops.md review.md "
 check "the c3-infra guard (rules, agents pinned, lean agents, hook tests) is green" \
@@ -450,7 +452,12 @@ fi
 # and the other silently freezes. Declaring without checking is what makes the
 # freeze silent, so each declared key is compared to the deployed value.
 CJ="$SOT/claude-json.json"
-if [ -f "$CJ" ] && [ -f "$HOME/.claude.json" ]; then
+# A Claude Code cloud session (CLAUDE_CODE_REMOTE=true, the marker the c3 hooks use) is not a deploy target: its
+# ~/.claude.json is the hosted runtime's, no applier runs there, and Remote Control does not apply to it. Say so
+# instead of reporting a freeze; every other host (desktop, termux, a VM) is still compared.
+if [ "${CLAUDE_CODE_REMOTE:-}" = true ]; then
+  echo "skip — ~/.claude.json keys: Claude Code cloud session (not a deploy target of claude-json.json)"
+elif [ -f "$CJ" ] && [ -f "$HOME/.claude.json" ]; then
   unapplied=0
   for k in $(jq -r '.keys | keys[]' "$CJ"); do
     want=$(jq -c --arg k "$k" '.keys[$k]' "$CJ")
