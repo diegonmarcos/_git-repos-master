@@ -16,14 +16,16 @@ HOME_REPO="$(cd "$SOT/.." && pwd)"
 BASE="${BASE:-$(cd "$HOME_REPO/.." && pwd)}"
 ENGINE="$SOT/engine/deploy-dotfiles.sh"
 MSG="${MSG:-claude mirrors: source of truth is _git-repos-master/0_claude-sot}"
-TRAILER='Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_0172rQF2sCRHaeMtr1E7pzQ8'
+TRAILER="${TRAILER:-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_0172rQF2sCRHaeMtr1E7pzQ8}"
 CHILD="${CLOUD_U_LINUX_REPO:-$BASE/cloud-u-linux}/da_my-ai/data/claude"
 # engine/ and deploy-all.sh only make sense inside the SoT repo: not copied to the child mirror.
 # Paths a mirror run may stage (nothing else).
 MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/agents-memory .claude/settings.json
   .claude/mcp-auth-headers.sh .claude/mcp-connect.mjs .claude/mcp-optin.json
-  _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude)
+  _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude
+  .mcp.json _dotfiles/apps/src/root/mcp.json _dotfiles/apps/dist/dotfiles/root/mcp.json)
+# #2110: .mcp.json is a mirror path now (router only, rendered by the engine from mcp-policy.json .router).
 
 repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clone
   # mirror-repos.txt line: <github-name> [<clone-dir-name>]  (second column only when the
@@ -77,7 +79,8 @@ fi
 
 run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
   ( cd "$1" && CLAUDE_SOT_DIR="$SOT" sh "$ENGINE" _dotfiles/apps/src _dotfiles/apps/dist/dotfiles . >/dev/null 2>&1 ) || return 1
-  git -C "$1" checkout -q -- .mcp.json 2>/dev/null
+  # #2110: .mcp.json is no longer restored; with mcp-policy.json .router.only it is the router-only render.
+  [ "$(jq -r '.router.only // false' "$SOT/mcp-policy.json" 2>/dev/null)" = true ] || git -C "$1" checkout -q -- .mcp.json 2>/dev/null
   return 0
 }
 

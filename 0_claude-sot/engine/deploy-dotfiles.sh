@@ -258,6 +258,26 @@ fs.writeFileSync(src, JSON.stringify(j, null, 2) + "\n");
         fi
     fi
 
+    # #2110 router only (mcp-policy.json .router.only, owner order 2026-12-14): the shipped .mcp.json
+    # registers ONE server, the fleet router (router.entry); every backend is reached through its
+    # search_tools / describe_tool / call_tool, so their names keep working as aliases. Runs last,
+    # after the derive refresh, the renames and the opt-in merge above, and replaces their result.
+    if [ "$rf" = "mcp.json" ] && [ -f "$CLAUDE_SOT/mcp-policy.json" ] && \
+       [ "$(node -e 'const p=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(!!(p.router&&p.router.only===true))' "$CLAUDE_SOT/mcp-policy.json")" = true ]; then
+        mkdir -p "$(dirname "$src")"
+        node -e '
+const fs = require("fs"), p = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+const out = {
+  _warning: "GENERATED — DO NOT EDIT. deploy-dotfiles.sh from _git-repos-master/0_claude-sot/mcp-policy.json .router (#2110).",
+  _schema: "mcp-servers/v1",
+  _doc: "Router only: agents load the fleet MCP router and search it (search_tools -> describe_tool -> call_tool). Every fleet server is behind it; its old names work as aliases. Bearer from AUTHELIA_BEARER_TOKEN / mcp-auth-headers.sh, never committed.",
+  mcpServers: { [p.router.server]: p.router.entry },
+};
+fs.writeFileSync(process.argv[2], JSON.stringify(out, null, 2) + "\n");
+' "$CLAUDE_SOT/mcp-policy.json" "$src"
+        log "root: mcp.json = router only ($(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).router.server)' "$CLAUDE_SOT/mcp-policy.json"))"
+    fi
+
     [ -f "$src" ] || { log "root: no src for '$rf' — skipping"; continue; }
     mkdir -p "$DF_DIST/root"
     stamp_or_copy "$src" "$DF_DIST/root/$rf" "$rf"
