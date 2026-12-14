@@ -577,6 +577,37 @@ else
   check "MCP tiers and mcp-sizes.json are declared" no yes
 fi
 
+# ── Agents Memory framework (#2098): the schema, the am tool, its hooks, its byte copies ──
+AMD="$SOT/agents-memory"
+check "memory.schema.json is valid JSON with every top-level section" \
+  "$(jq -r '[.store,.scopes,.types,.expiry,.statuses,.frontmatter,.sensitivity,.budgets,.writers,.lifecycle,.lint,.api,.semantic,.hooks] | map(type=="object") | all' "$AMD/memory.schema.json" 2>/dev/null)" true
+check "am tests (migration, writer matrix, lint, lifecycle, sealed tier, parity, fragment) are green" \
+  "$(bash "$AMD/tests/test-am.sh" >/dev/null 2>&1 && echo yes || echo no)" yes
+check "every am mutant is killed by the tests" \
+  "$(bash "$AMD/tests/mutants.sh" >/dev/null 2>&1 && echo yes || echo no)" yes
+check "the memory plugin fragment is rendered from the schema (am fragment)" \
+  "$(node "$AMD/am.mjs" fragment | cmp -s - "$SOT/cloud-marketplace/memory-system-cloud-ai-plugin/scripts/hooks-fragments/memory-system.md" && echo yes || echo no)" yes
+check "settings.project.json wires memory-session-start and memory-stop-push exactly once" \
+  "$(jq -r '[.hooks.SessionStart[].hooks[].command | select(test("memory-session-start.sh"))] + [.hooks.Stop[].hooks[].command | select(test("memory-stop-push.sh"))] | length' "$SOT/settings.project.json")" 2
+check "the c3-infra plugin manifest wires both memory hooks" \
+  "$(grep -c 'memory-session-start.sh\|memory-stop-push.sh' "$SOT/cloud-marketplace/c3-infra/hooks/hooks.json")" 2
+CTR="${CONTAINERS_DIR:-$REPO/../cloudy-u-containers}"
+if [ -d "$CTR/_shared" ]; then
+  for pair in "memory.schema.json:_shared/memory.schema.json" "memory.schema.json:infra-ai_am-api/src/code/memory.schema.json" "am.mjs:infra-ai_am-api/src/code/am.mjs"; do
+    check "cloudy-u-containers ${pair#*:} is a byte copy of agents-memory/${pair%%:*}" \
+      "$(cmp -s "$AMD/${pair%%:*}" "$CTR/${pair#*:}" && echo yes || echo no)" yes
+  done
+else
+  echo "skip — no cloudy-u-containers clone beside this repo for the am byte-copy checks"
+fi
+MEMR="${AM_ROOT:-$REPO/../cloud-me-pvt-my-ai}"
+if [ -x "$MEMR/4___ASSETS___/4.1.Bin/check-memory-framework.sh" ]; then
+  check "the memory repo passes its framework guard (lint, index in sync, parity, ledger, caps)" \
+    "$(AM_CLI="$AMD/am" bash "$MEMR/4___ASSETS___/4.1.Bin/check-memory-framework.sh" >/dev/null 2>&1 && echo yes || echo no)" yes
+else
+  echo "skip — no cloud-me-pvt-my-ai checkout with the framework guard beside this repo"
+fi
+
 # ── built-in tools nobody uses are denied (tool schemas cost tokens) ─────────
 DENY_TOOLS="Artifact ArtifactComments ArtifactData DesignSync Workflow CronCreate CronDelete CronList ScheduleWakeup EnterPlanMode ExitPlanMode EnterWorktree ExitWorktree TaskCreate TaskGet TaskList TaskUpdate NotebookEdit ReportFindings ShowOnboardingRolePicker SearchSkills SuggestSkills ListSkills SearchPlugins SuggestPluginInstall ListPlugins SearchMcpRegistry SuggestConnectors ListConnectors"
 KEEP_TOOLS="Bash Read Edit Write Glob Grep WebFetch WebSearch Skill AskUserQuestion Agent SendMessage ListAgents TaskStop Monitor ReadNotifications PushNotification SendUserFile ToolSearch"

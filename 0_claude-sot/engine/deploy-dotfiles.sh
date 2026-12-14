@@ -121,7 +121,8 @@ if [ -d "$DF_SRC/claude" ]; then
         # skills/c3-infra and hooks/c3: cloud sessions do not install plugins
         # but do load a repo's .claude/, so the c3-infra plugin's skill and
         # guard hooks are copied there too (settings.project.json wires them).
-        for _pair in agents:agents mcp-auth-headers.sh:mcp-auth-headers.sh mcp-connect.mjs:mcp-connect.mjs settings.project.json:settings.json cloud-marketplace/c3-infra/skills/c3-infra:skills/c3-infra cloud-marketplace/c3-infra/hooks:hooks/c3; do
+        # agents-memory (#2098): the memory schema and the am tool the memory hooks run.
+        for _pair in agents:agents mcp-auth-headers.sh:mcp-auth-headers.sh mcp-connect.mjs:mcp-connect.mjs settings.project.json:settings.json cloud-marketplace/c3-infra/skills/c3-infra:skills/c3-infra cloud-marketplace/c3-infra/hooks:hooks/c3 agents-memory:agents-memory; do
             _from="$CLAUDE_SOT/${_pair%%:*}"
             _to="$DF_SRC/claude/${_pair##*:}"
             if [ -d "$_from" ]; then

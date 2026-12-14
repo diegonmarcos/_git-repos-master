@@ -21,7 +21,7 @@ Claude-Session: https://claude.ai/code/session_0172rQF2sCRHaeMtr1E7pzQ8'
 CHILD="${CLOUD_U_LINUX_REPO:-$BASE/cloud-u-linux}/da_my-ai/data/claude"
 # engine/ and deploy-all.sh only make sense inside the SoT repo: not copied to the child mirror.
 # Paths a mirror run may stage (nothing else).
-MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/settings.json
+MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/agents-memory .claude/settings.json
   .claude/mcp-auth-headers.sh .claude/mcp-connect.mjs .claude/mcp-optin.json
   _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude)
 
