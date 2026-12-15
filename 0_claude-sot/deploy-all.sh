@@ -24,7 +24,17 @@ CHILD="${CLOUD_U_LINUX_REPO:-$BASE/cloud-u-linux}/da_my-ai/data/claude"
 MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/agents-memory .claude/settings.json
   .claude/mcp-auth-headers.sh .claude/mcp-connect.mjs .claude/mcp-optin.json
   _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude
-  .mcp.json _dotfiles/apps/src/root/mcp.json _dotfiles/apps/dist/dotfiles/root/mcp.json)
+  .mcp.json _dotfiles/apps/src/root/mcp.json _dotfiles/apps/dist/dotfiles/root/mcp.json
+  _dotfiles/apps/src/root/mcp.optin.json)
+# Single owner of the opt-in catalog (_dotfiles/apps/src/root/mcp.optin.json): the cloudy-t-infra deriver
+# (derive-mcp-json.ts -> 1_cloud-configs/dist/mcp.optin.json). Never hand-edit the copies; deploy-all copies it.
+# .mcp.json and src/root/mcp.json are owned by the engine (router-only render from mcp-policy.json .router).
+FLEET_OPTIN="${FLEET_OPTIN:-$BASE/cloudy-t-infra/1_cloud-configs/dist/mcp.optin.json}"
+sync_optin() { # <repo>  copy the owner's catalog into the repo (no-op without the owner file or src/root)
+  [ -f "$FLEET_OPTIN" ] && [ -d "$1/_dotfiles/apps/src/root" ] || return 0
+  [ -f "$1/1_cloud-configs/dist/mcp.optin.json" ] && return 0   # cloudy-t-infra itself: the dist IS the owner
+  cmp -s "$FLEET_OPTIN" "$1/_dotfiles/apps/src/root/mcp.optin.json" || cp "$FLEET_OPTIN" "$1/_dotfiles/apps/src/root/mcp.optin.json"
+}
 # #2110: .mcp.json is a mirror path now (router only, rendered by the engine from mcp-policy.json .router).
 
 repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clone
@@ -78,6 +88,7 @@ if [ "${1:-}" = "--check" ]; then
 fi
 
 run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
+  sync_optin "$1"
   ( cd "$1" && CLAUDE_SOT_DIR="$SOT" sh "$ENGINE" _dotfiles/apps/src _dotfiles/apps/dist/dotfiles . >/dev/null 2>&1 ) || return 1
   # #2110: .mcp.json is no longer restored; with mcp-policy.json .router.only it is the router-only render.
   [ "$(jq -r '.router.only // false' "$SOT/mcp-policy.json" 2>/dev/null)" = true ] || git -C "$1" checkout -q -- .mcp.json 2>/dev/null

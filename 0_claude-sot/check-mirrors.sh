@@ -50,6 +50,11 @@ for r in "${repos[@]}"; do
     [ "$(jq -c '.servers' "$r/.claude/mcp-optin.json" 2>/dev/null)" = "$(jq -c '.tiers["opt-in"]' "$SOT/mcp-policy.json")" ] \
       || bad "$r" ".claude/mcp-optin.json != policy opt-in tier"
   fi
+  # opt-in catalog: single owner = the cloudy-t-infra deriver dist (deploy-all.sh sync_optin)
+  OWN="${FLEET_OPTIN:-$(dirname "$r")/cloudy-t-infra/1_cloud-configs/dist/mcp.optin.json}"
+  if [ -f "$OWN" ] && [ -f "$r/_dotfiles/apps/src/root/mcp.optin.json" ] && [ ! -f "$r/1_cloud-configs/dist/mcp.optin.json" ]; then
+    cmp -s "$OWN" "$r/_dotfiles/apps/src/root/mcp.optin.json" || bad "$r" "src/root/mcp.optin.json != cloudy-t-infra dist/mcp.optin.json (owner)"
+  fi
 done
 echo "mirror drift guard: ${#repos[@]} repo(s) checked, $([ $fail = 0 ] && echo clean || echo DRIFT)"
 exit $fail
