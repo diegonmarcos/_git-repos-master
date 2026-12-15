@@ -29,11 +29,17 @@ MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/ag
 # Single owner of the opt-in catalog (_dotfiles/apps/src/root/mcp.optin.json): the cloudy-t-infra deriver
 # (derive-mcp-json.ts -> 1_cloud-configs/dist/mcp.optin.json). Never hand-edit the copies; deploy-all copies it.
 # .mcp.json and src/root/mcp.json are owned by the engine (router-only render from mcp-policy.json .router).
-FLEET_OPTIN="${FLEET_OPTIN:-$BASE/cloudy-t-infra/1_cloud-configs/dist/mcp.optin.json}"
-sync_optin() { # <repo>  copy the owner's catalog into the repo (no-op without the owner file or src/root)
-  [ -f "$FLEET_OPTIN" ] && [ -d "$1/_dotfiles/apps/src/root" ] || return 0
-  [ -f "$1/1_cloud-configs/dist/mcp.optin.json" ] && return 0   # cloudy-t-infra itself: the dist IS the owner
-  cmp -s "$FLEET_OPTIN" "$1/_dotfiles/apps/src/root/mcp.optin.json" || cp "$FLEET_OPTIN" "$1/_dotfiles/apps/src/root/mcp.optin.json"
+FLEET_REPO="${FLEET_REPO:-$BASE/cloudy-t-infra}"; FLEET_OPTIN_PATH=1_cloud-configs/dist/mcp.optin.json
+owner_optin() { # print the owner's catalog as pushed (origin/main), not a possibly stale working tree
+  git -C "$FLEET_REPO" fetch -q origin main >/dev/null 2>&1
+  git -C "$FLEET_REPO" show "origin/main:$FLEET_OPTIN_PATH" 2>/dev/null
+}
+sync_optin() { # <repo>  copy the owner's catalog into the repo (no-op without the owner or src/root)
+  [ -d "$FLEET_REPO/.git" ] && [ -d "$1/_dotfiles/apps/src/root" ] || return 0
+  [ -f "$1/$FLEET_OPTIN_PATH" ] && return 0   # cloudy-t-infra itself: the dist IS the owner
+  local t; t="$(mktemp)"; owner_optin > "$t"
+  [ -s "$t" ] && ! cmp -s "$t" "$1/_dotfiles/apps/src/root/mcp.optin.json" && cp "$t" "$1/_dotfiles/apps/src/root/mcp.optin.json"
+  rm -f "$t"; return 0
 }
 # #2110: .mcp.json is a mirror path now (router only, rendered by the engine from mcp-policy.json .router).
 
