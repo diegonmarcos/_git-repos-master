@@ -74,6 +74,23 @@ sync_child() { # cloud-u-linux da_my-ai/data/claude = SoT + README header
   ( cd "$SOT" && tar cf - --exclude=./engine --exclude=./deploy-all.sh --exclude=./README.md . ) | ( cd "$CHILD" && tar xf - ) || return 1
   { header; cat "$SOT/README.md"; } > "$CHILD/README.md"
   sync_engine
+  sync_account
+}
+
+# cloudy-u-linux also holds the SoT in da_my-account/claude (the my-account canon entry, whose own `manifest` is the only
+# file that is not a copy) and a nested da_dtk project with its own dotfile layout (0_apps/src, 0_apps/dist/dotfiles).
+# Both are generated from here, never edited (#2132).
+ACCOUNT="${CHILD%/da_my-ai/data/claude}/da_my-account/claude"
+sync_account() {
+  [ -d "$ACCOUNT" ] || return 0
+  find "$ACCOUNT" -mindepth 1 ! -name manifest -delete 2>/dev/null
+  ( cd "$CHILD" && tar cf - . ) | ( cd "$ACCOUNT" && tar xf - )
+}
+DTK_PATHS=(da_dtk/.claude da_dtk/0_apps/src/claude da_dtk/0_apps/dist/dotfiles/claude da_dtk/.mcp.json
+  da_dtk/0_apps/src/root da_dtk/0_apps/dist/dotfiles/root)
+nested_engine() { # <cloud-u-linux repo dir>  the da_dtk project's engine run
+  [ -d "$1/da_dtk/0_apps/src" ] || return 0
+  ( cd "$1/da_dtk" && CLAUDE_SOT_DIR="$SOT" sh "$ENGINE" 0_apps/src 0_apps/dist/dotfiles . >/dev/null 2>&1 ) || return 1
 }
 
 # The engine copy lint-pipeline's CI wrapper (cloudy-t-infra 9_others/src/deploy-dotfiles.sh) runs lives
@@ -86,6 +103,7 @@ check_child() {
   local bad=0
   diff -rq -x engine -x deploy-all.sh -x README.md "$SOT" "$CHILD" >/dev/null 2>&1 || bad=1
   cmp -s "$CHILD/README.md" <({ header; cat "$SOT/README.md"; }) || bad=1
+  [ ! -d "$ACCOUNT" ] || diff -rq -x manifest "$CHILD" "$ACCOUNT" >/dev/null 2>&1 || { echo "DRIFT cloud-u-linux: da_my-account/claude differs from da_my-ai/data/claude"; bad=1; }
   cmp -s "$ENGINE" "$CHILD_ENGINE" || { echo "DRIFT cloud-u-linux: $CHILD_ENGINE differs from engine/deploy-dotfiles.sh"; bad=1; }
   [ $bad = 0 ] || echo "DRIFT cloud-u-linux: da_my-ai/data/claude differs from SoT"
   return $bad
@@ -150,8 +168,9 @@ while read -r d; do
       boot=1
     fi
     run_engine "$d" || { fail="$fail $r(engine)"; continue; }
+    [ "$r" = cloud-u-linux ] && { nested_engine "$d" || fail="$fail $r(da_dtk)"; }
   fi
-  paths=(); [ "$r" = cloud-u-linux ] && paths+=(da_my-ai/data/claude da_my-ai/engines/dotfiles/deploy-dotfiles.sh)
+  paths=(); [ "$r" = cloud-u-linux ] && paths+=(da_my-ai/data/claude da_my-ai/engines/dotfiles/deploy-dotfiles.sh da_my-account/claude "${DTK_PATHS[@]}")
   [ "${boot:-0}" = 1 ] && for p in "${BOOT_PATHS[@]}"; do [ -e "$d/$p" ] && paths+=("$p"); done
   # the SoT repo also commits the source itself (0_claude-sot/ and its CLAUDE.md) with its mirrors
   [ "$d" = "$HOME_REPO" ] && paths+=("${SOT#"$HOME_REPO"/}" CLAUDE.md)
