@@ -25,7 +25,8 @@ MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/ag
   .claude/mcp-auth-headers.sh .claude/mcp-connect.mjs .claude/mcp-optin.json
   _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude
   .mcp.json _dotfiles/apps/src/root/mcp.json _dotfiles/apps/dist/dotfiles/root/mcp.json
-  _dotfiles/apps/src/root/mcp.optin.json)
+  _dotfiles/apps/src/root/mcp.optin.json
+  4___ASSETS___/4.2.Config/claude 4___ASSETS___/4.2.Config/mcp.json)
 # Single owner of the opt-in catalog (_dotfiles/apps/src/root/mcp.optin.json): the cloudy-t-infra deriver
 # (derive-mcp-json.ts -> 1_cloud-configs/dist/mcp.optin.json). Never hand-edit the copies; deploy-all copies it.
 # .mcp.json and src/root/mcp.json are owned by the engine (router-only render from mcp-policy.json .router).
@@ -100,11 +101,27 @@ if [ "${1:-}" = "--check" ]; then
   exit $fail
 fi
 
+# A repo with its own declared dotfile layout (cloud-me-pvt-my-ai: 4___ASSETS___/4.2.Config/layout.json, whose
+# gen-dotfiles.sh emits .claude and .mcp.json FROM 4.2.Config/claude and 4.2.Config/mcp.json and whose guard fails
+# when the root differs) keeps those two sources equal to what the engine just rendered: the mirror is the
+# source there, so the layout guard and the SoT can never disagree.
+sync_layout_sources() { # <repo>
+  local c="$1/4___ASSETS___/4.2.Config" f
+  [ -f "$c/layout.json" ] || return 0
+  rm -rf "$c/claude"; mkdir -p "$c/claude"
+  while IFS= read -r -d '' f; do
+    mkdir -p "$c/claude/$(dirname "${f#.claude/}")"; cp -p "$1/$f" "$c/claude/${f#.claude/}"
+  done < <(git -C "$1" ls-files -co --exclude-standard -z -- .claude)
+  [ -f "$1/.mcp.json" ] && cp "$1/.mcp.json" "$c/mcp.json"
+  return 0
+}
+
 run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
   sync_optin "$1"
   ( cd "$1" && CLAUDE_SOT_DIR="$SOT" sh "$ENGINE" _dotfiles/apps/src _dotfiles/apps/dist/dotfiles . >/dev/null 2>&1 ) || return 1
   # #2110: .mcp.json is no longer restored; with mcp-policy.json .router.only it is the router-only render.
   [ "$(jq -r '.router.only // false' "$SOT/mcp-policy.json" 2>/dev/null)" = true ] || git -C "$1" checkout -q -- .mcp.json 2>/dev/null
+  sync_layout_sources "$1"
   return 0
 }
 
