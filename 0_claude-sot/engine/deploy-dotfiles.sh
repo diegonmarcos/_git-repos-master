@@ -111,7 +111,14 @@ stamp_or_copy() { # <src> <dest> <key>  (src may be a dir)
 # Absent checkout SKIPS, loudly but without failing: a clone or a CI runner that
 # has cloud-infra and not cloud-u-linux must still be able to deploy the copies
 # already committed here. Only a machine that HAS the SoT can refresh them.
-CLAUDE_SOT="${CLAUDE_SOT_DIR:-$(cd "$(dirname "$0")/.." && pwd)}"
+# One byte-identical file serves two layouts (deploy-all.sh copies it to cloudy-u-linux
+# da_my-ai/engines/dotfiles, where lint-pipeline's CI wrapper finds it as a sibling checkout):
+# in the SoT it sits in engine/ (SoT = ..), in the child in engines/dotfiles/ (SoT = ../../data/claude).
+_here="$(cd "$(dirname "$0")" && pwd)"
+if [ -f "$_here/../mcp-policy.json" ]; then _def="$_here/.."
+elif [ -f "$_here/../../data/claude/mcp-policy.json" ]; then _def="$_here/../../data/claude"
+else _def="$HOME/git/cloud-u-linux/da_my-ai/data/claude"; fi
+CLAUDE_SOT="${CLAUDE_SOT_DIR:-$(cd "$_def" 2>/dev/null && pwd)}"
 if [ -d "$DF_SRC/claude" ]; then
     if [ -d "$CLAUDE_SOT" ]; then
         # <name in SoT>:<name under src/claude/>. settings.project.json is
