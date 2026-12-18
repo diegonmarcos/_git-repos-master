@@ -108,6 +108,9 @@ _groups() { node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[
 # separate decision from indexing them.
 _path() { node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const e=r.repos.find(x=>x.name===process.argv[2]);process.stdout.write(e&&e.path?e.path:process.argv[2])' "$REGISTRY" "$1"; }
 
+# Former names of an entry (renamed_from), one per line: the GitHub renames, newest first as listed.
+_former() { node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const e=r.repos.find(x=>x.name===process.argv[2]);process.stdout.write(e&&e.renamed_from?e.renamed_from.slice().reverse().join(" "):"")' "$REGISTRY" "$1"; }
+
 # An entry with no `farm` links at the ROOT of this repo; one with a farm
 # links inside that (possibly nested) directory. Depth follows: ../ from the
 # root, one more ../ per farm folder (1.2.Cloud-me/Pvt -> ../../../). Getting that wrong does not fail loudly — it produces a link that
@@ -159,6 +162,14 @@ clone_one() {
     if _pending "$_n"; then
         printf "  - %-24s pending_creation: repo not created yet, skipped\n" "$_n"
         return 0
+    fi
+    # #2172: a GitHub rename gives the registry entry a new name and keeps the old one in renamed_from. A checkout that
+    # still sits under a former name is ADOPTED, never moved or re-cloned: the new path becomes a symlink to it, so
+    # the committed farm links (which name the new path) resolve on a machine that has not renamed its folder yet.
+    if [ ! -e "$_t" ]; then
+        for _o in $(_former "$_n"); do
+            if [ -d "$BASE/$_o/.git" ]; then ln -sfn "$_o" "$_t" && printf "  ~ %-24s adopted the clone still named %s\n" "$_n" "$_o"; break; fi
+        done
     fi
     if [ -d "$_t/.git" ]; then
         printf "  = %-24s already cloned at %s\n" "$_n" "$_t"

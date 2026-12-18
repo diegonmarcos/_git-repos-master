@@ -334,11 +334,36 @@ if (cmd === 'check') {
     else bad(`${h.file} differs from the rendered 9_others/templates/hub-clone.sh (run node 0_registry/repos-sot.js sync-hub-scripts)`);
   }
   done(`${cmd} (${hs.length} hubs)`);
+} else if (cmd === 'check-renames') {
+  // #2172 guard: every GitHub repo rename is recorded with the repo id (registry.renames[].repo_id), the old name is kept in
+  // the repo's renamed_from, and, with --live, BOTH names still resolve (GitHub redirect) to the recorded id. A rename since
+  // 2026-12-18 without repo_id fails: the id is the proof that the old name and the new name are one repository.
+  const M = require('./registry-model.js'), cp = require('child_process'), src = M.load(), x = M.expand(src);
+  const live = [arg, flag].includes('--live');
+  const owner = src.owner || 'diegonmarcos';
+  let checked = 0, skipped = 0;
+  for (const rn of (src.registry.renames || [])) {
+    if (rn.kind !== 'repo') continue;
+    const r = x.byName.get(rn.to);
+    if (!r) { if (rn.repo_id) bad(`rename ${rn.from} -> ${rn.to}: the new name is not in the registry`); continue; }
+    if (rn.repo_id !== undefined && !(Number.isInteger(rn.repo_id) && rn.repo_id > 0)) bad(`rename ${rn.from} -> ${rn.to}: repo_id must be a positive integer`);
+    if (rn.since >= '2026-12-18' && rn.repo_id === undefined) bad(`rename ${rn.from} -> ${rn.to} (${rn.since}) has no repo_id`);
+    if (rn.repo_id === undefined) continue;
+    if (!(r.renamed_from || []).includes(rn.from)) bad(`${rn.to}: renamed_from lacks ${rn.from}`);
+    if (!live) continue;
+    for (const nm of [rn.from, rn.to]) {
+      const gh = cp.spawnSync('gh', ['api', `repos/${owner}/${nm}`, '--jq', '.id'], { encoding: 'utf8' });
+      if (gh.status !== 0) { skipped++; console.error(`check-renames: ${nm} not readable here (${(gh.stderr || gh.error || '').toString().trim().slice(0, 80)}), live id check skipped`); continue; }
+      checked++;
+      if (String(gh.stdout).trim() !== String(rn.repo_id)) bad(`rename ${rn.from} -> ${rn.to}: ${nm} resolves to id ${String(gh.stdout).trim()}, recorded ${rn.repo_id}`);
+    }
+  }
+  done(`renames (${checked} live ids checked, ${skipped} skipped)`);
 } else if (cmd === 'sync-readmes' || cmd === 'check-readmes') {
   const opts = process.argv.slice(3), migrate = opts.includes('--migrate'), dirArg = opts.find(o => !o.startsWith('--'));
   const n = readmeKits(dirArg, cmd === 'sync-readmes', migrate);
   done(`${cmd} (${n} repos)`);
 } else {
-  console.error('usage: repos-sot.js check [file] | check-hubs [--remote] | check-subset <file> [--fix] | check-hub-subsets [dir] [--fix] | copy-of <file> | sync-hub-scripts [dir] | check-hub-scripts [dir] | sync-readmes [dir] [--migrate] | check-readmes [dir]');
+  console.error('usage: repos-sot.js check [file] | check-renames [--live] | check-hubs [--remote] | check-subset <file> [--fix] | check-hub-subsets [dir] [--fix] | copy-of <file> | sync-hub-scripts [dir] | check-hub-scripts [dir] | sync-readmes [dir] [--migrate] | check-readmes [dir]');
   process.exit(2);
 }
