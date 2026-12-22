@@ -66,6 +66,25 @@ bootstrap() { # <repo>  a repo with no _dotfiles/apps/src gets the minimal skele
   done
 }
 
+# Every repo-scoped settings.json copy, declared once in settings-copies.txt (test-claude-sot.sh reads the same file).
+copies() { awk -v f="${1:-}" '!/^[[:space:]]*(#|$)/ && (f == "" || $2 == f) {print $1}' "$SOT/settings-copies.txt"; }
+sync_copies() { # <repo>  refresh the copies that exist (never creates one)
+  local rel
+  while read -r rel; do
+    [ -f "$1/$rel" ] && ! cmp -s "$SOT/settings.project.json" "$1/$rel" && cp "$SOT/settings.project.json" "$1/$rel"
+  done < <(copies)
+  return 0
+}
+check_copies() { # <repo>...
+  local d rel bad=0
+  for d in "$@"; do
+    while read -r rel; do
+      [ ! -f "$d/$rel" ] || cmp -s "$SOT/settings.project.json" "$d/$rel" || { echo "DRIFT $(basename "$d"): $rel differs from settings.project.json"; bad=1; }
+    done < <(copies)
+  done
+  return $bad
+}
+
 header() { printf '<!-- GENERATED from _git-repos-master/0_claude-sot, DO NOT EDIT. Edit the source and run `sh 0_claude-sot/deploy-all.sh`. -->\n\n'; }
 
 sync_child() { # cloud-u-linux da_my-ai/data/claude = SoT + README header
@@ -115,6 +134,7 @@ if [ "${1:-}" = "--check" ]; then
   check_child || fail=1
   list=(); while read -r d; do list+=("$d"); done < <(repos)
   "$SOT/check-mirrors.sh" "${list[@]}" || fail=1
+  check_copies "${list[@]}" || fail=1
   [ $fail = 0 ] && echo "deploy-all --check: clean" || echo "deploy-all --check: DRIFT"
   exit $fail
 fi
@@ -170,15 +190,19 @@ while read -r d; do
     run_engine "$d" || { fail="$fail $r(engine)"; continue; }
     [ "$r" = cloud-u-linux ] && { nested_engine "$d" || fail="$fail $r(da_dtk)"; }
   fi
+  sync_copies "$d"
   paths=(); [ "$r" = cloud-u-linux ] && paths+=(da_my-ai/data/claude da_my-ai/engines/dotfiles/deploy-dotfiles.sh da_my-account/claude "${DTK_PATHS[@]}")
   [ "${boot:-0}" = 1 ] && for p in "${BOOT_PATHS[@]}"; do [ -e "$d/$p" ] && paths+=("$p"); done
   # the SoT repo also commits the source itself (0_claude-sot/ and its CLAUDE.md) with its mirrors
   [ "$d" = "$HOME_REPO" ] && paths+=("${SOT#"$HOME_REPO"/}" CLAUDE.md)
   for p in "${MIRROR_PATHS[@]}"; do [ -e "$d/$p" ] && paths+=("$p"); done
+  while read -r rel; do git -C "$d" ls-files --error-unmatch -- "$rel" >/dev/null 2>&1 && paths+=("$rel"); done < <(copies)
   git -C "$d" add --sparse -A -- "${paths[@]}" 2>/dev/null   # --sparse: a sparse clone (cloud-u-linux) still stages its mirror
   if git -C "$d" diff --cached --quiet -- "${paths[@]}"; then ok=$((ok+1)); continue; fi
+  msg="$MSG"; mapfile -t quiet < <(copies skip-ci)
+  git -C "$d" diff --cached --quiet -- "${quiet[@]}" || msg="$msg [skip ci]"
   # commit only the mirror paths, even if other files are already staged
-  git -C "$d" commit -q -m "$MSG
+  git -C "$d" commit -q -m "$msg
 
 $TRAILER" -- "${paths[@]}" >/dev/null 2>&1 || { fail="$fail $r(commit)"; continue; }
   if [ "${NO_PUSH:-}" = 1 ]; then ok=$((ok+1)); continue; fi
