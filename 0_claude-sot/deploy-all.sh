@@ -5,7 +5,8 @@
 #                           da_my-ai/data/claude, then for every repo in mirror-repos.txt
 #                           with a clone under $BASE: write the minimal _dotfiles skeleton
 #                           when the repo has none, run the engine, restore .mcp.json,
-#                           stage the mirror paths only, commit, push origin main.
+#                           stage the mirror paths only, commit, push origin main; all of
+#                           it under the repo's .git/agents.lock, fetch + merge only.
 #   deploy-all.sh --check-child   only the cloud-u-linux mirror (see check-child.sh)
 #   deploy-all.sh --check   change nothing; exit 1 when any mirror differs from the SoT.
 # Env: BASE (clone root, default /home/user), MSG (commit subject), NO_PUSH=1 (commit only).
@@ -163,6 +164,24 @@ run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
   return 0
 }
 
+# The per-repo lock every agent uses (.git/agents.lock), held until unlock_repo. A caller that already holds it
+# (deploy-all run inside flock) passes the descriptor down: reuse it. Refuses an open rebase or merge.
+LOCK=""; OWN_LOCK=""
+lock_repo() { # <repo>
+  local f
+  LOCK=""; OWN_LOCK=""
+  for f in /proc/$$/fd/*; do [ "$f" -ef "$1/.git/agents.lock" ] && LOCK="${f##*/}"; done
+  [ -n "$LOCK" ] || { exec {LOCK}>>"$1/.git/agents.lock" && OWN_LOCK=1; } || return 1
+  flock -w "${LOCK_WAIT:-300}" "$LOCK" || return 1
+  [ ! -e "$1/.git/rebase-merge" ] && [ ! -e "$1/.git/rebase-apply" ] && [ ! -e "$1/.git/MERGE_HEAD" ]
+}
+unlock_repo() { [ -z "$OWN_LOCK" ] || exec {LOCK}>&-; OWN_LOCK=""; }
+update_repo() { # <repo>  fetch + merge; a conflicting merge is aborted (1). An unreachable origin is left to the push.
+  git -C "$1" fetch -q origin main >/dev/null 2>&1 || return 0
+  git -C "$1" merge -q --no-edit FETCH_HEAD >/dev/null 2>&1 && return 0
+  git -C "$1" merge --abort >/dev/null 2>&1; return 1
+}
+
 ok=0; fail=""
 # 1. this repo
 run_engine "$HOME_REPO" || fail="$fail $(basename "$HOME_REPO")(engine)"
@@ -171,8 +190,10 @@ sync_child || fail="$fail cloud-u-linux(sync)"
 # 3. every other repo with a clone
 while read -r d; do
   r=$(basename "$d")
+  unlock_repo
+  lock_repo "$d" || { fail="$fail $r(locked-or-unfinished-merge)"; continue; }
   if [ "$d" != "$HOME_REPO" ]; then
-    git -C "$d" pull -q --no-rebase --no-edit origin main >/dev/null 2>&1
+    update_repo "$d" || { fail="$fail $r(merge)"; continue; }
     boot=0   # skeleton repo = no manifest yet, or the bootstrap manifest unchanged
     m="$d/_dotfiles/apps/src/manifest.json"
     if [ ! -f "$m" ] && git -C "$d" cat-file -e ":_dotfiles/apps/src/manifest.json" 2>/dev/null; then
@@ -208,9 +229,10 @@ $TRAILER" -- "${paths[@]}" >/dev/null 2>&1 || { fail="$fail $r(commit)"; continu
   if [ "${NO_PUSH:-}" = 1 ]; then ok=$((ok+1)); continue; fi
   if git -C "$d" push -q origin main >/dev/null 2>&1; then ok=$((ok+1)); else fail="$fail $r(push)"; fi
 done < <(repos)
+unlock_repo
 # 4. cloud-u-linux child: commit + push the generated mirror (not in mirror-repos.txt)
 C="${CHILD%/da_my-ai/data/claude}"
-if [ -d "$C/.git" ]; then
+if [ -d "$C/.git" ] && { lock_repo "$C" || { fail="$fail cloud-u-linux(locked-or-unfinished-merge)"; false; }; }; then
   git -C "$C" add -A -- da_my-ai/data/claude da_my-ai/engines/dotfiles/deploy-dotfiles.sh 2>/dev/null
   if ! git -C "$C" diff --cached --quiet -- da_my-ai/data/claude da_my-ai/engines/dotfiles/deploy-dotfiles.sh; then
     git -C "$C" commit -q -m "$MSG
