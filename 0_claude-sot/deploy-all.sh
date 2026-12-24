@@ -45,13 +45,16 @@ sync_optin() { # <repo>  copy the owner's catalog into the repo (no-op without t
 }
 # #2110: .mcp.json is a mirror path now (router only, rendered by the engine from mcp-policy.json .router).
 
+# A worktree's .git is a file: the lock and the identity of a repo are those of its common git dir.
+common_dir() { (cd "$1" && cd "$(git rev-parse --git-common-dir)" && pwd -P) 2>/dev/null; }
+
 repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clone
   # mirror-repos.txt line: <github-name> [<clone-dir-name>]  (second column only when the
   # local clone keeps an older folder name, e.g. cloudy-u-linux cloud-u-linux)
   echo "$HOME_REPO"
   grep -vE '^\s*(#|$)' "$SOT/mirror-repos.txt" | while read -r name alias _; do
     r="${alias:-${name##*/}}"
-    d="$BASE/$r"; [ -d "$d/.git" ] && [ "$d" != "$HOME_REPO" ] && echo "$d"
+    d="$BASE/$r"; [ -d "$d/.git" ] && [ "$(common_dir "$d")" != "$(common_dir "$HOME_REPO")" ] && echo "$d"
   done
 }
 
@@ -168,12 +171,13 @@ run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
 # (deploy-all run inside flock) passes the descriptor down: reuse it. Refuses an open rebase or merge.
 LOCK=""; OWN_LOCK=""
 lock_repo() { # <repo>
-  local f
-  LOCK=""; OWN_LOCK=""
-  for f in /proc/$$/fd/*; do [ "$f" -ef "$1/.git/agents.lock" ] && LOCK="${f##*/}"; done
-  [ -n "$LOCK" ] || { exec {LOCK}>>"$1/.git/agents.lock" && OWN_LOCK=1; } || return 1
+  local f g
+  LOCK=""; OWN_LOCK=""; g="$(common_dir "$1")"
+  for f in /proc/$$/fd/*; do [ "$f" -ef "$g/agents.lock" ] && LOCK="${f##*/}"; done
+  [ -n "$LOCK" ] || { exec {LOCK}>>"$g/agents.lock" && OWN_LOCK=1; } || return 1
   flock -w "${LOCK_WAIT:-300}" "$LOCK" || return 1
-  [ ! -e "$1/.git/rebase-merge" ] && [ ! -e "$1/.git/rebase-apply" ] && [ ! -e "$1/.git/MERGE_HEAD" ]
+  g="$(cd "$1" && cd "$(git rev-parse --git-dir)" && pwd -P)"
+  [ ! -e "$g/rebase-merge" ] && [ ! -e "$g/rebase-apply" ] && [ ! -e "$g/MERGE_HEAD" ]
 }
 unlock_repo() { [ -z "$OWN_LOCK" ] || exec {LOCK}>&-; OWN_LOCK=""; }
 update_repo() { # <repo>  fetch + merge; a conflicting merge is aborted (1). An unreachable origin is left to the push.
@@ -203,7 +207,7 @@ agents_lock() {   # <repo>...
         _agents_lock_held "$l" && continue
         exec {fd}>>"$l" || return 1
         flock -w "${LOCK_WAIT:-600}" "$fd" || { echo "agents-lock: $l is still held after ${LOCK_WAIT:-600} s" >&2; return 1; }
-    done < <(for r in "$@"; do [ -d "$r/.git" ] && echo "$(cd "$r/.git" && pwd -P)/agents.lock"; done | LC_ALL=C sort -u)
+    done < <(for r in "$@"; do [ -e "$r/.git" ] && echo "$(common_dir "$r")/agents.lock"; done | LC_ALL=C sort -u)
 }
 # <<< agents-lock
 # every repo this run writes, locked before the first write and held to the end (lock_repo below then reuses the descriptor)
@@ -255,7 +259,7 @@ while read -r d; do
 
 $TRAILER" -- "${paths[@]}" >/dev/null 2>&1 || { fail="$fail $r(commit)"; continue; }
   if [ "${NO_PUSH:-}" = 1 ]; then ok=$((ok+1)); continue; fi
-  if git -C "$d" push -q origin main >/dev/null 2>&1; then ok=$((ok+1)); else fail="$fail $r(push)"; fi
+  if git -C "$d" push -q origin HEAD:main >/dev/null 2>&1; then ok=$((ok+1)); else fail="$fail $r(push)"; fi
 done < <(repos)
 unlock_repo
 # 4. cloud-u-linux child: commit + push the generated mirror (not in mirror-repos.txt)
