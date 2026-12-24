@@ -54,7 +54,7 @@ repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clo
   echo "$HOME_REPO"
   grep -vE '^\s*(#|$)' "$SOT/mirror-repos.txt" | while read -r name alias _; do
     r="${alias:-${name##*/}}"
-    d="$BASE/$r"; [ -d "$d/.git" ] && [ "$(common_dir "$d")" != "$(common_dir "$HOME_REPO")" ] && echo "$d"
+    d="$BASE/$r"; [ -e "$d/.git" ] && [ "$(common_dir "$d")" != "$(common_dir "$HOME_REPO")" ] && echo "$d"
   done
 }
 
