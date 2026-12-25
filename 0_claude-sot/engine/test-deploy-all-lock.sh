@@ -4,12 +4,12 @@
 set -uo pipefail
 SOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LIB="$(mktemp)"
-sed -n '/^# >>> agents-lock$/,/^# <<< agents-lock$/p' "$SOT/deploy-all.sh" > "$LIB"
+{ grep '^common_dir() ' "$SOT/deploy-all.sh"; sed -n '/^# >>> agents-lock$/,/^# <<< agents-lock$/p' "$SOT/deploy-all.sh"; } > "$LIB"
 FAILURES=0
 ok()   { printf 'ok     %s\n' "$1"; }
 fail() { printf 'FAIL   %s\n' "$1"; FAILURES=$((FAILURES + 1)); }
 T="$(mktemp -d)"; trap 'rm -rf "$T" "$LIB"' EXIT
-mkdir -p "$T/a/.git" "$T/b/.git"
+git init -q "$T/a"; git init -q "$T/b"   # common_dir asks git where each repo's lock lives
 # a stand-in run: lock, mark start, work, mark end. $@ = repos in the order given
 printf '%s\n' '. "$LIB"' 'agents_lock "$@" || exit 1' 'echo start >> "$LOG"; sleep 1; echo end >> "$LOG"' > "$T/run.sh"
 export LIB LOG="$T/log"

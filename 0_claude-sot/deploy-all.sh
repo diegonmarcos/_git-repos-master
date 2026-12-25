@@ -9,6 +9,7 @@
 #                           it under the repo's .git/agents.lock, fetch + merge only.
 #   deploy-all.sh --check-child   only the cloud-u-linux mirror (see check-child.sh)
 #   deploy-all.sh --check   change nothing; exit 1 when any mirror differs from the SoT.
+#   Every mode exits 3 when this checkout is behind origin/main (#2380).
 # Env: BASE (clone root, default /home/user), MSG (commit subject), NO_PUSH=1 (commit only).
 [ -n "${BASH_VERSION:-}" ] || exec bash "$0" "$@"
 set -u
@@ -44,6 +45,19 @@ sync_optin() { # <repo>  copy the owner's catalog into the repo (no-op without t
   rm -f "$t"; return 0
 }
 # #2110: .mcp.json is a mirror path now (router only, rendered by the engine from mcp-policy.json .router).
+
+# #2380 a source behind origin/main would regenerate every mirror from an old SoT and revert what others pushed: refuse, in
+# every mode. An unreachable origin is judged by the last fetched origin/main. Guard: engine/test-deploy-all-stale.sh.
+source_current() {
+  local n
+  git -C "$HOME_REPO" fetch -q origin main >/dev/null 2>&1 || echo "deploy-all: origin not reachable, comparing with the last fetch" >&2
+  git -C "$HOME_REPO" rev-parse -q --verify refs/remotes/origin/main >/dev/null 2>&1 || return 0
+  n="$(git -C "$HOME_REPO" rev-list --count HEAD..refs/remotes/origin/main)" || return 1
+  [ "$n" = 0 ] && return 0
+  echo "deploy-all: the source ($HOME_REPO) is $n commit(s) behind origin/main; merge origin/main and run again. Nothing was changed." >&2
+  return 1
+}
+source_current || exit 3
 
 # A worktree's .git is a file: the lock and the identity of a repo are those of its common git dir.
 common_dir() { (cd "$1" && cd "$(git rev-parse --git-common-dir)" && pwd -P) 2>/dev/null; }
