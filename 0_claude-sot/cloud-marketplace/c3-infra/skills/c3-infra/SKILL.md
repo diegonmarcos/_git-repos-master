@@ -37,6 +37,7 @@ The plugin is split into profiles (rules/plugin-profiles.md): with an `agent_id`
 | rules/session-survival.md | shared | dead shell recovery, disk, /tmp, one clone per repo and one worktree per agent |
 | rules/security.md | shared | secrets, gitleaks, geo-fence, MCP auth |
 | rules/plugin-profiles.md | shared | profiles, hook categories, detection, the AGI catalog |
+| rules/agent-tracker.md | shared | every session, subagent and fleet agent in Stores > Agents: events, payload, privacy, API, states, UI |
 | rules/owner.md | orchestration | workflow, reporting, quality, publication |
 | rules/backlog.md | orchestration | tickets: schema, build, test, push, closing, phone check |
 | rules/agents.md | orchestration | orchestration, token budget, lean agents, tools |

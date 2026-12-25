@@ -5336,7 +5336,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/ai-usage-post.sh",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
             "timeout": 5
           },
           {
@@ -5372,7 +5372,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/ai-usage-post.sh",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
             "timeout": 5
           },
           {
@@ -5410,7 +5410,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/ai-usage-post.sh",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
             "timeout": 5
           }
         ]
@@ -5433,7 +5433,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/ai-usage-post.sh",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
             "timeout": 5
           },
           {
@@ -5454,9 +5454,36 @@
         ]
       }
     ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
     "PostToolUse": [
       {
         "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/agent-tracker.sh",
+            "timeout": 5
+          },
           {
             "type": "command",
             "command": "\"$CLAUDE_PROJECT_DIR/.claude/hooks/c3\"/ai-usage-beacon.sh ensure",

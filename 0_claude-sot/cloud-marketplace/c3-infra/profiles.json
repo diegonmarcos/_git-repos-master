@@ -181,6 +181,25 @@
    "script": "no-env-dump.sh"
   },
   {
+   "id": "agent-tracker",
+   "kind": "hook",
+   "profile": "shared",
+   "path": "profiles/shared/hooks/agent-tracker.sh",
+   "category": "tracker",
+   "events": [
+    "SessionStart",
+    "UserPromptSubmit",
+    "Stop",
+    "SessionEnd",
+    "SubagentStart",
+    "SubagentStop",
+    "PostToolUse"
+   ],
+   "description": "Publishes every session and subagent to Stores > Agents",
+   "blocks_or_posts": "posts ids, event, tool name, repo and host; never blocks",
+   "script": "agent-tracker.sh"
+  },
+  {
    "id": "principles-guard",
    "kind": "hook",
    "profile": "shared",
@@ -252,14 +271,10 @@
    "path": "profiles/shared/hooks/ai-usage-post.sh",
    "category": "usage",
    "events": [
-    "SessionStart",
-    "UserPromptSubmit",
-    "Stop",
-    "StopFailure",
-    "SessionEnd"
+    "StopFailure"
    ],
-   "description": "AI usage posts and the session heartbeat behind Stores > Agents",
-   "blocks_or_posts": "posts usage and the session heartbeat; never blocks",
+   "description": "AI usage posts, and the authenticated post leg the agent tracker uses",
+   "blocks_or_posts": "posts usage; never blocks",
    "script": "ai-usage-post.sh"
   },
   {
@@ -405,6 +420,12 @@
    "kind": "rule",
    "profile": "shared",
    "path": "profiles/shared/rules/plugin-profiles.md"
+  },
+  {
+   "id": "rules-agent-tracker",
+   "kind": "rule",
+   "profile": "shared",
+   "path": "profiles/shared/rules/agent-tracker.md"
   },
   {
    "id": "rules-owner",
