@@ -1,0 +1,41 @@
+name: propagate-gh-token-repo
+# #2302: one GitHub token for every repo, under one secret name, GH_TOKEN_REPO.
+# Reads THIS repo's secrets.GH_TOKEN_REPO and writes it as GH_TOKEN_REPO into every
+# repo of 0_claude-sot/mirror-repos.txt. No workflow of this repo referenced another
+# GitHub token secret, so the owner pastes the value here once. The value goes to
+# gh on stdin and is never echoed. A repo that fails turns the run red.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: propagate-gh-token-repo
+
+jobs:
+  propagate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 0_claude-sot
+
+      - name: Set GH_TOKEN_REPO in every listed repo
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_REPO }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -u
+          [ -n "$GH_TOKEN" ] || { echo "::error::GH_TOKEN_REPO is not set"; exit 1; }
+          ok=0; failed=""
+          while read -r repo _; do
+            case "$repo" in ''|'#'*) continue ;; esac
+            if printf '%s' "$GH_TOKEN" | gh secret set GH_TOKEN_REPO --repo "$OWNER/$repo"; then
+              echo "OK   $repo"; ok=$((ok+1))
+            else
+              echo "::error::FAIL $repo"; failed="$failed $repo"
+            fi
+          done < 0_claude-sot/mirror-repos.txt
+          echo "set in $ok repo(s); failed:${failed:- none}"
+          [ -z "$failed" ] && [ "$ok" -gt 0 ]
