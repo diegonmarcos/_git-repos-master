@@ -1,0 +1,1 @@
+../profiles/shared/hooks/_profile.sh

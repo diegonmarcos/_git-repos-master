@@ -1,0 +1,1 @@
+../../../profiles/shared/rules/plugin-profiles.md

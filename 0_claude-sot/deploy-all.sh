@@ -22,7 +22,7 @@ Claude-Session: https://claude.ai/code/session_0172rQF2sCRHaeMtr1E7pzQ8}"
 CHILD="${CLOUD_U_LINUX_REPO:-$BASE/cloud-u-linux}/da_my-ai/data/claude"
 # engine/ and deploy-all.sh only make sense inside the SoT repo: not copied to the child mirror.
 # Paths a mirror run may stage (nothing else).
-MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/hooks/c3 .claude/agents-memory .claude/settings.json
+MIRROR_PATHS=(.claude/agents .claude/skills/c3-infra .claude/skills/c3-worker .claude/skills/c3-orchestrate .claude/skills/c3-android .claude/skills/c3-fleet .claude/skills/c3-containers .claude/skills/c3-mail .claude/hooks/c3 .claude/agents-memory .claude/settings.json
   .claude/mcp-auth-headers.sh .claude/mcp-connect.mjs .claude/mcp-optin.json
   _dotfiles/apps/src/claude _dotfiles/apps/dist/dotfiles/claude
   .mcp.json _dotfiles/apps/src/root/mcp.json _dotfiles/apps/dist/dotfiles/root/mcp.json
@@ -94,7 +94,7 @@ header() { printf '<!-- GENERATED from _git-repos-master/0_claude-sot, DO NOT ED
 sync_child() { # cloud-u-linux da_my-ai/data/claude = SoT + README header
   [ -d "$(dirname "$CHILD")" ] || { echo "child: no cloud-u-linux clone, skipped"; return 0; }
   mkdir -p "$CHILD" && find "$CHILD" -mindepth 1 -delete || return 1
-  ( cd "$SOT" && tar cf - --exclude=./engine --exclude=./deploy-all.sh --exclude=./README.md . ) | ( cd "$CHILD" && tar xf - ) || return 1
+  ( cd "$SOT" && tar chf - --exclude=./engine --exclude=./deploy-all.sh --exclude=./README.md . ) | ( cd "$CHILD" && tar xf - ) || return 1
   { header; cat "$SOT/README.md"; } > "$CHILD/README.md"
   sync_engine
   sync_account
