@@ -1,0 +1,127 @@
+{
+ "build_repo": "cloud-me-pvt-cgc",
+ "private": [
+  "CG-galaxy-gaia",
+  "CG-unity",
+  "_git-lfs____",
+  "cloud-me-pvt-cgc",
+  "cloud-me-pvt-configs",
+  "cloud-me-pvt-data",
+  "cloud-me-pvt-my-ai",
+  "cloud-me-pvt-notes",
+  "cloud-me-pvt-tasks",
+  "cloud-me-pvt-vault",
+  "cloudy-a-docs",
+  "cloudy_db_LFS",
+  "lecole-42-projects",
+  "lecole-42_dev"
+ ],
+ "public": [
+  "_git-repos-master",
+  "cloudy-t-infra",
+  "cloudy-u-android",
+  "cloudy-u-containers",
+  "cloudy-u-containers_cgc"
+ ],
+ "whole_tree": {
+  "cloud-me-pvt-data/cloud-guards.yml": "every tester runs over the whole tree",
+  "cloud-me-pvt-data/pages.yml": "publishes the staged tree of the whole repository",
+  "cloud-me-pvt-data/sync-submodules.yml": "follows the submodules on any push",
+  "cloud-me-pvt-vault/vault-security-guard.yml": "leak scan of every file",
+  "cloud-me-pvt-my-ai/session-guards.yml": "runs every declared guard over the whole repository"
+ },
+ "pending": {
+  "CG-galaxy-gaia/build-dist.yml": "job build: build.sh build; job build: git push; job build: timeout-minutes missing or over 10",
+  "CG-galaxy-gaia/convert-assets.yml": "job convert: git push; job convert: timeout-minutes missing or over 10",
+  "CG-galaxy-gaia/publish-to-front.yml": "job publish: git push; job publish: npm install; job publish: timeout-minutes missing or over 10",
+  "CG-galaxy-gaia/seg-depth-metadata.yml": "job generate: git push; job generate: timeout-minutes missing or over 10",
+  "cloud-me-pvt-configs/bake-buro-packs.yml": "job bake: timeout-minutes missing or over 10",
+  "cloud-me-pvt-configs/ship-boot-cache.yml": "job make-public: timeout-minutes missing or over 10; job ship-arch-passthrough: timeout-minutes missing or over 10; job ship-deb-passthrough: timeout-minutes missing or over 10; job ship-fedora-passthrough: timeout-minutes missing or over 10; job ship-nix-cache: nix build; job ship-nix-cache: timeout-minutes missing or over 10",
+  "cloud-me-pvt-configs/ship-waydroid-container.yml": "job build-push: build.sh build; job build-push: timeout-minutes missing or over 10",
+  "cloud-me-pvt-configs/ship_nix-flakes_desktop_hm.yaml": "job build: timeout-minutes missing or over 10; job build: upload-artifact",
+  "cloud-me-pvt-configs/ship_nix-flakes_desktop_nixos.yaml": "job build: timeout-minutes missing or over 10; job build: upload-artifact",
+  "cloud-me-pvt-configs/ship_nix-flakes_dev-store.yaml": "job build: timeout-minutes missing or over 10; job build: upload-artifact",
+  "cloud-me-pvt-configs/ship_nix-flakes_termux.yaml": "job build: timeout-minutes missing or over 10; job build: upload-artifact",
+  "cloud-me-pvt-data/cloud-health.yml": "job health: docker compose; job health: git push; job health: timeout-minutes missing or over 10",
+  "cloud-me-pvt-data/cloud-security.yml": "job recon-mesh: docker compose; job recon-mesh: timeout-minutes missing or over 10; job recon-mesh: upload-artifact; job recon: docker build; job recon: docker compose; job recon: timeout-minutes missing or over 10; job recon: upload-artifact",
+  "cloud-me-pvt-data/pages.yml": "job build: timeout-minutes missing or over 10; job build: upload-pages-artifact; job deploy: deploy-pages; job deploy: timeout-minutes missing or over 10",
+  "cloud-me-pvt-data/sync-submodules.yml": "job sync: git push; job sync: timeout-minutes missing or over 10",
+  "cloud-me-pvt-vault/buro-signing-keygen.yml": "job keygen: git push",
+  "cloud-me-pvt-vault/fleet-ssh-keygen.yml": "job keygen: git push",
+  "cloud-me-pvt-vault/vault-db-backup-freshness.yml": "job freshness: timeout-minutes missing or over 10",
+  "cloud-me-pvt-vault/vault-db-backup.yml": "job backup: docker build; job backup: timeout-minutes missing or over 10",
+  "cloud-me-pvt-vault/vault-delivery.yml": "job build: timeout-minutes missing or over 10; job build: upload-artifact; job test: timeout-minutes missing or over 10",
+  "cloud-me-pvt-vault/vault-emit.yml": "job emit: /dispatches; job emit: git push; job emit: timeout-minutes missing or over 10",
+  "cloud-me-pvt-vault/vault-ingest-age.yml": "job ingest: git push",
+  "cloud-me-pvt-vault/vault-local-seal.yml": "job seal: git push; job seal: timeout-minutes missing or over 10",
+  "cloudy_db_LFS/import-media.yml": "job import: git push; job import: timeout-minutes missing or over 10"
+ },
+ "public_baseline": {
+  "cloudy-t-infra/fleet-ssh-verify.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/fleet-token-apply.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/gcp-billing-sku.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/gcp-incident-forensics.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/gcp-vm-project-audit.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/github-secrets-sync.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/lint-pipeline.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/lint-secrets-coverage.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/ship-wrangler.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/sops-copy.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/sops-cover.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/sops-gen-sshkey.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/sso-oidc-deliver.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/sso-oidc-issue.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/vault-emit-sections.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/vault-mtls-issue.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/vault-provision.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-t-infra/vault-rotate-secret.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-u-containers/fleet-token-distribute.yml": [
+   "cloud-me-pvt-vault"
+  ],
+  "cloudy-u-containers_cgc/cgc-db-index.yml": [
+   "cloud-me-pvt-data",
+   "cloud-me-pvt-my-ai"
+  ]
+ },
+ "public_repo_allow": {
+  "cloudy-u-android": [
+   "cloud-me-pvt-vault"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+name: private-repo-actions-guard
+# #2437 proves the guard itself (planted defects are red). The guard reads private workflows only on the fleet: Dagu
+# ops_private-repo-jobs runs it daily over every declared repo; this public job never checks out a private repo.
+on:
+  push:
+    branches: [main]
+    paths: ['9_others/ci-guards/**', '.github/workflows/private-repo-actions-guard.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: private-repo-actions-guard
+  cancel-in-progress: true
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: 9_others/ci-guards
+      - run: python3 9_others/ci-guards/private-repo-actions-guard.py --selftest
