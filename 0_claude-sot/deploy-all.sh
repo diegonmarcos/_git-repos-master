@@ -158,11 +158,22 @@ sync_layout_sources() { # <repo>
   return 0
 }
 
+# The engine lays .claude/ over what is there, so a hook removed from the SoT would linger in every mirror (#2332): drop what
+# the refreshed src/claude no longer holds, in the two trees that are wholly this SoT's.
+prune_mirror() { # <repo>
+  local d f
+  for d in hooks/c3 skills/c3-infra; do
+    [ -d "$1/_dotfiles/apps/src/claude/$d" ] && [ -d "$1/.claude/$d" ] || continue
+    ( cd "$1/.claude" && find "$d" -type f ) | while IFS= read -r f; do [ -e "$1/_dotfiles/apps/src/claude/$f" ] || rm -f "$1/.claude/$f"; done
+  done
+}
+
 run_engine() { # <repo>  regenerate the mirrors of one repo from the SoT
   sync_optin "$1"
   ( cd "$1" && CLAUDE_SOT_DIR="$SOT" sh "$ENGINE" _dotfiles/apps/src _dotfiles/apps/dist/dotfiles . >/dev/null 2>&1 ) || return 1
   # #2110: .mcp.json is no longer restored; with mcp-policy.json .router.only it is the router-only render.
   [ "$(jq -r '.router.only // false' "$SOT/mcp-policy.json" 2>/dev/null)" = true ] || git -C "$1" checkout -q -- .mcp.json 2>/dev/null
+  prune_mirror "$1"
   sync_layout_sources "$1"
   return 0
 }
