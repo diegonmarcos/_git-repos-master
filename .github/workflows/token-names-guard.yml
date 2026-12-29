@@ -1,0 +1,36 @@
+name: token-names-guard
+# #2302 one cross-repo token secret (GH_TOKEN_REPO); every other GitHub token name needs a declared reason
+# in 9_others/ci-guards/token-names.json. Only public repos are checked out.
+on:
+  push:
+    branches: [main]
+    paths: ['9_others/ci-guards/token-names*', '.github/workflows/**']
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: token-names-guard
+  cancel-in-progress: true
+jobs:
+  token-names:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: diegonmarcos/cloudy-t-infra, path: .repos/cloudy-t-infra, sparse-checkout: .github}
+      - uses: actions/checkout@v4
+        with: {repository: diegonmarcos/cloudy-u-containers, path: .repos/cloudy-u-containers, sparse-checkout: .github}
+      - uses: actions/checkout@v4
+        with: {repository: diegonmarcos/cloudy-u-containers_cgc, path: .repos/cloudy-u-containers_cgc, sparse-checkout: .github}
+      - uses: actions/checkout@v4
+        with: {repository: diegonmarcos/cloudy-u-linux, path: .repos/cloudy-u-linux, sparse-checkout: .github}
+      - uses: actions/checkout@v4
+        with: {repository: diegonmarcos/cloudy-u-android, path: .repos/cloudy-u-android, sparse-checkout: .github}
+      - run: python3 9_others/ci-guards/token-names-guard.py --selftest
+      - run: |
+          set -- _git-repos-master=.
+          for r in cloudy-t-infra cloudy-u-containers cloudy-u-containers_cgc cloudy-u-linux cloudy-u-android; do set -- "$@" "$r=.repos/$r"; done
+          python3 9_others/ci-guards/token-names-guard.py "$@"
