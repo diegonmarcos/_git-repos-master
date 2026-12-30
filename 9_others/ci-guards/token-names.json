@@ -1,18 +1,11 @@
 {
  "exceptions": {
-  "cloudy-t-infra/CLOUD_INFRA_DISPATCH_TOKEN": "scoped dispatch token; guard test_dispatch_credential_scope.sh bans a full-scope token for dispatch (#149, #359)",
-  "cloudy-u-containers/CLOUD_INFRA_DISPATCH_TOKEN": "same scoped dispatch token",
   "cloudy-u-containers_cgc/CLOUD_INFRA_DISPATCH_TOKEN": "same scoped dispatch token",
-  "cloudy-t-infra/GHCR_PULL_TOKEN": "read:packages only, forwarded to the VMs; a full-scope token must not reach hosts",
-  "cloudy-t-infra/CGC_GHCR_PAT": "named only in a ship-reconcile comment about the removed fallback",
-  "cloudy-u-containers/CLOUD_WEBAPPS_DISPATCH_TOKEN": "dispatch token, kept scoped like the infra one",
-  "cloudy-u-containers/GH_FLEET_TOKEN": "#2170 fine-grained distribution, refuses a classic token by design",
   "cloudy-u-linux/FLEET_READ_TOKEN": "read-only token; a full-scope one would widen it",
   "cloudy-u-linux/GHCR_TOKEN": "package push only, falls back to GITHUB_TOKEN",
   "cloudy-u-android/ANDROID_SIGNING_VAULT_TOKEN": "vault signing-key read; pending, every Ship workflow reads it",
   "cloudy-u-android/BITWARDEN_PACKAGES_TOKEN": "pending, third-party package read",
   "cloudy-u-android/GHCR_TOKEN": "pending",
-  "cloudy-u-android/PORTAL_DISPATCH_TOKEN": "pending",
-  "cloudy-t-infra/PORTAL_DISPATCH_TOKEN": "named only in the fleet-signal action description"
+  "cloudy-u-android/PORTAL_DISPATCH_TOKEN": "pending"
  }
 }
