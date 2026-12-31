@@ -62,14 +62,15 @@ source_current || exit 3
 # A worktree's .git is a file: the lock and the identity of a repo are those of its common git dir.
 common_dir() { (cd "$1" && cd "$(git rev-parse --git-common-dir)" && pwd -P) 2>/dev/null; }
 
-repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clone
+repos() { # repo dirs, this repo first, then mirror-repos.txt entries with a clone, cloud-u-linux last: its push starts
+  # mirror-drift CI, which clones every other repo, so those must already be pushed
   # mirror-repos.txt line: <github-name> [<clone-dir-name>]  (second column only when the
   # local clone keeps an older folder name, e.g. cloudy-u-linux cloud-u-linux)
   echo "$HOME_REPO"
   grep -vE '^\s*(#|$)' "$SOT/mirror-repos.txt" | while read -r name alias _; do
     r="${alias:-${name##*/}}"
     d="$BASE/$r"; [ -e "$d/.git" ] && [ "$(common_dir "$d")" != "$(common_dir "$HOME_REPO")" ] && echo "$d"
-  done
+  done | awk -v c="${CHILD%/da_my-ai/data/claude}" '$0 == c {l = $0; next} 1; END {if (l != "") print l}'
 }
 
 # Paths staged in addition to MIRROR_PATHS for a repo whose skeleton this run created.
