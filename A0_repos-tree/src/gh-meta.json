@@ -535,7 +535,7 @@
    "archived": false,
    "html_url": "https://github.com/diegonmarcos/cloudy-u-containers_cgc"
   },
-  "cloudy-u-desktop": {
+  "cloud-me-pub-stack": {
    "description": "penguins does have wings, but those are divers and swimmers!",
    "language": "Shell",
    "topics": [],
@@ -546,7 +546,7 @@
    "updated_at": "2026-11-06T17:16:23Z",
    "size": 423047,
    "archived": false,
-   "html_url": "https://github.com/diegonmarcos/cloudy-u-desktop"
+   "html_url": "https://github.com/diegonmarcos/cloud-me-pub-stack"
   },
   "cloudy-u-linux": {
    "description": "Linux desktop applications (split from cloud-unix d*/da*/db* trees)",

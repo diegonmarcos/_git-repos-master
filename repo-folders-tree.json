@@ -37714,10 +37714,10 @@
        },
        {
         "code": "1.1.3.2.1",
-        "name": "cloudy-u-desktop",
+        "name": "cloud-me-pub-stack",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/cloudy-u-desktop",
+        "url": "https://github.com/diegonmarcos/cloud-me-pub-stack",
         "status": "ok",
         "source": "github-api",
         "head": "5f7badd79ad05108155b519e88fbf956682431b5",
@@ -42445,10 +42445,10 @@
           "target": "../../cloudy-u-containers_cgc"
          },
          {
-          "name": "cloudy-u-desktop",
+          "name": "cloud-me-pub-stack",
           "type": "symlink",
           "size": 22,
-          "target": "../../cloudy-u-desktop"
+          "target": "../../cloud-me-pub-stack"
          },
          {
           "name": "cloudy-u-linux",
@@ -61519,10 +61519,10 @@
       "target": "../../cloudy-u-containers_cgc"
      },
      {
-      "name": "cloudy-u-desktop",
+      "name": "cloud-me-pub-stack",
       "type": "symlink",
       "size": 22,
-      "target": "../../cloudy-u-desktop"
+      "target": "../../cloud-me-pub-stack"
      },
      {
       "name": "cloudy-u-linux",

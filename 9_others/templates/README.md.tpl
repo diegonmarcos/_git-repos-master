@@ -38,7 +38,7 @@ The committed symlinks sit in one folder per area or project, named `<code>.<Nam
 
 ```
 0_registry/clone.sh                        # what exists here, what does not
-0_registry/clone.sh cloudy-u-desktop cloud-me-pvt-notes # clone those two
+0_registry/clone.sh cloud-me-pub-stack cloud-me-pvt-notes # clone those two
 0_registry/clone.sh --group {{farm_example}}    # clone a whole folder (sub-folders included)
 0_registry/clone.sh --all                  # everything
 ```

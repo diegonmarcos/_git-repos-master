@@ -140,7 +140,7 @@ _git-repos-master/
     cloudy-u-android
     cloudy-u-containers
     cloudy-u-containers_cgc
-    cloudy-u-desktop
+    cloud-me-pub-stack
     cloudy-u-linux
   1.2.Cloud-me/
     Pub/
@@ -225,7 +225,7 @@ _git-repos-master/
 
 ```
 0_registry/clone.sh                        # what exists here, what does not
-0_registry/clone.sh cloudy-u-desktop cloud-me-pvt-notes # clone those two
+0_registry/clone.sh cloud-me-pub-stack cloud-me-pvt-notes # clone those two
 0_registry/clone.sh --group 5.Lecole-42    # clone a whole folder (sub-folders included)
 0_registry/clone.sh --all                  # everything
 ```
@@ -268,7 +268,7 @@ Every repo except this one carries its hub as a git submodule at `0_hub/<hub>` (
 | `1.1.2.3.1` | [cloudy-a-docs](https://github.com/diegonmarcos/cloudy-a-docs) | Unix | Cloudy | — | C3 | cloudy-___ | 🔒 private | 🍃 Leaf.y | Cloud docs: RoadMap, Backlog (p-backlog) and Architecture, split out of cloud-me-my-ai |
 | `1.1.3.1.1` | [cloudy-u-containers](https://github.com/diegonmarcos/cloudy-u-containers) | Unix | Cloudy | — | Linux | cloudy-___ | 🌐 public | 🍃 Leaf.y | Container service definitions for the cloud fleet (split from cloud-infra/a_solutions) |
 | `1.1.3.1.2` | [cloudy-u-containers_cgc](https://github.com/diegonmarcos/cloudy-u-containers_cgc) | Unix | Cloudy | — | Linux | cloudy-___ | 🌐 public | 🍃 Leaf.y | Public half of the cgc code knowledge graph pipeline: octocode indexes of the public repos -> GHCR -> cloud-cgc-pub-mcp. Split out of cloud-u-containers / cloud-infra. |
-| `1.1.3.2.1` | [cloudy-u-desktop](https://github.com/diegonmarcos/cloudy-u-desktop) | Unix | Cloudy | — | Linux | cloudy-___ | 🌐 public | 🍃 Leaf.y | penguins does have wings, but those are divers and swimmers! |
+| `1.1.3.2.1` | [cloud-me-pub-stack](https://github.com/diegonmarcos/cloud-me-pub-stack) | Unix | Cloudy | — | Linux | cloudy-___ | 🌐 public | 🍃 Leaf.y | penguins does have wings, but those are divers and swimmers! |
 | `1.1.3.2.2` | [cloudy-u-linux](https://github.com/diegonmarcos/cloudy-u-linux) | Unix | Cloudy | — | Linux | cloudy-___ | 🌐 public | 🍃 Leaf.y | Linux desktop applications (split from cloud-unix d*/da*/db* trees) |
 | `1.1.4.1` | [cloudy-h-webapps-mob](https://github.com/diegonmarcos/cloudy-h-webapps-mob) | Unix | Cloudy | — | WebApps | cloudy-___ | 🌐 public | 🍃 Leaf.y | Cloud web apps: the SuperApp + fleet mimic (/cloud-webapps/) and the C3 console (/cloudy-c3/), one SvelteKit workspace |
 | `1.1.4.2` | [cloudy-h-webapps-desk](https://github.com/diegonmarcos/cloudy-h-webapps-desk) | Unix | Cloudy | — | WebApps | cloudy-___ | 🌐 public | 🍃 Leaf.y | Cloud web apps, desktop: the cloudy-webdesktop site at /cloud-desktop/, plus the c_Suite sources (split from front-projects, #1072) |

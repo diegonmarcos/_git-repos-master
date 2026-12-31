@@ -37,7 +37,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
       - [[cloudy-u-android]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-containers]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-containers_cgc]] · 🌐 public · Cloudy · 💻 code
-      - [[cloudy-u-desktop]] · 🌐 public · Cloudy · 💻 code
+      - [[cloud-me-pub-stack]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-linux]] · 🌐 public · Cloudy · 💻 code
   - 📁 **1.2.Cloud-me/** · Cloud-Me (1.2): hub cloud-me-___ and its members. The owner's personal cloud: public profiles and shared data, private configs, data and secrets.
     - **[[cloud-me-___]]** · 🌐 public · Cloud-Me · 💻 code
@@ -180,7 +180,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[cloudy-u-android]] | `1.1.1.1` | code | no | no | 🌐 public | Cloudy | Kotlin | Android Parallel Space / Virtual Engine — data-ownership workspace built on the cloud/ declarative framework |
 | [[cloudy-u-containers]] | `1.1.3.1.1` | code | no | no | 🌐 public | Cloudy | TypeScript | Container service definitions for the cloud fleet (split from cloud-infra/a_solutions) |
 | [[cloudy-u-containers_cgc]] | `1.1.3.1.2` | code | no | no | 🌐 public | Cloudy | Shell | Public half of the cgc code knowledge graph pipeline: octocode indexes of the public repos -> GHCR -> cloud-cgc-pub-mcp. Split out of cloud-u-containers / cloud-infra. |
-| [[cloudy-u-desktop]] | `1.1.3.2.1` | code | no | no | 🌐 public | Cloudy | Shell | penguins does have wings, but those are divers and swimmers! |
+| [[cloud-me-pub-stack]] | `1.1.3.2.1` | code | no | no | 🌐 public | Cloudy | Shell | penguins does have wings, but those are divers and swimmers! |
 | [[cloudy-u-linux]] | `1.1.3.2.2` | code | no | no | 🌐 public | Cloudy | Python | Linux desktop applications (split from cloud-unix d*/da*/db* trees) |
 | [[cloud-me-___]] | `1.2.0` | code | no | no | 🌐 public | Cloud-Me | Shell | cloud-me hub: the owner's configs across the cloud — links the cloud-me-pub-___ and cloud-me-pvt-___ hubs |
 | [[cloud-me-pub-___]] | `1.2.1.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pub hub: index of the public cloud-me family |
@@ -292,7 +292,7 @@ graph LR
   n_cloudy_u_android["cloudy-u-android"]
   n_cloudy_u_containers["cloudy-u-containers"]
   n_cloudy_u_containers_cgc["cloudy-u-containers_cgc"]
-  n_cloudy_u_desktop["cloudy-u-desktop"]
+  n_cloudy_u_desktop["cloud-me-pub-stack"]
   n_cloudy_u_linux["cloudy-u-linux"]
   n_group_1_2_Cloud_me["1.2.Cloud-me/"]
   n_cloud_me____["cloud-me-___"]

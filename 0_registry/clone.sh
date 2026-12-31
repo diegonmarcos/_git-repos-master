@@ -16,7 +16,7 @@
 # This repo is an INDEX, not a container. Clones live outside it (in
 # $CLOUD_GIT_BASE, default ~/cloud-shared-store/git) and appear here as symlinks:
 #
-#     repo-master/1.1.Cloudy/cloudy-u-desktop            ->  ~/cloud-shared-store/git/cloudy-u-desktop
+#     repo-master/1.1.Cloudy/cloud-me-pub-stack            ->  ~/cloud-shared-store/git/cloud-me-pub-stack
 #     repo-master/1.2.Cloud-me/Pvt/cloud-me-pvt-vault     ->  ~/cloud-shared-store/git/cloud-me-pvt-vault
 #
 # Every repo in the registry has a link, committed, whether or not you have

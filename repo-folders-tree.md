@@ -7171,7 +7171,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 5.7 KiB
         - `README.md` · 1.2 KiB
-      - **[cloudy-u-desktop](https://github.com/diegonmarcos/cloudy-u-desktop)** · 🌐 public
+      - **[cloud-me-pub-stack](https://github.com/diegonmarcos/cloud-me-pub-stack)** · 🌐 public
         - 📁 `_aac_dev-phone-arm`
           - 📁 `0_DOCS`
             - 📁 `local_s21`
