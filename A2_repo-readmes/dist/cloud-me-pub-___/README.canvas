@@ -27,7 +27,7 @@
       "x": 20,
       "y": 190,
       "width": 1380,
-      "height": 570,
+      "height": 800,
       "color": "5"
     },
     {
@@ -126,6 +126,26 @@
       "text": "**cloud-me-pub-shared**\ncode · 🌐 public · 1.2.1.2.1\nFront group b_MyData (split from front-projects, #1072)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-shared)",
       "x": 1060,
       "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "04c9a13833422465",
+      "type": "group",
+      "label": "1.2.1.3 Stack",
+      "x": 40,
+      "y": 760,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "cd60053cf8e03223",
+      "type": "text",
+      "text": "**cloud-me-pub-stack**\ncode · 🌐 public · 1.2.1.3.1\npenguins does have wings, but those are divers and swimmers!\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-stack)",
+      "x": 60,
+      "y": 800,
       "width": 300,
       "height": 130,
       "color": "4"
@@ -440,6 +460,14 @@
       "fromSide": "right",
       "toNode": "1397f5aa6c931a12",
       "toSide": "left",
+      "color": "3"
+    },
+    {
+      "id": "602075b5325837ff",
+      "fromNode": "dd60315a192070c9",
+      "fromSide": "bottom",
+      "toNode": "cd60053cf8e03223",
+      "toSide": "top",
       "color": "3"
     },
     {

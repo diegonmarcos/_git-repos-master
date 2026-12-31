@@ -14,7 +14,6 @@
         <repo name="cloudy-u-android" farm="1.1.Cloudy" project="Cloudy" field="Unix" family="Android" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloudy-u-android" kind="code"/>
         <repo name="cloudy-u-containers" farm="1.1.Cloudy" project="Cloudy" field="Unix" family="Linux" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloudy-u-containers" kind="code"/>
         <repo name="cloudy-u-containers_cgc" farm="1.1.Cloudy" project="Cloudy" field="Unix" family="Linux" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloudy-u-containers_cgc" kind="code"/>
-        <repo name="cloud-me-pub-stack" farm="1.1.Cloudy" project="Cloudy" field="Unix" family="Linux" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloud-me-pub-stack" kind="code"/>
         <repo name="cloudy-u-linux" farm="1.1.Cloudy" project="Cloudy" field="Unix" family="Linux" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloudy-u-linux" kind="code"/>
       </hub>
     </group>
@@ -32,6 +31,7 @@
               </hub>
             </group>
             <repo name="cloud-me-pub-shared" farm="1.2.Cloud-me/Pub" project="Cloud-Me" field="Unix" family="Shared" subcategory="Pub" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloud-me-pub-shared" kind="code"/>
+            <repo name="cloud-me-pub-stack" farm="1.2.Cloud-me/Pub" project="Cloud-Me" field="Unix" family="Stack" subcategory="Pub" visibility="public" developer="Leaf.y" url="https://github.com/diegonmarcos/cloud-me-pub-stack" kind="code"/>
           </hub>
         </group>
         <group name="Pvt" path="1.2.Cloud-me/Pvt">

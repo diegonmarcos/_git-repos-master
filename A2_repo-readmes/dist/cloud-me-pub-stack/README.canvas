@@ -1,0 +1,538 @@
+{
+  "nodes": [
+    {
+      "id": "fff64baf5cabee53",
+      "type": "group",
+      "label": "1.2 Cloud-Me",
+      "x": 0,
+      "y": 0,
+      "width": 2180,
+      "height": 1320,
+      "color": "5"
+    },
+    {
+      "id": "d563a13519d9c3bc",
+      "type": "text",
+      "text": "**cloud-me-___**\nhub · 🌐 public · 1.2.0\ncloud-me hub: the owner's configs across the cloud — links the cloud-me-pub-___ and cloud-me-pvt-___ hubs\n[GitHub](https://github.com/diegonmarcos/cloud-me-___)",
+      "x": 20,
+      "y": 40,
+      "width": 300,
+      "height": 130,
+      "color": "6"
+    },
+    {
+      "id": "f385dba69a970b63",
+      "type": "group",
+      "label": "1.2.1 Pub",
+      "x": 20,
+      "y": 190,
+      "width": 1380,
+      "height": 800,
+      "color": "5"
+    },
+    {
+      "id": "97c447353f232cba",
+      "type": "text",
+      "text": "**cloud-me-pub-___**\nhub · 🌐 public · 1.2.1.0\nCloud-Me-Pub hub: index of the public cloud-me family\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-___)",
+      "x": 40,
+      "y": 230,
+      "width": 300,
+      "height": 130,
+      "color": "6"
+    },
+    {
+      "id": "cf283daac76bef87",
+      "type": "group",
+      "label": "1.2.1.1 Profiles",
+      "x": 40,
+      "y": 380,
+      "width": 980,
+      "height": 360,
+      "color": "2"
+    },
+    {
+      "id": "219c2ed11c232015",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-___**\nhub · 🌐 public · 1.2.1.1.0\nFront group b_Profiles (split from front-projects, #1072)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-___)",
+      "x": 60,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "6"
+    },
+    {
+      "id": "fa01bb173ad50672",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-_lnktree**\nhtml · 🌐 public · 1.2.1.1.1\nLinktree site (split from Me-Profiles)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-_lnktree)",
+      "x": 380,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "a63c1fce2f205755",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-leaf.y**\nhtml · 🌐 public · 1.2.1.1.2\nLeaf.y — company site\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-leaf.y)",
+      "x": 700,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "3e62f491a7593eb4",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-nexus.z**\nhtml · 🌐 public · 1.2.1.1.3\nNexus.z — company site\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-nexus.z)",
+      "x": 60,
+      "y": 570,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "a89b3744b2b4498b",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-prf-prs**\nhtml · 🌐 public · 1.2.1.1.4\nProfessional and personal profiles (split from Me-Profiles)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-prf-prs)",
+      "x": 380,
+      "y": 570,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "dd15ec1688a92173",
+      "type": "text",
+      "text": "**cloud-me-pub-profiles-stark.x**\nhtml · 🌐 public · 1.2.1.1.5\nStark.x — company site\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-stark.x)",
+      "x": 700,
+      "y": 570,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "b2baf19355e5d1d9",
+      "type": "group",
+      "label": "1.2.1.2 Shared",
+      "x": 1040,
+      "y": 380,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "3c5d4a8d747a2c53",
+      "type": "text",
+      "text": "**cloud-me-pub-shared**\ncode · 🌐 public · 1.2.1.2.1\nFront group b_MyData (split from front-projects, #1072)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-shared)",
+      "x": 1060,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "b4aa2e7793790ece",
+      "type": "group",
+      "label": "1.2.1.3 Stack",
+      "x": 40,
+      "y": 760,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "7025964f996183c6",
+      "type": "text",
+      "text": "**cloud-me-pub-stack**  ◀ THIS REPO\ncode · 🌐 public · 1.2.1.3.1\npenguins does have wings, but those are divers and swimmers!\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-stack)",
+      "x": 60,
+      "y": 800,
+      "width": 300,
+      "height": 130,
+      "color": "3"
+    },
+    {
+      "id": "239d088ccdaa0236",
+      "type": "group",
+      "label": "1.2.2 Pvt",
+      "x": 1420,
+      "y": 190,
+      "width": 740,
+      "height": 1110,
+      "color": "5"
+    },
+    {
+      "id": "afc88cbad4f76623",
+      "type": "text",
+      "text": "**cloud-me-pvt-___**\nhub · 🌐 public · 1.2.2.0\nCloud-Me-Pvt hub: index of the private cloud-me family\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-___)",
+      "x": 1440,
+      "y": 230,
+      "width": 300,
+      "height": 130,
+      "color": "6"
+    },
+    {
+      "id": "54864aa5b1de9c16",
+      "type": "group",
+      "label": "1.2.2.1 AI Memory",
+      "x": 1440,
+      "y": 380,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "19fa80f30b99bab9",
+      "type": "text",
+      "text": "**cloud-me-pvt-my-ai**\nai memory · 🔒 private · 1.2.2.1.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-my-ai)",
+      "x": 1460,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "8d4d84fb1dc55357",
+      "type": "group",
+      "label": "1.2.2.2 CGC",
+      "x": 1800,
+      "y": 380,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "90ffd487b55ee6ca",
+      "type": "text",
+      "text": "**cloud-me-pvt-cgc**\ncode · 🔒 private · 1.2.2.2.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-cgc)",
+      "x": 1820,
+      "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "5e58eef8dc626016",
+      "type": "group",
+      "label": "1.2.2.3 Configs",
+      "x": 1440,
+      "y": 610,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "d35eb3749da1194c",
+      "type": "text",
+      "text": "**cloud-me-pvt-configs**\ncode · 🔒 private · 1.2.2.3.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-configs)",
+      "x": 1460,
+      "y": 650,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "66b49e260f8d19d0",
+      "type": "group",
+      "label": "1.2.2.4 Data",
+      "x": 1800,
+      "y": 610,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "fe1eeaba1c16722b",
+      "type": "text",
+      "text": "**cloud-me-pvt-data**\ncode · 🔒 private · 1.2.2.4.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-data)",
+      "x": 1820,
+      "y": 650,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "72360a743feabbbb",
+      "type": "group",
+      "label": "1.2.2.5 Notes",
+      "x": 1440,
+      "y": 840,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "1616d88f78ee7a0b",
+      "type": "text",
+      "text": "**cloud-me-pvt-notes**\ncode · 🔒 private · 1.2.2.5.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-notes)",
+      "x": 1460,
+      "y": 880,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "e83caabab181f125",
+      "type": "group",
+      "label": "1.2.2.6 Vault",
+      "x": 1800,
+      "y": 840,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "b5e9692a112e23b0",
+      "type": "text",
+      "text": "**cloud-me-pvt-vault**\ncode · 🔒 private · 1.2.2.6.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-vault)",
+      "x": 1820,
+      "y": 880,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "82e3843454e4b14a",
+      "type": "group",
+      "label": "1.2.2.7 Tasks",
+      "x": 1440,
+      "y": 1070,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "5f25989ee52f0c04",
+      "type": "text",
+      "text": "**cloud-me-pvt-tasks**\ncode · 🔒 private · 1.2.2.7.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-tasks)",
+      "x": 1460,
+      "y": 1110,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "b3b950d32972bd4f",
+      "type": "link",
+      "url": "https://github.com/diegonmarcos/cloud-me-pub-stack",
+      "x": 2260,
+      "y": 800,
+      "width": 320,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "5bd9fde5825f379e",
+      "type": "link",
+      "url": "https://diegonmarcos.com/",
+      "x": 2260,
+      "y": 880,
+      "width": 320,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "676459fcd2e63e9a",
+      "type": "link",
+      "url": "https://diegonmarcos.github.io/",
+      "x": 2260,
+      "y": 960,
+      "width": 320,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "913ee594a4a3f568",
+      "type": "link",
+      "url": "https://raw.githubusercontent.com/diegonmarcos/cloud-me-pub-stack/main/README.html",
+      "x": 2260,
+      "y": 1040,
+      "width": 320,
+      "height": 60,
+      "color": "5"
+    },
+    {
+      "id": "d9ffe35db74e1096",
+      "type": "text",
+      "x": 2260,
+      "y": 650,
+      "width": 320,
+      "height": 120,
+      "color": "5",
+      "text": "**cloud-me-pub-stack** README.canvas\nrepos under 1.2 Cloud-Me\nyellow = this repo, purple = hub, green = public, red = private\ngenerated by _git-repos-master build.sh"
+    }
+  ],
+  "edges": [
+    {
+      "id": "53793297228d8e72",
+      "fromNode": "7025964f996183c6",
+      "fromSide": "right",
+      "toNode": "b3b950d32972bd4f",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "GitHub"
+    },
+    {
+      "id": "7c53b08a75579a52",
+      "fromNode": "7025964f996183c6",
+      "fromSide": "right",
+      "toNode": "5bd9fde5825f379e",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Pages"
+    },
+    {
+      "id": "f1c0f7cdb55ea18b",
+      "fromNode": "7025964f996183c6",
+      "fromSide": "right",
+      "toNode": "676459fcd2e63e9a",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "Domain page"
+    },
+    {
+      "id": "a434b2f67e5ef904",
+      "fromNode": "7025964f996183c6",
+      "fromSide": "right",
+      "toNode": "913ee594a4a3f568",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "README.html (raw)"
+    },
+    {
+      "id": "5e46ed225d0a012f",
+      "fromNode": "d563a13519d9c3bc",
+      "fromSide": "bottom",
+      "toNode": "97c447353f232cba",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "d01263d96c5e0ca9",
+      "fromNode": "97c447353f232cba",
+      "fromSide": "bottom",
+      "toNode": "219c2ed11c232015",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "c06a6636d415f71d",
+      "fromNode": "219c2ed11c232015",
+      "fromSide": "right",
+      "toNode": "fa01bb173ad50672",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "ea266100e8b80f81",
+      "fromNode": "219c2ed11c232015",
+      "fromSide": "right",
+      "toNode": "a63c1fce2f205755",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "75ae65d24eee55f8",
+      "fromNode": "219c2ed11c232015",
+      "fromSide": "bottom",
+      "toNode": "3e62f491a7593eb4",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "fd7e5c9f776c7af6",
+      "fromNode": "219c2ed11c232015",
+      "fromSide": "right",
+      "toNode": "a89b3744b2b4498b",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "a2547033bf29bfec",
+      "fromNode": "219c2ed11c232015",
+      "fromSide": "right",
+      "toNode": "dd15ec1688a92173",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "6aa692f04ace5b19",
+      "fromNode": "97c447353f232cba",
+      "fromSide": "right",
+      "toNode": "3c5d4a8d747a2c53",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "dca13b2fea1644ca",
+      "fromNode": "97c447353f232cba",
+      "fromSide": "bottom",
+      "toNode": "7025964f996183c6",
+      "toSide": "top",
+      "color": "3"
+    },
+    {
+      "id": "9c54b81a510cac7d",
+      "fromNode": "d563a13519d9c3bc",
+      "fromSide": "right",
+      "toNode": "afc88cbad4f76623",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "a16feb0c33ca16f4",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "bottom",
+      "toNode": "19fa80f30b99bab9",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "8f30479973ad89dc",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "right",
+      "toNode": "90ffd487b55ee6ca",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "a7967c0617121a06",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "bottom",
+      "toNode": "d35eb3749da1194c",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "8485e4b48ee62462",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "right",
+      "toNode": "fe1eeaba1c16722b",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "af430e1ec2e6c99f",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "bottom",
+      "toNode": "1616d88f78ee7a0b",
+      "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "b38785deec5768e2",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "right",
+      "toNode": "b5e9692a112e23b0",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
+      "id": "0351967b6224a25d",
+      "fromNode": "afc88cbad4f76623",
+      "fromSide": "bottom",
+      "toNode": "5f25989ee52f0c04",
+      "toSide": "top",
+      "color": "1"
+    }
+  ]
+}

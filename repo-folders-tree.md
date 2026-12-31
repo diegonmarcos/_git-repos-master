@@ -7171,343 +7171,6 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 5.7 KiB
         - `README.md` · 1.2 KiB
-      - **[cloud-me-pub-stack](https://github.com/diegonmarcos/cloud-me-pub-stack)** · 🌐 public
-        - 📁 `_aac_dev-phone-arm`
-          - 📁 `0_DOCS`
-            - 📁 `local_s21`
-            - 📁 `local_SurfacePro8`
-          - 📁 `data`
-            - `apks.json` · 1.8 KiB
-            - `permissions.json` · 669 B
-            - `profiles.json` · 669 B
-            - `scopes.json` · 720 B
-            - `settings.json` · 428 B
-          - 📁 `lib`
-            - `_engine.sh` · 1.8 KiB
-            - `apply-permissions.sh` · 1.1 KiB
-            - `apply-scopes.sh` · 1.3 KiB
-            - `apply-settings.sh` · 939 B
-            - `flash-rom.sh` · 1.1 KiB
-            - `install-apks.sh` · 1.4 KiB
-            - `reconcile-profiles.sh` · 1.1 KiB
-            - `test.sh` · 2.7 KiB
-          - 📁 `src`
-            - `flake.nix` · 1.9 KiB
-          - `.gitignore` · 43 B
-          - `build.json` · 1.2 KiB
-          - `build.sh` · 1.1 KiB
-        - 📁 `_dotfiles`
-          - 📁 `apps`
-            - 📁 `dist`
-            - 📁 `src`
-            - 📁 `test`
-          - 📁 `git`
-            - 📁 `dist`
-            - 📁 `src`
-            - 📁 `test`
-          - `deploy.sh` · 1.7 KiB
-        - 📁 `.claude`
-          - 📁 `agents`
-            - `build.md` · 585 B
-            - `explore.md` · 581 B
-            - `general-purpose.md` · 382 B
-            - `infra.md` · 539 B
-            - `ops.md` · 658 B
-            - `README.md` · 2.4 KiB
-            - `review.md` · 537 B
-          - 📁 `hooks`
-            - 📁 `c3`
-          - 📁 `skills`
-            - 📁 `c3-infra`
-          - `mcp-auth-headers.sh` · 8.1 KiB
-          - `mcp-connect.mjs` · 5.5 KiB
-          - `SESSION-SURVIVAL.md` · 1.6 KiB
-          - `settings.json` · 13.9 KiB
-        - 📁 `.githooks`
-          - `history-gate` · 3.0 KiB
-          - `leak-scan` · 3.6 KiB
-          - `pre-commit` · 1.4 KiB
-          - `pre-push` · 1.4 KiB
-          - `purged-history` · 1.1 KiB
-        - 📁 `.github`
-          - 📁 `workflows`
-            - 📁 `hooks`
-            - 📁 `scripts`
-            - `jev-hooks-tests.yml` · 852 B
-            - `leak-scan.yml` · 6.4 KiB
-            - `ship-builders.yml` · 12.2 KiB
-            - `ship-cloud-terminal.yml` · 3.4 KiB
-            - `ship-containers.yml` · 2.7 KiB
-            - `ship-my-konsole-iso.yml` · 8.5 KiB
-            - `update-flake-hashes.yml` · 6.5 KiB
-        - 📁 `.obsidian`
-          - `app.json` · 35 B
-          - `appearance.json` · 2 B
-          - `core-plugins.json` · 696 B
-        - 📁 `.vscode`
-          - `extensions.json` · 454 B
-          - `settings.json` · 1.3 KiB
-        - 📁 `0_______________________________`
-          - `.gitkeep` · 0 B
-        - 📁 `0_hub`
-          - 📦 `cloudy-___` (submodule)
-        - 📁 `1_cicd`
-          - 📁 `dist`
-            - 📁 `scripts`
-            - `ship-builders.yml` · 12.2 KiB
-            - `ship-cloud-terminal.yml` · 3.4 KiB
-            - `ship-containers.yml` · 2.7 KiB
-            - `ship-my-konsole-iso.yml` · 8.5 KiB
-            - `update-flake-hashes.yml` · 6.5 KiB
-          - 📁 `src`
-            - 📁 `cicd`
-            - 📁 `patches`
-            - 📁 `scripts`
-        - 📁 `1_reports`
-          - `.gitkeep` · 0 B
-        - 📁 `2_sops`
-          - `sops.yaml` · 183 B
-        - 📁 `9_others`
-          - 📁 `dist`
-            - 📁 `data`
-            - 📁 `test`
-          - 📁 `src`
-            - 📁 `data`
-            - `deploy-dotfiles.sh` · 11.5 KiB
-            - `engine-traps.sh` · 3.8 KiB
-            - `ensure-deps.sh` · 5.8 KiB
-            - `generated-header.json` · 3.5 KiB
-            - `inject-header.sh` · 10.9 KiB
-          - 📁 `test`
-            - `test_framework.sh` · 2.2 KiB
-          - 🔗 `build.sh` → `../1_cicd/src/scripts/unix-ship-repo-workflow-engine.sh` · 55 B
-        - 📁 `a_OS-TERRAFORM_______________________________`
-          - `a.md` · 0 B
-        - 📁 `a0_docs`
-          - 📁 `z_dotfiles_src`
-            - 📁 `editors`
-            - 📁 `git`
-            - 📁 `shells`
-            - `config.json` · 6.5 KiB
-            - `deploy-remote.sh` · 4.1 KiB
-            - `first-boot.sh` · 3.0 KiB
-            - `inject.sh` · 19.4 KiB
-          - `ARCHITECTURE.md` · 17.8 KiB
-          - `DISK_LAYOUT.md` · 14.4 KiB
-          - `ISOLATION_LAYERS.md` · 29.8 KiB
-          - `PERSONAL_SPACE.md` · 16.1 KiB
-          - `README.md` · 1.5 KiB
-          - `ROADMAP.md` · 13.1 KiB
-          - `TOOLS_basic.md` · 6.4 KiB
-          - `TOOLS_min.md` · 7.5 KiB
-          - `TOOLS.md` · 6.4 KiB
-        - 📁 `a0_tasks`
-          - `.gitkeep` · 0 B
-          - `PLAN_cloud-comms-constellation.md` · 15.9 KiB
-          - `PLAN_cloud-dialer-call-providers.md` · 4.6 KiB
-          - `PLAN_cloud-dialer-self-updater.md` · 5.0 KiB
-          - `PLAN_cloud-ide-constellation.md` · 19.1 KiB
-          - `PLAN_cloud-media-center.md` · 6.6 KiB
-          - `PLAN_dev-store-split.md` · 8.6 KiB
-          - `PLAN_plasma-kwin-dropin-path-poison.md` · 6.5 KiB
-          - `PLAN_refind-mykonsole-p8-populate.md` · 3.9 KiB
-        - 📁 `b_OS-HOME-MANAGER_______________________________`
-          - `a.md` · 0 B
-        - 📁 `c_UNIX-infra_______________________________`
-          - `a.md` · 0 B
-        - 📁 `ca_containers_user`
-          - 📁 `dist`
-            - `Containerfile.deb-apt` · 7.5 KiB
-            - `Containerfile.deb-nix` · 10.3 KiB
-            - `distrobox.ini` · 735 B
-            - `first-start.sh` · 3.1 KiB
-            - `flake.lock` · 564 B
-            - `flake.nix` · 5.9 KiB
-          - 📁 `src`
-            - `Containerfile.deb-apt` · 7.5 KiB
-            - `Containerfile.deb-nix` · 10.3 KiB
-            - `distrobox.ini` · 735 B
-            - `first-start.sh` · 3.1 KiB
-            - `flake.lock` · 564 B
-            - `flake.nix` · 5.9 KiB
-          - `build.json` · 1.9 KiB
-          - `build.sh` · 11.1 KiB
-        - 📁 `cb_containers-builders`
-          - 📁 `.claude`
-            - `settings.local.json` · 454 B
-          - 📁 `dist`
-            - 📁 `docker`
-            - `cloud-builder.nix` · 3.0 KiB
-            - `docker-deps.sh` · 765 B
-            - `Dockerfile.apt` · 7.1 KiB
-            - `Dockerfile.x-deb-nixhm` · 6.5 KiB
-            - `flake.lock` · 1.6 KiB
-            - `flake.nix` · 9.2 KiB
-            - `test-no-stale-result.sh` · 2.1 KiB
-          - 📁 `src`
-            - 📁 `docker`
-            - `cloud-builder.nix` · 3.0 KiB
-            - `Dockerfile.apt` · 7.1 KiB
-            - `Dockerfile.x-deb-nixhm` · 6.5 KiB
-            - `flake.lock` · 1.6 KiB
-            - `flake.nix` · 9.2 KiB
-            - `test-no-stale-result.sh` · 2.1 KiB
-          - `.gitignore` · 385 B
-          - `build.json` · 734 B
-          - `build.sh` · 26.0 KiB
-        - 📁 `ea_cloud-superapp`
-          - 📁 `dist`
-            - `Cloud-SuperApp-debug.apk` · 6.2 MiB
-            - `Cloud-SuperApp.apk` · 7.8 MiB
-            - `superapp-debug.apk` · 6.2 MiB
-        - 📁 `fa_garmin-watchface`
-          - 📁 `faces`
-            - 📁 `2-circles`
-        - 📁 `I_______________________________`
-          - `.gitkeep` · 0 B
-        - 📁 `z_______________________________`
-          - `.gitkeep` · 0 B
-        - 📁 `z_archive`
-          - 📁 `0_spec`
-            - 📁 `cb_container_gui`
-            - `HANDOFF.md` · 18.7 KiB
-          - 📁 `a_kinoite_host`
-            - 📁 `0_spec`
-            - 📁 `1_oci`
-            - 📁 `2_raw`
-            - 📁 `3_deploy`
-            - `build.sh` · 55.1 KiB
-          - 📁 `aa_nixos-surface_host_0_spec-pre-refind`
-            - `architecture.md` · 36.3 KiB
-            - `CHANGES-2026-01-08.md` · 4.3 KiB
-            - `ISSUES-STATUS.md` · 6.9 KiB
-            - `REDIRECT.md` · 1.6 KiB
-            - `task_1.md` · 4.5 KiB
-            - `USER-MANUAL.md` · 6.2 KiB
-          - 📁 `ab_arch-surface_fallback_desk`
-            - 📁 `bootstrap`
-            - `install_log.md` · 73 B
-            - `install.json` · 2.7 KiB
-            - `install.md` · 2.9 KiB
-            - `install.sh` · 8.7 KiB
-            - `install.tar` · 30.0 KiB
-            - `REDIRECT.md` · 1.2 KiB
-            - `SETUP.md` · 4.6 KiB
-            - `TOOLS.md` · 10.7 KiB
-          - 📁 `ae_mobile_image`
-            - `blissos-vm.xml` · 4.1 KiB
-            - `extract-samsung-apps.sh` · 1.5 KiB
-            - `install-apps.sh` · 2.1 KiB
-            - `OVMF_VARS.fd` · 528.0 KiB
-            - `README.md` · 7.7 KiB
-            - `run-qemu.sh` · 625 B
-            - `SAMSUNG_MIGRATION.md` · 4.5 KiB
-            - `setup.sh` · 4.0 KiB
-          - 📁 `ca_container_cli`
-            - `build.json` · 251 B
-            - `build.sh` · 5.6 KiB
-            - `Containerfile` · 5.3 KiB
-            - `podman-compose.yml` · 1.4 KiB
-          - 📁 `da_app_cli`
-            - 📁 `docs`
-            - 📁 `nix`
-            - 📁 `poetry_venv_1`
-            - 📁 `scripts`
-            - `Containerfile` · 2.6 KiB
-            - `MIGRATION_PLAN.md` · 6.7 KiB
-            - `README.md` · 4.5 KiB
-            - `spec.md` · 2.9 KiB
-          - 📁 `da_app_gui`
-            - `Containerfile` · 1.9 KiB
-            - `docker-compose.yml` · 1.8 KiB
-            - `export-apps.sh` · 1.2 KiB
-            - `README.md` · 2.6 KiB
-            - `setup.sh` · 2.9 KiB
-          - 📁 `da_cloud-terminal`
-            - 📁 `dist`
-            - 📁 `frontend`
-            - 📁 `src`
-            - 📁 `src-tauri`
-            - `.gitignore` · 214 B
-            - `build.json` · 1.2 KiB
-            - `build.sh` · 14.6 KiB
-            - `flake.lock` · 1.5 KiB
-            - `flake.nix` · 2.8 KiB
-            - `package-lock.json` · 17.2 KiB
-            - `package.json` · 474 B
-          - 📁 `da_redroid`
-            - 📁 `src`
-            - `.gitignore` · 22 B
-            - `build.json` · 27.2 KiB
-            - `build.sh` · 38.2 KiB
-            - `README.md` · 3.0 KiB
-          - 📁 `da_waydroid-apps`
-            - 📁 `src`
-            - `.gitignore` · 22 B
-            - `build.json` · 23.3 KiB
-            - `build.sh` · 23.9 KiB
-            - `README.md` · 4.4 KiB
-          - 📁 `da_waydroid-sensors`
-            - 📁 `src`
-            - `.gitignore` · 22 B
-            - `build.json` · 5.8 KiB
-            - `build.sh` · 13.1 KiB
-            - `README.md` · 3.1 KiB
-          - 📁 `db_apps_gui_2`
-            - 📁 `0.spec`
-            - 📁 `apps_profiles`
-            - 📁 `dist_docker`
-            - 📁 `dist_host`
-            - 📁 `src_docker`
-            - 📁 `src_host`
-            - 📁 `src_podman`
-            - `build.sh` · 15.3 KiB
-            - 🔗 `dist_podman` → `/shared/@images/b_apps/dist_podman` · 34 B
-          - 📁 `dd_ops_scripts`
-            - `file_list.md` · 3.3 MiB
-            - 🔗 `gcl.json` → `/home/diego/mnt_git/tools/Git/gcl.json` · 38 B
-            - 🔗 `gcl.sh` → `/home/diego/mnt_git/tools/Git/gcl.sh` · 36 B
-            - `mount.json` · 2.0 KiB
-            - `mount.sh` · 32.1 KiB
-            - `sync.json` · 818 B
-            - `sync.sh` · 48.2 KiB
-          - 📁 `ea_cloud-comms`
-            - 📁 `contract`
-            - 📁 `data`
-            - 📁 `forks`
-            - 📁 `hub`
-            - 📁 `test`
-            - `build.gradle` · 434 B
-            - `build.json` · 23.4 KiB
-            - `flake.lock` · 1.5 KiB
-            - `flake.nix` · 3.6 KiB
-            - `gradle.properties` · 321 B
-            - `README.md` · 4.2 KiB
-            - `settings.gradle` · 1.0 KiB
-            - `ship-cloud-comms.yml` · 8.3 KiB
-          - 📁 `ea_cloud-ide`
-            - 📁 `contract`
-            - 📁 `forks`
-            - 📁 `hub`
-          - `0_docs-CHECKLIST-2026-01-06.md` · 13.2 KiB
-        - `.cwd_restore` · 7 B
-        - `.gitattributes` · 2.0 KiB
-        - `.gitignore` · 13.1 KiB
-        - `.gitleaks.toml` · 4.1 KiB
-        - `.gitmodules` · 2.6 KiB
-        - `.mcp.json` · 1.1 KiB
-        - `.sops.yaml` · 183 B
-        - `CLAUDE.md` · 86 B
-        - 📦 `I_cloud` (submodule)
-        - `LICENSE` · 4.5 KiB
-        - `LICENSING.md` · 2.8 KiB
-        - `main.tf` · 33.7 KiB
-        - `PLAN-resource-bouncer.md` · 11.6 KiB
-        - `README.md` · 11.6 KiB
-        - `rescue-chroot-nixos.sh` · 13.0 KiB
-        - `SIGNING.md` · 3.2 KiB
-        - `TASKS.md` · 3.2 KiB
-        - `unix-chroot.sh` · 10.2 KiB
       - **[cloudy-u-linux](https://github.com/diegonmarcos/cloudy-u-linux)** · 🌐 public
         - 📁 `.claude`
           - 📁 `agents`
@@ -8425,6 +8088,343 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
             - 🔗 `1_cicd` → `0_deployer/1_cicd` · 17 B
             - `README.md` · 424 B
             - `SPLIT-PATHS.txt` · 162 B
+          - **[cloud-me-pub-stack](https://github.com/diegonmarcos/cloud-me-pub-stack)** · 🌐 public
+            - 📁 `_aac_dev-phone-arm`
+              - 📁 `0_DOCS`
+                - 📁 `local_s21`
+                - 📁 `local_SurfacePro8`
+              - 📁 `data`
+                - `apks.json` · 1.8 KiB
+                - `permissions.json` · 669 B
+                - `profiles.json` · 669 B
+                - `scopes.json` · 720 B
+                - `settings.json` · 428 B
+              - 📁 `lib`
+                - `_engine.sh` · 1.8 KiB
+                - `apply-permissions.sh` · 1.1 KiB
+                - `apply-scopes.sh` · 1.3 KiB
+                - `apply-settings.sh` · 939 B
+                - `flash-rom.sh` · 1.1 KiB
+                - `install-apks.sh` · 1.4 KiB
+                - `reconcile-profiles.sh` · 1.1 KiB
+                - `test.sh` · 2.7 KiB
+              - 📁 `src`
+                - `flake.nix` · 1.9 KiB
+              - `.gitignore` · 43 B
+              - `build.json` · 1.2 KiB
+              - `build.sh` · 1.1 KiB
+            - 📁 `_dotfiles`
+              - 📁 `apps`
+                - 📁 `dist`
+                - 📁 `src`
+                - 📁 `test`
+              - 📁 `git`
+                - 📁 `dist`
+                - 📁 `src`
+                - 📁 `test`
+              - `deploy.sh` · 1.7 KiB
+            - 📁 `.claude`
+              - 📁 `agents`
+                - `build.md` · 585 B
+                - `explore.md` · 581 B
+                - `general-purpose.md` · 382 B
+                - `infra.md` · 539 B
+                - `ops.md` · 658 B
+                - `README.md` · 2.4 KiB
+                - `review.md` · 537 B
+              - 📁 `hooks`
+                - 📁 `c3`
+              - 📁 `skills`
+                - 📁 `c3-infra`
+              - `mcp-auth-headers.sh` · 8.1 KiB
+              - `mcp-connect.mjs` · 5.5 KiB
+              - `SESSION-SURVIVAL.md` · 1.6 KiB
+              - `settings.json` · 13.9 KiB
+            - 📁 `.githooks`
+              - `history-gate` · 3.0 KiB
+              - `leak-scan` · 3.6 KiB
+              - `pre-commit` · 1.4 KiB
+              - `pre-push` · 1.4 KiB
+              - `purged-history` · 1.1 KiB
+            - 📁 `.github`
+              - 📁 `workflows`
+                - 📁 `hooks`
+                - 📁 `scripts`
+                - `jev-hooks-tests.yml` · 852 B
+                - `leak-scan.yml` · 6.4 KiB
+                - `ship-builders.yml` · 12.2 KiB
+                - `ship-cloud-terminal.yml` · 3.4 KiB
+                - `ship-containers.yml` · 2.7 KiB
+                - `ship-my-konsole-iso.yml` · 8.5 KiB
+                - `update-flake-hashes.yml` · 6.5 KiB
+            - 📁 `.obsidian`
+              - `app.json` · 35 B
+              - `appearance.json` · 2 B
+              - `core-plugins.json` · 696 B
+            - 📁 `.vscode`
+              - `extensions.json` · 454 B
+              - `settings.json` · 1.3 KiB
+            - 📁 `0_______________________________`
+              - `.gitkeep` · 0 B
+            - 📁 `0_hub`
+              - 📦 `cloudy-___` (submodule)
+            - 📁 `1_cicd`
+              - 📁 `dist`
+                - 📁 `scripts`
+                - `ship-builders.yml` · 12.2 KiB
+                - `ship-cloud-terminal.yml` · 3.4 KiB
+                - `ship-containers.yml` · 2.7 KiB
+                - `ship-my-konsole-iso.yml` · 8.5 KiB
+                - `update-flake-hashes.yml` · 6.5 KiB
+              - 📁 `src`
+                - 📁 `cicd`
+                - 📁 `patches`
+                - 📁 `scripts`
+            - 📁 `1_reports`
+              - `.gitkeep` · 0 B
+            - 📁 `2_sops`
+              - `sops.yaml` · 183 B
+            - 📁 `9_others`
+              - 📁 `dist`
+                - 📁 `data`
+                - 📁 `test`
+              - 📁 `src`
+                - 📁 `data`
+                - `deploy-dotfiles.sh` · 11.5 KiB
+                - `engine-traps.sh` · 3.8 KiB
+                - `ensure-deps.sh` · 5.8 KiB
+                - `generated-header.json` · 3.5 KiB
+                - `inject-header.sh` · 10.9 KiB
+              - 📁 `test`
+                - `test_framework.sh` · 2.2 KiB
+              - 🔗 `build.sh` → `../1_cicd/src/scripts/unix-ship-repo-workflow-engine.sh` · 55 B
+            - 📁 `a_OS-TERRAFORM_______________________________`
+              - `a.md` · 0 B
+            - 📁 `a0_docs`
+              - 📁 `z_dotfiles_src`
+                - 📁 `editors`
+                - 📁 `git`
+                - 📁 `shells`
+                - `config.json` · 6.5 KiB
+                - `deploy-remote.sh` · 4.1 KiB
+                - `first-boot.sh` · 3.0 KiB
+                - `inject.sh` · 19.4 KiB
+              - `ARCHITECTURE.md` · 17.8 KiB
+              - `DISK_LAYOUT.md` · 14.4 KiB
+              - `ISOLATION_LAYERS.md` · 29.8 KiB
+              - `PERSONAL_SPACE.md` · 16.1 KiB
+              - `README.md` · 1.5 KiB
+              - `ROADMAP.md` · 13.1 KiB
+              - `TOOLS_basic.md` · 6.4 KiB
+              - `TOOLS_min.md` · 7.5 KiB
+              - `TOOLS.md` · 6.4 KiB
+            - 📁 `a0_tasks`
+              - `.gitkeep` · 0 B
+              - `PLAN_cloud-comms-constellation.md` · 15.9 KiB
+              - `PLAN_cloud-dialer-call-providers.md` · 4.6 KiB
+              - `PLAN_cloud-dialer-self-updater.md` · 5.0 KiB
+              - `PLAN_cloud-ide-constellation.md` · 19.1 KiB
+              - `PLAN_cloud-media-center.md` · 6.6 KiB
+              - `PLAN_dev-store-split.md` · 8.6 KiB
+              - `PLAN_plasma-kwin-dropin-path-poison.md` · 6.5 KiB
+              - `PLAN_refind-mykonsole-p8-populate.md` · 3.9 KiB
+            - 📁 `b_OS-HOME-MANAGER_______________________________`
+              - `a.md` · 0 B
+            - 📁 `c_UNIX-infra_______________________________`
+              - `a.md` · 0 B
+            - 📁 `ca_containers_user`
+              - 📁 `dist`
+                - `Containerfile.deb-apt` · 7.5 KiB
+                - `Containerfile.deb-nix` · 10.3 KiB
+                - `distrobox.ini` · 735 B
+                - `first-start.sh` · 3.1 KiB
+                - `flake.lock` · 564 B
+                - `flake.nix` · 5.9 KiB
+              - 📁 `src`
+                - `Containerfile.deb-apt` · 7.5 KiB
+                - `Containerfile.deb-nix` · 10.3 KiB
+                - `distrobox.ini` · 735 B
+                - `first-start.sh` · 3.1 KiB
+                - `flake.lock` · 564 B
+                - `flake.nix` · 5.9 KiB
+              - `build.json` · 1.9 KiB
+              - `build.sh` · 11.1 KiB
+            - 📁 `cb_containers-builders`
+              - 📁 `.claude`
+                - `settings.local.json` · 454 B
+              - 📁 `dist`
+                - 📁 `docker`
+                - `cloud-builder.nix` · 3.0 KiB
+                - `docker-deps.sh` · 765 B
+                - `Dockerfile.apt` · 7.1 KiB
+                - `Dockerfile.x-deb-nixhm` · 6.5 KiB
+                - `flake.lock` · 1.6 KiB
+                - `flake.nix` · 9.2 KiB
+                - `test-no-stale-result.sh` · 2.1 KiB
+              - 📁 `src`
+                - 📁 `docker`
+                - `cloud-builder.nix` · 3.0 KiB
+                - `Dockerfile.apt` · 7.1 KiB
+                - `Dockerfile.x-deb-nixhm` · 6.5 KiB
+                - `flake.lock` · 1.6 KiB
+                - `flake.nix` · 9.2 KiB
+                - `test-no-stale-result.sh` · 2.1 KiB
+              - `.gitignore` · 385 B
+              - `build.json` · 734 B
+              - `build.sh` · 26.0 KiB
+            - 📁 `ea_cloud-superapp`
+              - 📁 `dist`
+                - `Cloud-SuperApp-debug.apk` · 6.2 MiB
+                - `Cloud-SuperApp.apk` · 7.8 MiB
+                - `superapp-debug.apk` · 6.2 MiB
+            - 📁 `fa_garmin-watchface`
+              - 📁 `faces`
+                - 📁 `2-circles`
+            - 📁 `I_______________________________`
+              - `.gitkeep` · 0 B
+            - 📁 `z_______________________________`
+              - `.gitkeep` · 0 B
+            - 📁 `z_archive`
+              - 📁 `0_spec`
+                - 📁 `cb_container_gui`
+                - `HANDOFF.md` · 18.7 KiB
+              - 📁 `a_kinoite_host`
+                - 📁 `0_spec`
+                - 📁 `1_oci`
+                - 📁 `2_raw`
+                - 📁 `3_deploy`
+                - `build.sh` · 55.1 KiB
+              - 📁 `aa_nixos-surface_host_0_spec-pre-refind`
+                - `architecture.md` · 36.3 KiB
+                - `CHANGES-2026-01-08.md` · 4.3 KiB
+                - `ISSUES-STATUS.md` · 6.9 KiB
+                - `REDIRECT.md` · 1.6 KiB
+                - `task_1.md` · 4.5 KiB
+                - `USER-MANUAL.md` · 6.2 KiB
+              - 📁 `ab_arch-surface_fallback_desk`
+                - 📁 `bootstrap`
+                - `install_log.md` · 73 B
+                - `install.json` · 2.7 KiB
+                - `install.md` · 2.9 KiB
+                - `install.sh` · 8.7 KiB
+                - `install.tar` · 30.0 KiB
+                - `REDIRECT.md` · 1.2 KiB
+                - `SETUP.md` · 4.6 KiB
+                - `TOOLS.md` · 10.7 KiB
+              - 📁 `ae_mobile_image`
+                - `blissos-vm.xml` · 4.1 KiB
+                - `extract-samsung-apps.sh` · 1.5 KiB
+                - `install-apps.sh` · 2.1 KiB
+                - `OVMF_VARS.fd` · 528.0 KiB
+                - `README.md` · 7.7 KiB
+                - `run-qemu.sh` · 625 B
+                - `SAMSUNG_MIGRATION.md` · 4.5 KiB
+                - `setup.sh` · 4.0 KiB
+              - 📁 `ca_container_cli`
+                - `build.json` · 251 B
+                - `build.sh` · 5.6 KiB
+                - `Containerfile` · 5.3 KiB
+                - `podman-compose.yml` · 1.4 KiB
+              - 📁 `da_app_cli`
+                - 📁 `docs`
+                - 📁 `nix`
+                - 📁 `poetry_venv_1`
+                - 📁 `scripts`
+                - `Containerfile` · 2.6 KiB
+                - `MIGRATION_PLAN.md` · 6.7 KiB
+                - `README.md` · 4.5 KiB
+                - `spec.md` · 2.9 KiB
+              - 📁 `da_app_gui`
+                - `Containerfile` · 1.9 KiB
+                - `docker-compose.yml` · 1.8 KiB
+                - `export-apps.sh` · 1.2 KiB
+                - `README.md` · 2.6 KiB
+                - `setup.sh` · 2.9 KiB
+              - 📁 `da_cloud-terminal`
+                - 📁 `dist`
+                - 📁 `frontend`
+                - 📁 `src`
+                - 📁 `src-tauri`
+                - `.gitignore` · 214 B
+                - `build.json` · 1.2 KiB
+                - `build.sh` · 14.6 KiB
+                - `flake.lock` · 1.5 KiB
+                - `flake.nix` · 2.8 KiB
+                - `package-lock.json` · 17.2 KiB
+                - `package.json` · 474 B
+              - 📁 `da_redroid`
+                - 📁 `src`
+                - `.gitignore` · 22 B
+                - `build.json` · 27.2 KiB
+                - `build.sh` · 38.2 KiB
+                - `README.md` · 3.0 KiB
+              - 📁 `da_waydroid-apps`
+                - 📁 `src`
+                - `.gitignore` · 22 B
+                - `build.json` · 23.3 KiB
+                - `build.sh` · 23.9 KiB
+                - `README.md` · 4.4 KiB
+              - 📁 `da_waydroid-sensors`
+                - 📁 `src`
+                - `.gitignore` · 22 B
+                - `build.json` · 5.8 KiB
+                - `build.sh` · 13.1 KiB
+                - `README.md` · 3.1 KiB
+              - 📁 `db_apps_gui_2`
+                - 📁 `0.spec`
+                - 📁 `apps_profiles`
+                - 📁 `dist_docker`
+                - 📁 `dist_host`
+                - 📁 `src_docker`
+                - 📁 `src_host`
+                - 📁 `src_podman`
+                - `build.sh` · 15.3 KiB
+                - 🔗 `dist_podman` → `/shared/@images/b_apps/dist_podman` · 34 B
+              - 📁 `dd_ops_scripts`
+                - `file_list.md` · 3.3 MiB
+                - 🔗 `gcl.json` → `/home/diego/mnt_git/tools/Git/gcl.json` · 38 B
+                - 🔗 `gcl.sh` → `/home/diego/mnt_git/tools/Git/gcl.sh` · 36 B
+                - `mount.json` · 2.0 KiB
+                - `mount.sh` · 32.1 KiB
+                - `sync.json` · 818 B
+                - `sync.sh` · 48.2 KiB
+              - 📁 `ea_cloud-comms`
+                - 📁 `contract`
+                - 📁 `data`
+                - 📁 `forks`
+                - 📁 `hub`
+                - 📁 `test`
+                - `build.gradle` · 434 B
+                - `build.json` · 23.4 KiB
+                - `flake.lock` · 1.5 KiB
+                - `flake.nix` · 3.6 KiB
+                - `gradle.properties` · 321 B
+                - `README.md` · 4.2 KiB
+                - `settings.gradle` · 1.0 KiB
+                - `ship-cloud-comms.yml` · 8.3 KiB
+              - 📁 `ea_cloud-ide`
+                - 📁 `contract`
+                - 📁 `forks`
+                - 📁 `hub`
+              - `0_docs-CHECKLIST-2026-01-06.md` · 13.2 KiB
+            - `.cwd_restore` · 7 B
+            - `.gitattributes` · 2.0 KiB
+            - `.gitignore` · 13.1 KiB
+            - `.gitleaks.toml` · 4.1 KiB
+            - `.gitmodules` · 2.6 KiB
+            - `.mcp.json` · 1.1 KiB
+            - `.sops.yaml` · 183 B
+            - `CLAUDE.md` · 86 B
+            - 📦 `I_cloud` (submodule)
+            - `LICENSE` · 4.5 KiB
+            - `LICENSING.md` · 2.8 KiB
+            - `main.tf` · 33.7 KiB
+            - `PLAN-resource-bouncer.md` · 11.6 KiB
+            - `README.md` · 11.6 KiB
+            - `rescue-chroot-nixos.sh` · 13.0 KiB
+            - `SIGNING.md` · 3.2 KiB
+            - `TASKS.md` · 3.2 KiB
+            - `unix-chroot.sh` · 10.2 KiB
       - 📁 **Pvt/** (group)
         - **cloud-me-pvt-___/** (hub)
           - **[cloud-me-pvt-cgc](https://github.com/diegonmarcos/cloud-me-pvt-cgc)** · 🔒 private

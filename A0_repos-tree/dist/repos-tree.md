@@ -36,7 +36,6 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
       - [[cloudy-u-android]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-containers]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-containers_cgc]] · 🌐 public · Cloudy · 💻 code
-      - [[cloudy-u-desktop]] · 🌐 public · Cloudy · 💻 code
       - [[cloudy-u-linux]] · 🌐 public · Cloudy · 💻 code
   - 📁 **1.2.Cloud-me/** · Cloud-Me (1.2): hub cloud-me-___ and its members. The owner's personal cloud: public profiles and shared data, private configs, data and secrets.
     - **[[cloud-me-___]]** · 🌐 public · Cloud-Me · 💻 code
@@ -50,6 +49,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
               - [[cloud-me-pub-profiles-prf-prs]] · 🌐 public · Cloud-Me · 🌐 HTML
               - [[cloud-me-pub-profiles-stark.x]] · 🌐 public · Cloud-Me · 🌐 HTML
           - [[cloud-me-pub-shared]] · 🌐 public · Cloud-Me · 💻 code
+          - [[cloud-me-pub-stack]] · 🌐 public · Cloud-Me · 💻 code
       - 📁 **Pvt/**
         - **[[cloud-me-pvt-___]]** · 🌐 public · Cloud-Me · 💻 code
           - [[cloud-me-pvt-cgc]] · 🔒 private · Cloud-Me · 💻 code
@@ -179,8 +179,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[cloudy-u-android]] | `1.1.1.1` | code | no | no | 🌐 public | Cloudy | Kotlin | Android Parallel Space / Virtual Engine — data-ownership workspace built on the cloud/ declarative framework |
 | [[cloudy-u-containers]] | `1.1.3.1.1` | code | no | no | 🌐 public | Cloudy | TypeScript | Container service definitions for the cloud fleet (split from cloud-infra/a_solutions) |
 | [[cloudy-u-containers_cgc]] | `1.1.3.1.2` | code | no | no | 🌐 public | Cloudy | Shell | Public half of the cgc code knowledge graph pipeline: octocode indexes of the public repos -> GHCR -> cloud-cgc-pub-mcp. Split out of cloud-u-containers / cloud-infra. |
-| [[cloudy-u-desktop]] | `1.1.3.2.1` | code | no | no | 🌐 public | Cloudy | Shell | penguins does have wings, but those are divers and swimmers! |
-| [[cloudy-u-linux]] | `1.1.3.2.2` | code | no | no | 🌐 public | Cloudy | Python | Linux desktop applications (split from cloud-unix d*/da*/db* trees) |
+| [[cloudy-u-linux]] | `1.1.3.2.1` | code | no | no | 🌐 public | Cloudy | Python | Linux desktop applications (split from cloud-unix d*/da*/db* trees) |
 | [[cloud-me-___]] | `1.2.0` | code | no | no | 🌐 public | Cloud-Me | Shell | cloud-me hub: the owner's configs across the cloud — links the cloud-me-pub-___ and cloud-me-pvt-___ hubs |
 | [[cloud-me-pub-___]] | `1.2.1.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pub hub: index of the public cloud-me family |
 | [[cloud-me-pub-profiles-___]] | `1.2.1.1.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Front group b_Profiles (split from front-projects, #1072) |
@@ -190,6 +189,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[cloud-me-pub-profiles-prf-prs]] | `1.2.1.1.4` | html | yes | no | 🌐 public | Cloud-Me | JavaScript | Professional and personal profiles (split from Me-Profiles) |
 | [[cloud-me-pub-profiles-stark.x]] | `1.2.1.1.5` | html | yes | no | 🌐 public | Cloud-Me | Shell | Stark.x — company site |
 | [[cloud-me-pub-shared]] | `1.2.1.2.1` | code | no | no | 🌐 public | Cloud-Me | TypeScript | Front group b_MyData (split from front-projects, #1072) |
+| [[cloud-me-pub-stack]] | `1.2.1.3.1` | code | no | no | 🌐 public | Cloud-Me | Shell | penguins does have wings, but those are divers and swimmers! |
 | [[cloud-me-pvt-___]] | `1.2.2.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pvt hub: index of the private cloud-me family |
 | [[cloud-me-pvt-cgc]] | `1.2.2.2.1` | code | no | no | 🔒 private | Cloud-Me | Shell | Private half of the cgc pipeline: indexes the private repos into the cgc-pvt surface by calling cloud-u-containers_cgc's reusable workflow pinned by sha. Logs stay private. |
 | [[cloud-me-pvt-configs]] | `1.2.2.3.1` | code | no | no | 🔒 private | Cloud-Me | Shell | cloud-me_configs — cloud-me family |
@@ -291,7 +291,6 @@ graph LR
   n_cloudy_u_android["cloudy-u-android"]
   n_cloudy_u_containers["cloudy-u-containers"]
   n_cloudy_u_containers_cgc["cloudy-u-containers_cgc"]
-  n_cloudy_u_desktop["cloudy-u-desktop"]
   n_cloudy_u_linux["cloudy-u-linux"]
   n_group_1_2_Cloud_me["1.2.Cloud-me/"]
   n_cloud_me____["cloud-me-___"]
@@ -305,6 +304,7 @@ graph LR
   n_cloud_me_pub_profiles_prf_prs["cloud-me-pub-profiles-prf-prs"]
   n_cloud_me_pub_profiles_stark_x["cloud-me-pub-profiles-stark.x"]
   n_cloud_me_pub_shared["cloud-me-pub-shared"]
+  n_cloud_me_pub_stack["cloud-me-pub-stack"]
   n_group_1_2_Cloud_me_Pvt["Pvt/"]
   n_cloud_me_pvt____["cloud-me-pvt-___"]
   n_cloud_me_pvt_cgc["cloud-me-pvt-cgc"]
@@ -384,7 +384,6 @@ graph LR
   n_cloudy____ --> n_cloudy_u_android
   n_cloudy____ --> n_cloudy_u_containers
   n_cloudy____ --> n_cloudy_u_containers_cgc
-  n_cloudy____ --> n_cloudy_u_desktop
   n_cloudy____ --> n_cloudy_u_linux
   n__git_repos_master --> n_group_1_2_Cloud_me
   n_group_1_2_Cloud_me --> n_cloud_me____
@@ -398,6 +397,7 @@ graph LR
   n_cloud_me_pub_profiles____ --> n_cloud_me_pub_profiles_prf_prs
   n_cloud_me_pub_profiles____ --> n_cloud_me_pub_profiles_stark_x
   n_cloud_me_pub____ --> n_cloud_me_pub_shared
+  n_cloud_me_pub____ --> n_cloud_me_pub_stack
   n_cloud_me____ --> n_group_1_2_Cloud_me_Pvt
   n_group_1_2_Cloud_me_Pvt --> n_cloud_me_pvt____
   n_cloud_me_pvt____ --> n_cloud_me_pvt_cgc

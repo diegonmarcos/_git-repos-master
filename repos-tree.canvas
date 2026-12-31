@@ -6,7 +6,7 @@
       "label": "_git-repos-master",
       "x": 0,
       "y": 0,
-      "width": 3140,
+      "width": 3460,
       "height": 6300,
       "color": "2"
     },
@@ -151,20 +151,10 @@
       "color": "4"
     },
     {
-      "id": "0bf564bc1b45c206",
-      "type": "text",
-      "text": "**cloud-me-pub-stack**\nCloudy · Linux\n🌐 public · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-stack)",
-      "x": 1020,
-      "y": 680,
-      "width": 300,
-      "height": 120,
-      "color": "4"
-    },
-    {
       "id": "b6ed4f1f351d77e3",
       "type": "text",
       "text": "**cloudy-u-linux**\nCloudy · Linux\n🌐 public · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloudy-u-linux)",
-      "x": 1340,
+      "x": 1020,
       "y": 680,
       "width": 300,
       "height": 120,
@@ -176,7 +166,7 @@
       "label": "1.2.Cloud-me",
       "x": 340,
       "y": 860,
-      "width": 2780,
+      "width": 3100,
       "height": 1440,
       "color": "5"
     },
@@ -186,7 +176,7 @@
       "label": "cloud-me-___",
       "x": 680,
       "y": 900,
-      "width": 2420,
+      "width": 2740,
       "height": 1380,
       "color": "5"
     },
@@ -206,7 +196,7 @@
       "label": "1.2.Cloud-me/Pub",
       "x": 1020,
       "y": 940,
-      "width": 2060,
+      "width": 2380,
       "height": 640,
       "color": "5"
     },
@@ -216,7 +206,7 @@
       "label": "cloud-me-pub-___",
       "x": 1360,
       "y": 980,
-      "width": 1700,
+      "width": 2020,
       "height": 580,
       "color": "5"
     },
@@ -241,10 +231,20 @@
       "color": "4"
     },
     {
+      "id": "98dc3def74ca35ca",
+      "type": "text",
+      "text": "**cloud-me-pub-stack**\nCloud-Me · Stack\n🌐 public · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-stack)",
+      "x": 1700,
+      "y": 1160,
+      "width": 300,
+      "height": 120,
+      "color": "4"
+    },
+    {
       "id": "260ade8db051afc7",
       "type": "group",
       "label": "1.2.Cloud-me/Pub/Profiles",
-      "x": 1700,
+      "x": 2020,
       "y": 1020,
       "width": 1340,
       "height": 520,
@@ -254,7 +254,7 @@
       "id": "c63b82e6729d61d2",
       "type": "group",
       "label": "cloud-me-pub-profiles-___",
-      "x": 2040,
+      "x": 2360,
       "y": 1060,
       "width": 980,
       "height": 460,
@@ -264,7 +264,7 @@
       "id": "c952f08b0288b53b",
       "type": "text",
       "text": "**cloud-me-pub-profiles-___**\nCloud-Me · Profiles\n🌐 public · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-___)",
-      "x": 2060,
+      "x": 2380,
       "y": 1100,
       "width": 300,
       "height": 120,
@@ -274,7 +274,7 @@
       "id": "295a4c825dc0b5e7",
       "type": "text",
       "text": "**cloud-me-pub-profiles-_lnktree**\nCloud-Me · Profiles\n🌐 public · Leaf.y · html\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-_lnktree)",
-      "x": 2060,
+      "x": 2380,
       "y": 1240,
       "width": 300,
       "height": 120,
@@ -284,7 +284,7 @@
       "id": "663b3d5d2684d9fa",
       "type": "text",
       "text": "**cloud-me-pub-profiles-leaf.y**\nCloud-Me · Profiles\n🌐 public · Leaf.y · html\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-leaf.y)",
-      "x": 2380,
+      "x": 2700,
       "y": 1240,
       "width": 300,
       "height": 120,
@@ -294,7 +294,7 @@
       "id": "03c30e10463487c1",
       "type": "text",
       "text": "**cloud-me-pub-profiles-nexus.z**\nCloud-Me · Profiles\n🌐 public · Leaf.y · html\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-nexus.z)",
-      "x": 2700,
+      "x": 3020,
       "y": 1240,
       "width": 300,
       "height": 120,
@@ -304,7 +304,7 @@
       "id": "d00ea3fed3e0b97e",
       "type": "text",
       "text": "**cloud-me-pub-profiles-prf-prs**\nCloud-Me · Profiles\n🌐 public · Leaf.y · html\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-prf-prs)",
-      "x": 2060,
+      "x": 2380,
       "y": 1380,
       "width": 300,
       "height": 120,
@@ -314,7 +314,7 @@
       "id": "bd0a6aba995e6fb2",
       "type": "text",
       "text": "**cloud-me-pub-profiles-stark.x**\nCloud-Me · Profiles\n🌐 public · Leaf.y · html\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-profiles-stark.x)",
-      "x": 2380,
+      "x": 2700,
       "y": 1380,
       "width": 300,
       "height": 120,
@@ -1161,14 +1161,6 @@
       "color": "4"
     },
     {
-      "id": "235ae4eeab4a98dd",
-      "fromNode": "ae41605aad5649d4",
-      "fromSide": "right",
-      "toNode": "0bf564bc1b45c206",
-      "toSide": "left",
-      "color": "4"
-    },
-    {
       "id": "afdc405430a4e2aa",
       "fromNode": "ae41605aad5649d4",
       "fromSide": "right",
@@ -1246,6 +1238,14 @@
       "fromSide": "bottom",
       "toNode": "ed92353bf1d569e6",
       "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "d235eb6f34eb8fca",
+      "fromNode": "9d2293fb95755992",
+      "fromSide": "right",
+      "toNode": "98dc3def74ca35ca",
+      "toSide": "left",
       "color": "4"
     },
     {
