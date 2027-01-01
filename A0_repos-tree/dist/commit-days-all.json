@@ -4,10 +4,10 @@
  "source": "GitHub REST /repos/{owner}/{repo}/commits (full history, author date, UTC day; merges included; README deploy commits excluded)",
  "fetched": "2027-01-01T06:59:00Z",
  "private_policy": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published",
- "repos_total": 80,
- "repos_included": 60,
- "repos_excluded": 20,
- "total": 37355,
+ "repos_total": 82,
+ "repos_included": 61,
+ "repos_excluded": 21,
+ "total": 37357,
  "days": {
   "2024-06-15": 24,
   "2024-06-16": 7,
@@ -441,11 +441,11 @@
   "2026-10-31": 415,
   "2026-11-01": 115,
   "2026-11-02": 3,
-  "2026-11-03": 159,
+  "2026-11-03": 160,
   "2026-11-04": 297,
   "2026-11-05": 213,
   "2026-11-06": 289,
-  "2026-11-07": 91,
+  "2026-11-07": 92,
   "2026-11-08": 50,
   "2026-11-09": 3,
   "2026-11-10": 55,
@@ -1081,6 +1081,30 @@
     "2026-12-29": 3,
     "2026-12-30": 4,
     "2026-12-31": 4
+   }
+  },
+  {
+   "name": "project-pvt-all",
+   "area": "Projects",
+   "area_code": "6",
+   "project": "Endeavours",
+   "project_code": "6.1",
+   "visibility": "private",
+   "included": false,
+   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
+  },
+  {
+   "name": "projects-pub-all",
+   "area": "Projects",
+   "area_code": "6",
+   "project": "Endeavours",
+   "project_code": "6.1",
+   "visibility": "public",
+   "included": true,
+   "total": 2,
+   "days": {
+    "2026-11-03": 1,
+    "2026-11-07": 1
    }
   },
   {

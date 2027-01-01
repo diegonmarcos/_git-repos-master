@@ -1154,6 +1154,42 @@
       "description": "Front group a_Companies (split from front-projects, #1072)"
     },
     {
+      "family": "Endeavours",
+      "name": "projects-pub-all",
+      "url": "https://github.com/diegonmarcos/projects-pub-all",
+      "role": "",
+      "visibility": "public",
+      "project": "Endeavours",
+      "field": "Projects",
+      "developer": "Projects",
+      "code": "6.1.1.2",
+      "area_code": "6",
+      "project_code": "6.1",
+      "family_code": "6.1.1",
+      "registry_name": "projects-pub-all",
+      "hub": "Projects-___",
+      "farm": "6.Projects",
+      "description": "Public Pages scaffold: every root folder with dist/ deploys on push (so far only the hello-site example)."
+    },
+    {
+      "family": "Endeavours",
+      "name": "project-pvt-all",
+      "url": "https://github.com/diegonmarcos/project-pvt-all",
+      "role": "",
+      "visibility": "private",
+      "project": "Endeavours",
+      "field": "Projects",
+      "developer": "Projects",
+      "code": "6.1.1.3",
+      "area_code": "6",
+      "project_code": "6.1",
+      "family_code": "6.1.1",
+      "registry_name": "project-pvt-all",
+      "hub": "Projects-___",
+      "farm": "6.Projects",
+      "description": "Private web-server scaffold: index generator and Node static server (so far only the hello-app example)."
+    },
+    {
       "family": "Library-KG",
       "name": "lib-chronos",
       "url": "https://github.com/diegonmarcos/lib-chronos",
@@ -2602,7 +2638,7 @@
       "description": "Projects (formerly Front): endeavours and lab tools.",
       "hub": "Projects-___",
       "farm": "6.Projects",
-      "repos_count": 3,
+      "repos_count": 5,
       "children": [
         {
           "code": "6.1",
@@ -2614,7 +2650,7 @@
           "description": "Company and venture sites.",
           "hub": null,
           "farm": "6.Projects",
-          "repos_count": 1,
+          "repos_count": 3,
           "children": [
             {
               "code": "6.1.1",
@@ -2625,9 +2661,11 @@
               "description": "",
               "hub": null,
               "farm": "6.Projects",
-              "repos_count": 1,
+              "repos_count": 3,
               "repos": [
-                "Projects-endeavours"
+                "Projects-endeavours",
+                "projects-pub-all",
+                "project-pvt-all"
               ]
             }
           ]

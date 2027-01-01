@@ -38,4 +38,6 @@ GitHub: https://github.com/diegonmarcos/Projects-___
 ## Children
 
 - [[lib-chronos]]
+- [[project-pvt-all]]
 - [[Projects-endeavours]]
+- [[projects-pub-all]]

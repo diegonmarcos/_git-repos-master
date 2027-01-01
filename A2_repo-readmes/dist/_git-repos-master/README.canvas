@@ -1266,7 +1266,7 @@
       "label": "6 Projects",
       "x": 860,
       "y": 2380,
-      "width": 820,
+      "width": 1460,
       "height": 480,
       "color": "5"
     },
@@ -1286,7 +1286,7 @@
       "label": "6.1 Endeavours",
       "x": 880,
       "y": 2570,
-      "width": 380,
+      "width": 1020,
       "height": 270,
       "color": "5"
     },
@@ -1296,7 +1296,7 @@
       "label": "6.1.1 Endeavours",
       "x": 900,
       "y": 2610,
-      "width": 340,
+      "width": 980,
       "height": 210,
       "color": "2"
     },
@@ -1311,10 +1311,30 @@
       "color": "4"
     },
     {
+      "id": "938bc25f9122e831",
+      "type": "text",
+      "text": "**project-pvt-all**\ncode · 🔒 private · 6.1.1.3\n\n[GitHub](https://github.com/diegonmarcos/project-pvt-all)",
+      "x": 1240,
+      "y": 2650,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
+      "id": "83047dd789383547",
+      "type": "text",
+      "text": "**projects-pub-all**\nhtml · 🌐 public · 6.1.1.2\nPublic front projects, one per {name-site}/dist/, deployed to GitHub Pages\n[GitHub](https://github.com/diegonmarcos/projects-pub-all)",
+      "x": 1560,
+      "y": 2650,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
       "id": "9ffb2e9a3961ed5c",
       "type": "group",
       "label": "6.2 Library-KG",
-      "x": 1280,
+      "x": 1920,
       "y": 2570,
       "width": 380,
       "height": 270,
@@ -1324,7 +1344,7 @@
       "id": "c55c94313074809b",
       "type": "group",
       "label": "6.2.1 Library-KG",
-      "x": 1300,
+      "x": 1940,
       "y": 2610,
       "width": 340,
       "height": 210,
@@ -1334,7 +1354,7 @@
       "id": "df4b136699db50e3",
       "type": "text",
       "text": "**lib-chronos**\nhtml · 🌐 public · 6.2.1.1\nChronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum.\n[GitHub](https://github.com/diegonmarcos/lib-chronos)",
-      "x": 1320,
+      "x": 1960,
       "y": 2650,
       "width": 300,
       "height": 130,
@@ -2022,6 +2042,22 @@
       "toNode": "0de5b5369d626ea1",
       "toSide": "top",
       "color": "4"
+    },
+    {
+      "id": "554dc9f72d0c5fdb",
+      "fromNode": "06b3b1d9a091c925",
+      "fromSide": "right",
+      "toNode": "83047dd789383547",
+      "toSide": "left",
+      "color": "4"
+    },
+    {
+      "id": "a264184a990a0de4",
+      "fromNode": "06b3b1d9a091c925",
+      "fromSide": "right",
+      "toNode": "938bc25f9122e831",
+      "toSide": "left",
+      "color": "1"
     },
     {
       "id": "6ced572f1a66a924",

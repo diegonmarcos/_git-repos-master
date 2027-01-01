@@ -2901,6 +2901,38 @@
                     ]
                   },
                   "pages": true
+                },
+                {
+                  "code": "6.1.1.2",
+                  "kind": "repo",
+                  "name": "projects-pub-all",
+                  "label": "projects-pub-all",
+                  "visibility": "public",
+                  "description": "Public Pages scaffold: every root folder with dist/ deploys on push (so far only the hello-site example).",
+                  "group": "b_projects",
+                  "pages": true,
+                  "doc": "Registered by #2520 pending its audit: archived as z-archived_* once its content has a home.",
+                  "tree": {
+                    "source": "github-api",
+                    "head": "9bd2d6656390fb1af43e72c29896ae45b24e86d9",
+                    "entries": [
+                      {"name":".githooks","type":"dir","children":[{"name":"post-commit","type":"file","size":595},{"name":"register-projects.js","type":"file","size":3013},{"name":"register-projects.test.js","type":"file","size":1821}]},
+                      {"name":".github","type":"dir","children":[{"name":"workflows","type":"dir","children":[{"name":"ship.yml","type":"file","size":2287}]}]},
+                      {"name":"hello-site","type":"dir","children":[{"name":"dist","type":"dir","children":[{"name":"index.html","type":"file","size":389}]}]},
+                      {"name":"README.md","type":"file","size":1597},
+                      {"name":"setup.sh","type":"file","size":155}
+                    ]
+                  }
+                },
+                {
+                  "code": "6.1.1.3",
+                  "kind": "repo",
+                  "name": "project-pvt-all",
+                  "label": "project-pvt-all",
+                  "visibility": "private",
+                  "description": "Private web-server scaffold: index generator and Node static server (so far only the hello-app example).",
+                  "group": "b_projects",
+                  "doc": "Registered by #2520 pending its audit: archived as z-archived_* once its content has a home."
                 }
               ]
             }

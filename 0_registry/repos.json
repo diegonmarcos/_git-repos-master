@@ -2086,6 +2086,25 @@
       "doc": "Sources of the a_Companies group, split from front-projects (#1072); snapshot copy, paths mirror the original layout."
     },
     {
+      "name": "projects-pub-all",
+      "farm": "6.Projects",
+      "group": "b_projects",
+      "hub": "Projects-___",
+      "url": "git@github.com:diegonmarcos/projects-pub-all.git",
+      "private": false,
+      "pages": true,
+      "doc": "Registered by #2520 pending its audit: archived as z-archived_* once its content has a home."
+    },
+    {
+      "name": "project-pvt-all",
+      "farm": "6.Projects",
+      "group": "b_projects",
+      "hub": "Projects-___",
+      "url": "git@github.com:diegonmarcos/project-pvt-all.git",
+      "private": true,
+      "doc": "Registered by #2520 pending its audit: archived as z-archived_* once its content has a home."
+    },
+    {
       "name": "lib-chronos",
       "farm": "6.Projects",
       "group": "b_projects",

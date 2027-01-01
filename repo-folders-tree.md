@@ -3,9 +3,9 @@ title: Repo folders tree
 generated_by: 0_registry/gen-registry.js
 source: 0_registry/projects-repos.json
 max_depth: 3
-repos: 80
-listed: 59
-private: 20
+repos: 82
+listed: 60
+private: 21
 unreadable: 1
 tags: [hub, repos-tree]
 ---
@@ -16,7 +16,7 @@ tags: [hub, repos-tree]
 # Repo folders tree
 
 Every registry repo, grouped by hub, with its folders and files to depth **3**
-(read from remote `HEAD` through the GitHub tree API). 59 of 80 listed; 20 private repos
+(read from remote `HEAD` through the GitHub tree API). 60 of 82 listed; 21 private repos
 show name and URL only, never their contents; 1 unreadable. Excluded: `.cache`, `.cargo-home`, `.deps`, `.git`, `.gradle`, `.mypy_cache`, `.next`, `.nuxt`, `.parcel-cache`, `.pytest_cache`, `.terraform`, `.venv`, `__pycache__`, `build`, `coverage`, `node_modules`, `out`, `target`, `venv`.
 
 Browser view: [`repo-folders-tree.html`](repo-folders-tree.html). Data: [`repo-folders-tree.json`](repo-folders-tree.json) (an excerpt of the master `0_registry/projects-repos.json`).
@@ -9250,6 +9250,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
   - 📁 **6.Projects/** (group)
     - **Projects-___/** (hub)
       - **[lib-chronos](https://github.com/diegonmarcos/lib-chronos)** · ⚠️ unreadable
+      - **[project-pvt-all](https://github.com/diegonmarcos/project-pvt-all)** · 🔒 private
       - **[Projects-endeavours](https://github.com/diegonmarcos/Projects-endeavours)** · 🌐 public
         - 📁 `0_hub`
           - 📦 `Projects-___` (submodule)
@@ -9310,6 +9311,19 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - 🔗 `1_cicd` → `0_deployer/1_cicd` · 17 B
         - `README.md` · 501 B
         - `SPLIT-PATHS.txt` · 76 B
+      - **[projects-pub-all](https://github.com/diegonmarcos/projects-pub-all)** · 🌐 public
+        - 📁 `.githooks`
+          - `post-commit` · 595 B
+          - `register-projects.js` · 2.9 KiB
+          - `register-projects.test.js` · 1.8 KiB
+        - 📁 `.github`
+          - 📁 `workflows`
+            - `ship.yml` · 2.2 KiB
+        - 📁 `hello-site`
+          - 📁 `dist`
+            - `index.html` · 389 B
+        - `README.md` · 1.6 KiB
+        - `setup.sh` · 155 B
   - 📁 **7.Others/** (group)
     - **[_db___](https://github.com/diegonmarcos/_db___)** · 🔒 private
     - **[_front-html___](https://github.com/diegonmarcos/_front-html___)** · 🌐 public

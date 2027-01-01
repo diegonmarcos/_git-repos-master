@@ -364,12 +364,25 @@
     "registry pages:true"
    ]
   },
+  "project-pvt-all": {
+   "kind": "code",
+   "html": false,
+   "lfs": false
+  },
   "Projects-___": {
    "kind": "code",
    "html": false,
    "lfs": false
   },
   "Projects-endeavours": {
+   "kind": "html",
+   "html": true,
+   "lfs": false,
+   "html_by": [
+    "registry pages:true"
+   ]
+  },
+  "projects-pub-all": {
    "kind": "html",
    "html": true,
    "lfs": false,

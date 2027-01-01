@@ -24,7 +24,7 @@ Modern Science pages of Cloud Wiki: Science, Humanities, Arts and Explore, one f
 
 ## Commit activity
 
-last 52 weeks 1 commits, 1 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (1); GitHub REST history of every commit, fetched 2026-12-31
+last 52 weeks 1 commits, 1 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (1); GitHub REST history of every commit, fetched 2027-01-01
 
 ## Workflows (0)
 
@@ -164,6 +164,8 @@ lib-chronos/1.Modern-science/
 - [lib-chronos/2.Arcanum-science](https://github.com/diegonmarcos/lib-chronos/tree/main/2.Arcanum-science) (sibling folder)
 - [lib-chronos/3.Projects](https://github.com/diegonmarcos/lib-chronos/tree/main/3.Projects) (sibling folder)
 - [Projects-endeavours](https://github.com/diegonmarcos/Projects-endeavours) html · public
+- [project-pvt-all](https://github.com/diegonmarcos/project-pvt-all) code · private
+- [projects-pub-all](https://github.com/diegonmarcos/projects-pub-all) html · public
 
 ## Repo parents
 

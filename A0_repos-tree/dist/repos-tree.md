@@ -1,14 +1,14 @@
 ---
 title: Repos tree
 generated_by: gen-registry.js
-repos: 80
+repos: 82
 hubs: 12
 groups: 9
-public: 60
-private: 20
-html: 16
+public: 61
+private: 21
+html: 17
 lfs: 2
-code: 62
+code: 63
 tags: [hub, repos-tree]
 ---
 
@@ -21,7 +21,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 
 ## Tree
 
-### Full list (80 repos)
+### Full list (82 repos)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -94,7 +94,9 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
   - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours and lab tools.
     - **[[Projects-___]]** · 🌐 public · 💻 code
       - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
+      - [[project-pvt-all]] · 🔒 private · Endeavours · 💻 code
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
+      - [[projects-pub-all]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
     - [[_db___]] · 🔒 private · Pages · 💻 code
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
@@ -118,7 +120,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
       - [[z-archived_My-ai-memory]] · 🔒 private · Z-archived · 💻 code
       - [[z-archived_Projects-labtools]] · 🌐 public · Z-archived · 💻 code
 
-### HTML repos (16)
+### HTML repos (17)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -148,6 +150,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
     - **[[Projects-___]]** · 🌐 public · 💻 code
       - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
+      - [[projects-pub-all]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
     - [[diegonmarcos]] · 🌐 public · Profile · 🌐 HTML
@@ -228,7 +231,9 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[lecole-42_projects]] | `5.5.1.1` | code | no | no | 🔒 private | 42-projects | Python | — |
 | [[Projects-___]] | `6.0` | code | no | no | 🌐 public | — | Shell | Registry index for the front-* repo family (front-master, mirrors cloud-master) |
 | [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
+| [[project-pvt-all]] | `6.1.1.3` | code | no | no | 🔒 private | Endeavours | JavaScript | Private projects with a generated index and a Node.js static server (local + mesh) |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
+| [[projects-pub-all]] | `6.1.1.2` | html | yes | no | 🌐 public | Endeavours | JavaScript | Public front projects, one per {name-site}/dist/, deployed to GitHub Pages |
 | [[_db___]] | `7.2.1.3` | code | no | no | 🔒 private | Pages | HTML | Hub of every fleet repo that uses Git LFS: submodules plus a generated lfs-repos.json and index |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
@@ -267,6 +272,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[HardTech-DeepXTech]] | `4.2.1.1` | html | yes | no | 🌐 public | DeepXTech | Shell | DeepSc-X — deep science projects |
 | [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
+| [[projects-pub-all]] | `6.1.1.2` | html | yes | no | 🌐 public | Endeavours | JavaScript | Public front projects, one per {name-site}/dist/, deployed to GitHub Pages |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
 | [[diegonmarcos.github.io]] | `7.2.1.1` | html | yes | no | 🌐 public | Pages | TypeScript | Does Ducks lives in the north pole with bears or south with Penguins?  |
@@ -353,7 +359,9 @@ graph LR
   n_group_6_Projects["6.Projects/"]
   n_Projects____["Projects-___"]
   n_lib_chronos["lib-chronos"]
+  n_project_pvt_all["project-pvt-all"]
   n_Projects_endeavours["Projects-endeavours"]
+  n_projects_pub_all["projects-pub-all"]
   n_group_7_Others["7.Others/"]
   n__db___["_db___"]
   n__front_html___["_front-html___"]
@@ -446,7 +454,9 @@ graph LR
   n__git_repos_master --> n_group_6_Projects
   n_group_6_Projects --> n_Projects____
   n_Projects____ --> n_lib_chronos
+  n_Projects____ --> n_project_pvt_all
   n_Projects____ --> n_Projects_endeavours
+  n_Projects____ --> n_projects_pub_all
   n__git_repos_master --> n_group_7_Others
   n_group_7_Others --> n__db___
   n_group_7_Others --> n__front_html___

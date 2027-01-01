@@ -35,3 +35,5 @@ Hub: [[Projects-___]]
 Group: [[6.Projects]]
 
 GitHub: https://github.com/diegonmarcos/Projects-endeavours
+
+Related (Endeavours): [[project-pvt-all]], [[projects-pub-all]]

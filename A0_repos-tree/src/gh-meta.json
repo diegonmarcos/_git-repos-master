@@ -799,6 +799,19 @@
    "archived": false,
    "html_url": "https://github.com/diegonmarcos/lib-chronos"
   },
+  "project-pvt-all": {
+   "description": "Private projects with a generated index and a Node.js static server (local + mesh)",
+   "language": "JavaScript",
+   "topics": [],
+   "visibility": "private",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-05T13:23:14Z",
+   "updated_at": "2026-11-07T00:24:42Z",
+   "size": 157,
+   "archived": false,
+   "html_url": "https://github.com/diegonmarcos/project-pvt-all"
+  },
   "Projects-___": {
    "description": "Registry index for the front-* repo family (front-master, mirrors cloud-master)",
    "language": "Shell",
@@ -824,6 +837,19 @@
    "size": 5439,
    "archived": false,
    "html_url": "https://github.com/diegonmarcos/Projects-endeavours"
+  },
+  "projects-pub-all": {
+   "description": "Public front projects, one per {name-site}/dist/, deployed to GitHub Pages",
+   "language": "JavaScript",
+   "topics": [],
+   "visibility": "public",
+   "stargazers_count": 0,
+   "forks_count": 0,
+   "pushed_at": "2026-12-05T16:46:41Z",
+   "updated_at": "2026-11-07T00:16:47Z",
+   "size": 7,
+   "archived": false,
+   "html_url": "https://github.com/diegonmarcos/projects-pub-all"
   },
   "z-archived-___": {
    "description": "Hub of the archived repos (z-archived_*): repos.json subset, clone.sh, README. Parent hub: _git-repos-master.",

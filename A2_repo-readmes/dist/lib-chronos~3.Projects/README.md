@@ -24,7 +24,7 @@ Projects pages of Cloud Wiki: Chronos and Sacred geometry.
 
 ## Commit activity
 
-last 52 weeks 3 commits, 3 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (3); GitHub REST history of every commit, fetched 2026-12-31
+last 52 weeks 3 commits, 3 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (3); GitHub REST history of every commit, fetched 2027-01-01
 
 ## Workflows (0)
 
@@ -89,6 +89,8 @@ lib-chronos/3.Projects/
 - [lib-chronos/1.Modern-science](https://github.com/diegonmarcos/lib-chronos/tree/main/1.Modern-science) (sibling folder)
 - [lib-chronos/2.Arcanum-science](https://github.com/diegonmarcos/lib-chronos/tree/main/2.Arcanum-science) (sibling folder)
 - [Projects-endeavours](https://github.com/diegonmarcos/Projects-endeavours) html · public
+- [project-pvt-all](https://github.com/diegonmarcos/project-pvt-all) code · private
+- [projects-pub-all](https://github.com/diegonmarcos/projects-pub-all) html · public
 
 ## Repo parents
 
