@@ -4034,6 +4034,7 @@
         "from": "cloudy-u-desktop",
         "to": "cloud-me-pub-stack",
         "kind": "repo",
+        "repo_id": 1127634976,
         "since": "2026-12-31",
         "ticket": "#2513",
         "doc": "The public stack declarations; its secrets live in private repos."
