@@ -1,14 +1,14 @@
 ---
 title: Repos tree
 generated_by: gen-registry.js
-repos: 79
+repos: 80
 hubs: 13
 groups: 9
 public: 60
-private: 19
+private: 20
 html: 15
 lfs: 2
-code: 62
+code: 63
 tags: [hub, repos-tree]
 ---
 
@@ -21,7 +21,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 
 ## Tree
 
-### Full list (79 repos)
+### Full list (80 repos)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -52,6 +52,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
           - [[cloud-me-pub-stack]] · 🌐 public · Cloud-Me · 💻 code
       - 📁 **Pvt/**
         - **[[cloud-me-pvt-___]]** · 🌐 public · Cloud-Me · 💻 code
+          - [[cloud-me_buro]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-cgc]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-configs]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-data]] · 🔒 private · Cloud-Me · 💻 code
@@ -191,6 +192,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[cloud-me-pub-shared]] | `1.2.1.2.1` | code | no | no | 🌐 public | Cloud-Me | TypeScript | Front group b_MyData (split from front-projects, #1072) |
 | [[cloud-me-pub-stack]] | `1.2.1.3.1` | code | no | no | 🌐 public | Cloud-Me | Shell | penguins does have wings, but those are divers and swimmers! |
 | [[cloud-me-pvt-___]] | `1.2.2.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pvt hub: index of the private cloud-me family |
+| [[cloud-me_buro]] | `1.2.2.8.1` | code | no | no | 🔒 private | Cloud-Me | — | — |
 | [[cloud-me-pvt-cgc]] | `1.2.2.2.1` | code | no | no | 🔒 private | Cloud-Me | Shell | Private half of the cgc pipeline: indexes the private repos into the cgc-pvt surface by calling cloud-u-containers_cgc's reusable workflow pinned by sha. Logs stay private. |
 | [[cloud-me-pvt-configs]] | `1.2.2.3.1` | code | no | no | 🔒 private | Cloud-Me | Shell | cloud-me_configs — cloud-me family |
 | [[cloud-me-pvt-data]] | `1.2.2.4.1` | code | no | no | 🔒 private | Cloud-Me | Shell | — |
@@ -307,6 +309,7 @@ graph LR
   n_cloud_me_pub_stack["cloud-me-pub-stack"]
   n_group_1_2_Cloud_me_Pvt["Pvt/"]
   n_cloud_me_pvt____["cloud-me-pvt-___"]
+  n_cloud_me_buro["cloud-me_buro"]
   n_cloud_me_pvt_cgc["cloud-me-pvt-cgc"]
   n_cloud_me_pvt_configs["cloud-me-pvt-configs"]
   n_cloud_me_pvt_data["cloud-me-pvt-data"]
@@ -400,6 +403,7 @@ graph LR
   n_cloud_me_pub____ --> n_cloud_me_pub_stack
   n_cloud_me____ --> n_group_1_2_Cloud_me_Pvt
   n_group_1_2_Cloud_me_Pvt --> n_cloud_me_pvt____
+  n_cloud_me_pvt____ --> n_cloud_me_buro
   n_cloud_me_pvt____ --> n_cloud_me_pvt_cgc
   n_cloud_me_pvt____ --> n_cloud_me_pvt_configs
   n_cloud_me_pvt____ --> n_cloud_me_pvt_data

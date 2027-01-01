@@ -351,10 +351,20 @@
       "color": "6"
     },
     {
+      "id": "183a6ebec73999ee",
+      "type": "text",
+      "text": "**cloud-me_buro**\nCloud-Me · Buro\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me_buro)",
+      "x": 1380,
+      "y": 1820,
+      "width": 300,
+      "height": 120,
+      "color": "1"
+    },
+    {
       "id": "a1f1d26844d6e401",
       "type": "text",
       "text": "**cloud-me-pvt-cgc**\nCloud-Me · CGC\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-cgc)",
-      "x": 1380,
+      "x": 1700,
       "y": 1820,
       "width": 300,
       "height": 120,
@@ -364,7 +374,7 @@
       "id": "ed8cdc25c61dc9e8",
       "type": "text",
       "text": "**cloud-me-pvt-configs**\nCloud-Me · Configs\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-configs)",
-      "x": 1700,
+      "x": 2020,
       "y": 1820,
       "width": 300,
       "height": 120,
@@ -374,8 +384,8 @@
       "id": "7ac12f750194d023",
       "type": "text",
       "text": "**cloud-me-pvt-data**\nCloud-Me · Data\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-data)",
-      "x": 2020,
-      "y": 1820,
+      "x": 1380,
+      "y": 1960,
       "width": 300,
       "height": 120,
       "color": "1"
@@ -384,7 +394,7 @@
       "id": "ba511e561780c7c6",
       "type": "text",
       "text": "**cloud-me-pvt-my-ai**\nCloud-Me · AI Memory\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-my-ai)",
-      "x": 1380,
+      "x": 1700,
       "y": 1960,
       "width": 300,
       "height": 120,
@@ -394,7 +404,7 @@
       "id": "5f58b852fc5cb645",
       "type": "text",
       "text": "**cloud-me-pvt-notes**\nCloud-Me · Notes\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-notes)",
-      "x": 1700,
+      "x": 2020,
       "y": 1960,
       "width": 300,
       "height": 120,
@@ -404,8 +414,8 @@
       "id": "5b3ae9daa29578b8",
       "type": "text",
       "text": "**cloud-me-pvt-tasks**\nCloud-Me · Tasks\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-tasks)",
-      "x": 2020,
-      "y": 1960,
+      "x": 1380,
+      "y": 2100,
       "width": 300,
       "height": 120,
       "color": "1"
@@ -414,7 +424,7 @@
       "id": "453ef43ac3b63bbc",
       "type": "text",
       "text": "**cloud-me-pvt-vault**\nCloud-Me · Vault\n🔒 private · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/cloud-me-pvt-vault)",
-      "x": 1380,
+      "x": 1700,
       "y": 2100,
       "width": 300,
       "height": 120,
@@ -1257,11 +1267,19 @@
       "color": "4"
     },
     {
-      "id": "2a91ed5ae4953423",
+      "id": "8207784b21892115",
       "fromNode": "89dc1fc10f7a0afb",
       "fromSide": "bottom",
-      "toNode": "a1f1d26844d6e401",
+      "toNode": "183a6ebec73999ee",
       "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "2a91ed5ae4953423",
+      "fromNode": "89dc1fc10f7a0afb",
+      "fromSide": "right",
+      "toNode": "a1f1d26844d6e401",
+      "toSide": "left",
       "color": "1"
     },
     {
@@ -1275,17 +1293,17 @@
     {
       "id": "551d716625b0ed82",
       "fromNode": "89dc1fc10f7a0afb",
-      "fromSide": "right",
+      "fromSide": "bottom",
       "toNode": "7ac12f750194d023",
-      "toSide": "left",
+      "toSide": "top",
       "color": "1"
     },
     {
       "id": "662069301f9858cd",
       "fromNode": "89dc1fc10f7a0afb",
-      "fromSide": "bottom",
+      "fromSide": "right",
       "toNode": "ba511e561780c7c6",
-      "toSide": "top",
+      "toSide": "left",
       "color": "1"
     },
     {
@@ -1299,17 +1317,17 @@
     {
       "id": "37b0f97d7a8519d9",
       "fromNode": "89dc1fc10f7a0afb",
-      "fromSide": "right",
+      "fromSide": "bottom",
       "toNode": "5b3ae9daa29578b8",
-      "toSide": "left",
+      "toSide": "top",
       "color": "1"
     },
     {
       "id": "54965c0c835ba4c8",
       "fromNode": "89dc1fc10f7a0afb",
-      "fromSide": "bottom",
+      "fromSide": "right",
       "toNode": "453ef43ac3b63bbc",
-      "toSide": "top",
+      "toSide": "left",
       "color": "1"
     },
     {
