@@ -47811,6 +47811,210 @@
       "url": "https://github.com/diegonmarcos/HardTech-___",
       "children": [
        {
+        "code": "4.3.1.2",
+        "name": "hardtech-db-models",
+        "kind": "repo",
+        "visibility": "public",
+        "url": "https://github.com/diegonmarcos/hardtech-db-models",
+        "status": "ok",
+        "source": "github-api",
+        "head": "5cebb0f90dc257130047a1d3e943697151d2d298",
+        "entries": [
+         {
+          "name": "architecture",
+          "type": "dir",
+          "children": [
+           {
+            "name": "skp",
+            "type": "dir",
+            "children": [
+             {
+              "name": "campidoglio-palazzo-senatorio-roma.skp",
+              "type": "file",
+              "size": 132
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "boats",
+          "type": "dir",
+          "children": [
+           {
+            "name": "glb",
+            "type": "dir",
+            "children": [
+             {
+              "name": "house-boat.view.glb",
+              "type": "file",
+              "size": 132
+             },
+             {
+              "name": "one-lilo-36m-sailing-yacht.view.glb",
+              "type": "file",
+              "size": 132
+             }
+            ]
+           },
+           {
+            "name": "iges",
+            "type": "dir",
+            "children": [
+             {
+              "name": "one-lilo-36m-sailing-yacht.igs",
+              "type": "file",
+              "size": 133
+             }
+            ]
+           },
+           {
+            "name": "obj",
+            "type": "dir",
+            "children": [
+             {
+              "name": "house-boat.colours.json",
+              "type": "file",
+              "size": 283
+             },
+             {
+              "name": "house-boat.obj",
+              "type": "file",
+              "size": 132
+             }
+            ]
+           },
+           {
+            "name": "photos",
+            "type": "dir",
+            "children": [
+             {
+              "name": "house-boat-1.jpg",
+              "type": "file",
+              "size": 71089
+             },
+             {
+              "name": "house-boat-2.jpg",
+              "type": "file",
+              "size": 137347
+             },
+             {
+              "name": "house-boat-3.jpg",
+              "type": "file",
+              "size": 136873
+             },
+             {
+              "name": "house-boat-4.jpg",
+              "type": "file",
+              "size": 158786
+             },
+             {
+              "name": "house-boat-5.jpg",
+              "type": "file",
+              "size": 135496
+             },
+             {
+              "name": "house-boat-6.jpg",
+              "type": "file",
+              "size": 201745
+             },
+             {
+              "name": "house-boat-7.jpg",
+              "type": "file",
+              "size": 59845
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "mechanics",
+          "type": "dir",
+          "children": [
+           {
+            "name": "glb",
+            "type": "dir",
+            "children": [
+             {
+              "name": "dji-s900-hex-rotor-drone.view.glb",
+              "type": "file",
+              "size": 132
+             }
+            ]
+           },
+           {
+            "name": "photos",
+            "type": "dir",
+            "children": [
+             {
+              "name": "dji-s900-hex-rotor-drone.jpg",
+              "type": "file",
+              "size": 100022
+             }
+            ]
+           },
+           {
+            "name": "step",
+            "type": "dir",
+            "children": [
+             {
+              "name": "dji-s900-hex-rotor-drone.step",
+              "type": "file",
+              "size": 133
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "tools",
+          "type": "dir",
+          "children": [
+           {
+            "name": "brep2glb-parts.mjs",
+            "type": "file",
+            "size": 1450
+           },
+           {
+            "name": "brep2glb.mjs",
+            "type": "file",
+            "size": 4490
+           },
+           {
+            "name": "obj2glb.mjs",
+            "type": "file",
+            "size": 4656
+           },
+           {
+            "name": "tess.js",
+            "type": "file",
+            "size": 6003
+           }
+          ]
+         },
+         {
+          "name": ".gitattributes",
+          "type": "file",
+          "size": 633
+         },
+         {
+          "name": "LICENSE",
+          "type": "file",
+          "size": 1701
+         },
+         {
+          "name": "models.json",
+          "type": "file",
+          "size": 4277
+         },
+         {
+          "name": "README.md",
+          "type": "file",
+          "size": 1599
+         }
+        ]
+       },
+       {
         "code": "4.2.1.1",
         "name": "HardTech-DeepXTech",
         "kind": "repo",
@@ -48331,10 +48535,10 @@
       "children": [
        {
         "code": "5.1.1.1",
-        "name": "lecole-42_back-Algo",
+        "name": "lecole-42_back-algo",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_back-Algo",
+        "url": "https://github.com/diegonmarcos/lecole-42_back-algo",
         "status": "ok",
         "source": "github-api",
         "head": "e4bfcfe66fc0804b11a49d6128c81443a5280cbc",
@@ -48608,10 +48812,10 @@
        },
        {
         "code": "5.2.1.1",
-        "name": "lecole-42_back-Graphic",
+        "name": "lecole-42_back-graphic",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_back-Graphic",
+        "url": "https://github.com/diegonmarcos/lecole-42_back-graphic",
         "status": "ok",
         "source": "github-api",
         "head": "1b84b6646d14f9125f3909e43c7b299d1dca2baf",
@@ -48750,10 +48954,10 @@
        },
        {
         "code": "5.3.1.1",
-        "name": "lecole-42_back-System",
+        "name": "lecole-42_back-system",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_back-System",
+        "url": "https://github.com/diegonmarcos/lecole-42_back-system",
         "status": "ok",
         "source": "github-api",
         "head": "d6bacf71de729c481acf80814338aa16f23642c7",
@@ -49021,10 +49225,10 @@
        },
        {
         "code": "5.9.1.1",
-        "name": "lecole-42_cyber-Cyberwarfare",
+        "name": "lecole-42_cyber-cyberwarfare",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare",
+        "url": "https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare",
         "status": "ok",
         "source": "github-api",
         "head": "bfa8d387261cedde4e7b60cc1187b9cd595a0129",
@@ -49087,10 +49291,10 @@
        },
        {
         "code": "5.6.1.1",
-        "name": "lecole-42_ml-Agentic",
+        "name": "lecole-42_ml-agentic",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_ml-Agentic",
+        "url": "https://github.com/diegonmarcos/lecole-42_ml-agentic",
         "status": "ok",
         "source": "github-api",
         "head": "3d9bcc5144717788468ccd9e210a36478797b868",
@@ -50004,10 +50208,10 @@
        },
        {
         "code": "5.7.1.1",
-        "name": "lecole-42_ml-DataScience",
+        "name": "lecole-42_ml-datascience",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_ml-DataScience",
+        "url": "https://github.com/diegonmarcos/lecole-42_ml-datascience",
         "status": "ok",
         "source": "github-api",
         "head": "4af69ce58fd8f25c96156bb83b5bc7e8b7b185d1",
@@ -50067,10 +50271,10 @@
        },
        {
         "code": "5.8.1.1",
-        "name": "lecole-42_ml-MachineLearning",
+        "name": "lecole-42_ml-machinelearning",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_ml-MachineLearning",
+        "url": "https://github.com/diegonmarcos/lecole-42_ml-machinelearning",
         "status": "ok",
         "source": "github-api",
         "head": "f903bdad4fe7c28e59759509c5ba8953458ece3e",
@@ -50222,10 +50426,10 @@
        },
        {
         "code": "5.4.1.1",
-        "name": "lecole-42_ops-Mylibs",
+        "name": "lecole-42_ops-mylibs",
         "kind": "repo",
         "visibility": "public",
-        "url": "https://github.com/diegonmarcos/lecole-42_ops-Mylibs",
+        "url": "https://github.com/diegonmarcos/lecole-42_ops-mylibs",
         "status": "ok",
         "source": "github-api",
         "head": "9176e3eb154d9e5b4c55a0082cd924349db95119",
@@ -50895,10 +51099,10 @@
        },
        {
         "code": "5.5.1.1",
-        "name": "lecole-42-projects",
+        "name": "lecole-42_projects",
         "kind": "repo",
         "visibility": "private",
-        "url": "https://github.com/diegonmarcos/lecole-42-projects",
+        "url": "https://github.com/diegonmarcos/lecole-42_projects",
         "status": "private"
        }
       ],
@@ -51018,273 +51222,7 @@
       "url": "https://github.com/diegonmarcos/Projects-___",
       "children": [
        {
-        "name": "DuckPeng",
-        "kind": "group",
-        "path": "6.Projects/DuckPeng",
-        "children": [
-         {
-          "code": "6.2.0",
-          "name": "DuckPeng-___",
-          "kind": "hub",
-          "visibility": "public",
-          "url": "https://github.com/diegonmarcos/DuckPeng-___",
-          "children": [],
-          "status": "ok",
-          "source": "github-api",
-          "head": "a369dcc0b4caa36629ac1348de8d76192371d713",
-          "entries": [
-           {
-            "name": ".claude",
-            "type": "dir",
-            "children": [
-             {
-              "name": "agents",
-              "type": "dir",
-              "children": [
-               {
-                "name": "build.md",
-                "type": "file",
-                "size": 585
-               },
-               {
-                "name": "explore.md",
-                "type": "file",
-                "size": 581
-               },
-               {
-                "name": "general-purpose.md",
-                "type": "file",
-                "size": 382
-               },
-               {
-                "name": "infra.md",
-                "type": "file",
-                "size": 539
-               },
-               {
-                "name": "ops.md",
-                "type": "file",
-                "size": 658
-               },
-               {
-                "name": "README.md",
-                "type": "file",
-                "size": 2468
-               },
-               {
-                "name": "review.md",
-                "type": "file",
-                "size": 537
-               }
-              ]
-             },
-             {
-              "name": "hooks",
-              "type": "dir",
-              "children": [
-               {
-                "name": "c3",
-                "type": "dir",
-                "children": []
-               }
-              ]
-             },
-             {
-              "name": "skills",
-              "type": "dir",
-              "children": [
-               {
-                "name": "c3-infra",
-                "type": "dir",
-                "children": []
-               }
-              ]
-             },
-             {
-              "name": "mcp-auth-headers.sh",
-              "type": "file",
-              "size": 8282
-             },
-             {
-              "name": "mcp-connect.mjs",
-              "type": "file",
-              "size": 5653
-             },
-             {
-              "name": "SESSION-SURVIVAL.md",
-              "type": "file",
-              "size": 1648
-             },
-             {
-              "name": "settings.json",
-              "type": "file",
-              "size": 14274
-             }
-            ]
-           },
-           {
-            "name": ".githooks",
-            "type": "dir",
-            "children": [
-             {
-              "name": "history-gate",
-              "type": "file",
-              "size": 3080
-             },
-             {
-              "name": "leak-scan",
-              "type": "file",
-              "size": 3718
-             },
-             {
-              "name": "pre-commit",
-              "type": "file",
-              "size": 1409
-             },
-             {
-              "name": "pre-push",
-              "type": "file",
-              "size": 1419
-             },
-             {
-              "name": "purged-history",
-              "type": "file",
-              "size": 1087
-             }
-            ]
-           },
-           {
-            "name": ".github",
-            "type": "dir",
-            "children": [
-             {
-              "name": "workflows",
-              "type": "dir",
-              "children": [
-               {
-                "name": "leak-scan.yml",
-                "type": "file",
-                "size": 6528
-               }
-              ]
-             }
-            ]
-           },
-           {
-            "name": ".obsidian",
-            "type": "dir",
-            "children": [
-             {
-              "name": "app.json",
-              "type": "file",
-              "size": 35
-             },
-             {
-              "name": "appearance.json",
-              "type": "file",
-              "size": 2
-             },
-             {
-              "name": "core-plugins.json",
-              "type": "file",
-              "size": 696
-             }
-            ]
-           },
-           {
-            "name": ".vscode",
-            "type": "dir",
-            "children": [
-             {
-              "name": "extensions.json",
-              "type": "file",
-              "size": 454
-             },
-             {
-              "name": "settings.json",
-              "type": "file",
-              "size": 1354
-             }
-            ]
-           },
-           {
-            "name": "0_hub",
-            "type": "dir",
-            "children": [
-             {
-              "name": "Projects-___",
-              "type": "submodule"
-             }
-            ]
-           },
-           {
-            "name": ".gitleaks.toml",
-            "type": "file",
-            "size": 4168
-           },
-           {
-            "name": ".gitmodules",
-            "type": "file",
-            "size": 116
-           },
-           {
-            "name": ".mcp.json",
-            "type": "file",
-            "size": 1160
-           },
-           {
-            "name": "CG-___",
-            "type": "symlink",
-            "size": 9,
-            "target": "../CG-___"
-           },
-           {
-            "name": "check-repos-sot.sh",
-            "type": "file",
-            "size": 1083
-           },
-           {
-            "name": "CLAUDE.md",
-            "type": "file",
-            "size": 86
-           },
-           {
-            "name": "clone.sh",
-            "type": "file",
-            "size": 8066
-           },
-           {
-            "name": "cloud-___",
-            "type": "symlink",
-            "size": 12,
-            "target": "../cloud-___"
-           },
-           {
-            "name": "LICENSE",
-            "type": "file",
-            "size": 4649
-           },
-           {
-            "name": "LICENSING.md",
-            "type": "file",
-            "size": 1015
-           },
-           {
-            "name": "README.md",
-            "type": "file",
-            "size": 2691
-           },
-           {
-            "name": "repos.json",
-            "type": "file",
-            "size": 1614
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "code": "6.3.1.1",
+        "code": "6.2.1.1",
         "name": "lib-chronos",
         "kind": "repo",
         "visibility": "public",
@@ -51885,6 +51823,14 @@
     "path": "7.Others",
     "children": [
      {
+      "code": "7.2.1.3",
+      "name": "_db___",
+      "kind": "repo",
+      "visibility": "private",
+      "url": "https://github.com/diegonmarcos/_db___",
+      "status": "private"
+     },
+     {
       "code": "7.2.1.2",
       "name": "_front-html___",
       "kind": "repo",
@@ -51946,14 +51892,6 @@
         "size": 1006
        }
       ]
-     },
-     {
-      "code": "7.2.1.3",
-      "name": "_git-lfs____",
-      "kind": "repo",
-      "visibility": "private",
-      "url": "https://github.com/diegonmarcos/_git-lfs____",
-      "status": "private"
      },
      {
       "code": "7.1.1.1",

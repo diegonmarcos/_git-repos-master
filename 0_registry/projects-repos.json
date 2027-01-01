@@ -387,7 +387,8 @@
                           {"name":"LICENSE","type":"file","size":4649},
                           {"name":"LICENSING.md","type":"file","size":961}
                         ]
-                      }
+                      },
+                      "data": true
                     },
                     {
                       "code": "1.1.2.2.2",
@@ -410,7 +411,8 @@
                           {"name":"containers-declared.json","type":"file","size":85585},
                           {"name":"README.md","type":"file","size":595}
                         ]
-                      }
+                      },
+                      "data": true
                     },
                     {
                       "code": "1.1.2.2.3",
@@ -425,7 +427,8 @@
                         "cloud-data-lfs",
                         "cloud_db_LFS"
                       ],
-                      "doc": "Large binary artefacts (git-lfs) for cloud-me-pvt-data (was cloud-data)."
+                      "doc": "Large binary artefacts (git-lfs) for cloud-me-pvt-data (was cloud-data).",
+                      "data": true
                     }
                   ]
                 },
@@ -854,7 +857,8 @@
                       {"name":"CLAUDE.md","type":"file","size":234},
                       {"name":"README.md","type":"file","size":596}
                     ]
-                  }
+                  },
+                  "pages": true
                 },
                 {
                   "code": "1.1.4.2",
@@ -884,7 +888,8 @@
                       {"name":"README.md","type":"file","size":521},
                       {"name":"SPLIT-PATHS.txt","type":"file","size":213}
                     ]
-                  }
+                  },
+                  "pages": true
                 }
               ]
             }
@@ -1058,7 +1063,8 @@
                           {"name":"README.md","type":"file","size":849},
                           {"name":"SPLIT-PATHS.txt","type":"file","size":98}
                         ]
-                      }
+                      },
+                      "pages": true
                     },
                     {
                       "code": "1.2.1.1.2",
@@ -1094,7 +1100,8 @@
                           {"name":"ship.yml","type":"symlink","size":26,"target":".github/workflows/ship.yml"},
                           {"name":"tsconfig.json","type":"file","size":655}
                         ]
-                      }
+                      },
+                      "pages": true
                     },
                     {
                       "code": "1.2.1.1.3",
@@ -1138,7 +1145,8 @@
                           {"name":"tsconfig.node.json","type":"file","size":233},
                           {"name":"vite.config.ts","type":"file","size":491}
                         ]
-                      }
+                      },
+                      "pages": true
                     },
                     {
                       "code": "1.2.1.1.4",
@@ -1166,7 +1174,8 @@
                           {"name":"README.md","type":"file","size":1004},
                           {"name":"SPLIT-PATHS.txt","type":"file","size":115}
                         ]
-                      }
+                      },
+                      "pages": true
                     },
                     {
                       "code": "1.2.1.1.5",
@@ -1198,7 +1207,8 @@
                           {"name":"ship.yml","type":"symlink","size":26,"target":".github/workflows/ship.yml"},
                           {"name":"tsconfig.json","type":"file","size":655}
                         ]
-                      }
+                      },
+                      "pages": true
                     }
                   ]
                 },
@@ -1385,7 +1395,8 @@
                         "cloud-data-my-ai-memory",
                         "cloud-me-my-ai"
                       ],
-                      "doc": "Claude Code's durable state and the source it runs from. ~/.claude symlinks in, not out: a___SESSIONS___/a_sessions/<instance>/ holds transcripts, file-history, shell-snapshots and history.jsonl (session scratch S3 under scratch/<tag>/); 4___ASSETS___/4.3.Memory/ is the Agents Memory store (#541, #546, #2098): one folder per repo (<repo>/<child>/<type>_<slug>.md), the _owner, _shared and _roles scopes, the generated <home>/memory/MEMORY.md index, the append-only _ledger and the generated _index; a_commits/ snapshots every commit object of every repo here. The memory rules and the am tool live in _git-repos-master 0_claude-sot/agents-memory; writes from containers and remote clients go through am-api."
+                      "doc": "Claude Code's durable state and the source it runs from. ~/.claude symlinks in, not out: a___SESSIONS___/a_sessions/<instance>/ holds transcripts, file-history, shell-snapshots and history.jsonl (session scratch S3 under scratch/<tag>/); 4___ASSETS___/4.3.Memory/ is the Agents Memory store (#541, #546, #2098): one folder per repo (<repo>/<child>/<type>_<slug>.md), the _owner, _shared and _roles scopes, the generated <home>/memory/MEMORY.md index, the append-only _ledger and the generated _index; a_commits/ snapshots every commit object of every repo here. The memory rules and the am tool live in _git-repos-master 0_claude-sot/agents-memory; writes from containers and remote clients go through am-api.",
+                      "data": true
                     }
                   ]
                 },
@@ -1429,7 +1440,8 @@
                       "renamed_from": [
                         "cloud-me_configs"
                       ],
-                      "doc": "Deployable configs, no secrets. The one config repo (#1310): top folders Apks, Linux-Desktop, Linux-Terminal, Linux-Containers, Shared; twin of cloud-me-pvt-vault (same folders plus Identity; renamed from Desktop-GUI/Terminal/Containers, Linux-Server/b3-cloud-fleet moved into Linux-Containers). cloud-me-pvt-containers merged into Linux-Containers/ 2026-10-30 (non-secret files, history kept; its sops files stay only in the vault). Added 2026-10-15: it existed but was missing here, so clone.sh and --sync skipped it."
+                      "doc": "Deployable configs, no secrets. The one config repo (#1310): top folders Apks, Linux-Desktop, Linux-Terminal, Linux-Containers, Shared; twin of cloud-me-pvt-vault (same folders plus Identity; renamed from Desktop-GUI/Terminal/Containers, Linux-Server/b3-cloud-fleet moved into Linux-Containers). cloud-me-pvt-containers merged into Linux-Containers/ 2026-10-30 (non-secret files, history kept; its sops files stay only in the vault). Added 2026-10-15: it existed but was missing here, so clone.sh and --sync skipped it.",
+                      "data": true
                     }
                   ]
                 },
@@ -1452,7 +1464,8 @@
                         "cloud-data",
                         "cloud-me-data-pvt"
                       ],
-                      "doc": "Data only (journal, logs, reports, profiles, health, Pages). Its secrets/, sso-oidc/ and vault-mtls/ moved to cloud-me-pvt-vault on 2026-10-28 (#1253)."
+                      "doc": "Data only (journal, logs, reports, profiles, health, Pages). Its secrets/, sso-oidc/ and vault-mtls/ moved to cloud-me-pvt-vault on 2026-10-28 (#1253).",
+                      "data": true
                     }
                   ]
                 },
@@ -1475,7 +1488,8 @@
                         "cloud-notes",
                         "cloud-me-notes"
                       ],
-                      "doc": "Personal notes (Obsidian vault)."
+                      "doc": "Personal notes (Obsidian vault).",
+                      "data": true
                     }
                   ]
                 },
@@ -1498,7 +1512,8 @@
                         "cloud-vault",
                         "cloud-me_vault"
                       ],
-                      "doc": "Secrets (sops/age) only. Twin of cloud-me-pvt-configs (same top-level folders: Apks, Linux-Desktop, Linux-Terminal, Linux-Containers, Shared, plus Identity; renamed #1310). Since 2026-10-28 (#1253) it also holds the container secrets formerly in cloud-me-pvt-containers (now Linux-Containers/) and the secrets/, sso-oidc/, vault-mtls/ bundles formerly in cloud-me-pvt-data."
+                      "doc": "Secrets (sops/age) only. Twin of cloud-me-pvt-configs (same top-level folders: Apks, Linux-Desktop, Linux-Terminal, Linux-Containers, Shared, plus Identity; renamed #1310). Since 2026-10-28 (#1253) it also holds the container secrets formerly in cloud-me-pvt-containers (now Linux-Containers/) and the secrets/, sso-oidc/, vault-mtls/ bundles formerly in cloud-me-pvt-data.",
+                      "data": true
                     }
                   ]
                 },
@@ -1517,7 +1532,8 @@
                       "visibility": "private",
                       "description": "Product backlog",
                       "group": "a_cloud",
-                      "doc": "The Cloud fleet product backlog (1___BACKLOG___ ticket JSONs per session, build.js site, metadata test) moved here from cloudy-a-docs (#1699). Root index.html is the rendered backlog, built by the repo CI; Cloud Code > Backlog clones and renders it."
+                      "doc": "The Cloud fleet product backlog (1___BACKLOG___ ticket JSONs per session, build.js site, metadata test) moved here from cloudy-a-docs (#1699). Root index.html is the rendered backlog, built by the repo CI; Cloud Code > Backlog clones and renders it.",
+                      "data": true
                     }
                   ]
                 },
@@ -1536,7 +1552,8 @@
                       "visibility": "private",
                       "description": "Inventory, Buro, LLC",
                       "group": "a_cloud",
-                      "doc": "Row 2 of the Cloud Me bar (#2517): Inventory/, Buro/ (Buro/Packs was cloud-me-pvt-vault/buro-pack, history kept), LLC/."
+                      "doc": "Row 2 of the Cloud Me bar (#2517): Inventory/, Buro/ (Buro/Packs was cloud-me-pvt-vault/buro-pack, history kept), LLC/.",
+                      "data": true
                     }
                   ]
                 }
@@ -1642,7 +1659,8 @@
                       {"name":"README.md","type":"file","size":422},
                       {"name":"SPLIT-PATHS.txt","type":"file","size":63}
                     ]
-                  }
+                  },
+                  "pages": true
                 },
                 {
                   "code": "2.1.1.2",
@@ -1655,7 +1673,8 @@
                   "renamed_from": [
                     "front-galaxy-gaia"
                   ],
-                  "doc": "Front-end experiment."
+                  "doc": "Front-end experiment.",
+                  "pages": true
                 }
               ]
             },
@@ -1846,7 +1865,8 @@
                       {"name":"README.md","type":"file","size":1117},
                       {"name":"SPLIT-PATHS.txt","type":"file","size":96}
                     ]
-                  }
+                  },
+                  "pages": true
                 }
               ]
             }
@@ -2167,7 +2187,8 @@
                       {"name":"README.md","type":"file","size":773},
                       {"name":"ship.yml","type":"symlink","size":26,"target":".github/workflows/ship.yml"}
                     ]
-                  }
+                  },
+                  "pages": true
                 }
               ]
             }
@@ -2210,6 +2231,32 @@
                       {"name":"Structural-Designer","type":"dir","children":[{"name":"OpenBIM","type":"dir","children":[{"name":"bonsai-mcp","type":"submodule"},{"name":"README.md","type":"file","size":1523}]},{"name":"OpenCAD","type":"dir","children":[{"name":"autocad-mcp","type":"submodule"},{"name":"freecad-mcp","type":"submodule"},{"name":"README.md","type":"file","size":1069}]},{"name":"OpenRevit","type":"dir","children":[{"name":"README.md","type":"file","size":1507},{"name":"rvt-mcp","type":"submodule"}]},{"name":"README.md","type":"file","size":1042}]},
                       {"name":".gitmodules","type":"file","size":780},
                       {"name":"README.md","type":"file","size":2616}
+                    ]
+                  }
+                },
+                {
+                  "code": "4.3.1.2",
+                  "kind": "repo",
+                  "name": "hardtech-db-models",
+                  "label": "hardtech-db-models",
+                  "visibility": "public",
+                  "description": "Hardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest",
+                  "group": "b_projects",
+                  "lfs": true,
+                  "data": true,
+                  "doc": "Model library read by the Hardtech-CAD app; registered as a data repo (#2520).",
+                  "tree": {
+                    "source": "github-api",
+                    "head": "5cebb0f90dc257130047a1d3e943697151d2d298",
+                    "entries": [
+                      {"name":"architecture","type":"dir","children":[{"name":"skp","type":"dir","children":[{"name":"campidoglio-palazzo-senatorio-roma.skp","type":"file","size":132}]}]},
+                      {"name":"boats","type":"dir","children":[{"name":"glb","type":"dir","children":[{"name":"house-boat.view.glb","type":"file","size":132},{"name":"one-lilo-36m-sailing-yacht.view.glb","type":"file","size":132}]},{"name":"iges","type":"dir","children":[{"name":"one-lilo-36m-sailing-yacht.igs","type":"file","size":133}]},{"name":"obj","type":"dir","children":[{"name":"house-boat.colours.json","type":"file","size":283},{"name":"house-boat.obj","type":"file","size":132}]},{"name":"photos","type":"dir","children":[{"name":"house-boat-1.jpg","type":"file","size":71089},{"name":"house-boat-2.jpg","type":"file","size":137347},{"name":"house-boat-3.jpg","type":"file","size":136873},{"name":"house-boat-4.jpg","type":"file","size":158786},{"name":"house-boat-5.jpg","type":"file","size":135496},{"name":"house-boat-6.jpg","type":"file","size":201745},{"name":"house-boat-7.jpg","type":"file","size":59845}]}]},
+                      {"name":"mechanics","type":"dir","children":[{"name":"glb","type":"dir","children":[{"name":"dji-s900-hex-rotor-drone.view.glb","type":"file","size":132}]},{"name":"photos","type":"dir","children":[{"name":"dji-s900-hex-rotor-drone.jpg","type":"file","size":100022}]},{"name":"step","type":"dir","children":[{"name":"dji-s900-hex-rotor-drone.step","type":"file","size":133}]}]},
+                      {"name":"tools","type":"dir","children":[{"name":"brep2glb-parts.mjs","type":"file","size":1450},{"name":"brep2glb.mjs","type":"file","size":4490},{"name":"obj2glb.mjs","type":"file","size":4656},{"name":"tess.js","type":"file","size":6003}]},
+                      {"name":".gitattributes","type":"file","size":633},
+                      {"name":"LICENSE","type":"file","size":1701},
+                      {"name":"models.json","type":"file","size":4277},
+                      {"name":"README.md","type":"file","size":1599}
                     ]
                   }
                 }
@@ -2288,14 +2335,15 @@
                 {
                   "code": "5.1.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_back-Algo",
-                  "label": "lecole-42_back-Algo",
+                  "name": "lecole-42_back-algo",
+                  "label": "lecole-42_back-algo",
                   "visibility": "public",
                   "description": "where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited`",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "back-Algo"
+                    "back-Algo",
+                    "lecole-42_back-Algo"
                   ],
                   "doc": "Algorithms coursework.",
                   "tree": {
@@ -2337,14 +2385,15 @@
                 {
                   "code": "5.2.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_back-Graphic",
-                  "label": "lecole-42_back-Graphic",
+                  "name": "lecole-42_back-graphic",
+                  "label": "lecole-42_back-graphic",
                   "visibility": "public",
                   "description": "Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy.",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "back-Graphic"
+                    "back-Graphic",
+                    "lecole-42_back-Graphic"
                   ],
                   "doc": "Graphics coursework.",
                   "tree": {
@@ -2385,14 +2434,15 @@
                 {
                   "code": "5.3.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_back-System",
-                  "label": "lecole-42_back-System",
+                  "name": "lecole-42_back-system",
+                  "label": "lecole-42_back-system",
                   "visibility": "public",
                   "description": "The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers.\"",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "back-System"
+                    "back-System",
+                    "lecole-42_back-System"
                   ],
                   "doc": "Systems coursework.",
                   "tree": {
@@ -2436,14 +2486,15 @@
                 {
                   "code": "5.4.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_ops-Mylibs",
-                  "label": "lecole-42_ops-Mylibs",
+                  "name": "lecole-42_ops-mylibs",
+                  "label": "lecole-42_ops-mylibs",
                   "visibility": "public",
                   "description": "__\"Every library has its first book, but not the last\"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation.",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "ops-Mylibs"
+                    "ops-Mylibs",
+                    "lecole-42_ops-Mylibs"
                   ],
                   "doc": "Personal libraries.",
                   "tree": {
@@ -2489,14 +2540,15 @@
                 {
                   "code": "5.5.1.1",
                   "kind": "repo",
-                  "name": "lecole-42-projects",
-                  "label": "lecole-42-projects",
+                  "name": "lecole-42_projects",
+                  "label": "lecole-42_projects",
                   "visibility": "private",
                   "description": "",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "lecole42"
+                    "lecole42",
+                    "lecole-42-projects"
                   ],
                   "doc": "The 42 curriculum itself."
                 }
@@ -2523,14 +2575,15 @@
                 {
                   "code": "5.6.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_ml-Agentic",
-                  "label": "lecole-42_ml-Agentic",
+                  "name": "lecole-42_ml-agentic",
+                  "label": "lecole-42_ml-agentic",
                   "visibility": "public",
                   "description": "It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out.",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "ml-Agentic"
+                    "ml-Agentic",
+                    "lecole-42_ml-Agentic"
                   ],
                   "doc": "Agentic-AI work.",
                   "tree": {
@@ -2580,14 +2633,15 @@
                 {
                   "code": "5.7.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_ml-DataScience",
-                  "label": "lecole-42_ml-DataScience",
+                  "name": "lecole-42_ml-datascience",
+                  "label": "lecole-42_ml-datascience",
                   "visibility": "public",
                   "description": "Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos).",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "ml-DataScience"
+                    "ml-DataScience",
+                    "lecole-42_ml-DataScience"
                   ],
                   "doc": "Data-science work. Was the whole of the b_data_science group, which held one repo and then none.",
                   "tree": {
@@ -2628,14 +2682,15 @@
                 {
                   "code": "5.8.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_ml-MachineLearning",
-                  "label": "lecole-42_ml-MachineLearning",
+                  "name": "lecole-42_ml-machinelearning",
+                  "label": "lecole-42_ml-machinelearning",
                   "visibility": "public",
                   "description": "\"Where I teach computers to be smart so I don't have to be.\"",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "ml-MachineLearning"
+                    "ml-MachineLearning",
+                    "lecole-42_ml-MachineLearning"
                   ],
                   "doc": "Machine-learning work.",
                   "tree": {
@@ -2685,14 +2740,15 @@
                 {
                   "code": "5.9.1.1",
                   "kind": "repo",
-                  "name": "lecole-42_cyber-Cyberwarfare",
-                  "label": "lecole-42_cyber-Cyberwarfare",
+                  "name": "lecole-42_cyber-cyberwarfare",
+                  "label": "lecole-42_cyber-cyberwarfare",
                   "visibility": "public",
                   "description": "",
                   "group": "d_lecole",
                   "school": "42",
                   "renamed_from": [
-                    "cyber-Cyberwarfare"
+                    "cyber-Cyberwarfare",
+                    "lecole-42_cyber-Cyberwarfare"
                   ],
                   "doc": "Security coursework.",
                   "tree": {
@@ -2760,7 +2816,7 @@
       "icon": "🎨",
       "banner": "lab-tools.gif",
       "developer": "Projects",
-      "description": "Projects (formerly Front): endeavours, lab tools and DuckPeng.",
+      "description": "Projects (formerly Front): endeavours and lab tools.",
       "hub": {
         "code": "6.0",
         "kind": "hub",
@@ -2843,7 +2899,8 @@
                       {"name":"README.md","type":"file","size":501},
                       {"name":"SPLIT-PATHS.txt","type":"file","size":76}
                     ]
-                  }
+                  },
+                  "pages": true
                 }
               ]
             }
@@ -2852,69 +2909,20 @@
         {
           "code": "6.2",
           "kind": "project",
-          "name": "DuckPeng",
-          "label": "DuckPeng",
-          "icon": "🦆",
-          "developer": "Leaf.y",
-          "description": "DuckPeng hub: cross-links CG, Cloud and LeafY (no member repos of its own).",
-          "hub": {
-            "code": "6.2.0",
-            "kind": "hub",
-            "name": "DuckPeng-___",
-            "label": "DuckPeng-___",
-            "visibility": "public",
-            "description": "DuckPeng — hub: CG, Cloud and LeafY",
-            "group": "b_projects",
-            "renamed_from": [
-              "DuckPeng",
-              "DuckPeng___"
-            ],
-            "doc": "Project master for the DuckPeng family: the CG hub and the cloud hub (Leaf.y moved to the cloud-me-pub-profiles family 2026-10-28). Its own repos.json subset plus committed symlinks. Created 2026-10-27 (#1224).",
-            "tree": {
-              "source": "github-api",
-              "head": "a369dcc0b4caa36629ac1348de8d76192371d713",
-              "entries": [
-                {"name":".claude","type":"dir","children":[{"name":"agents","type":"dir","children":[{"name":"build.md","type":"file","size":585},{"name":"explore.md","type":"file","size":581},{"name":"general-purpose.md","type":"file","size":382},{"name":"infra.md","type":"file","size":539},{"name":"ops.md","type":"file","size":658},{"name":"README.md","type":"file","size":2468},{"name":"review.md","type":"file","size":537}]},{"name":"hooks","type":"dir","children":[{"name":"c3","type":"dir","children":[]}]},{"name":"skills","type":"dir","children":[{"name":"c3-infra","type":"dir","children":[]}]},{"name":"mcp-auth-headers.sh","type":"file","size":8282},{"name":"mcp-connect.mjs","type":"file","size":5653},{"name":"SESSION-SURVIVAL.md","type":"file","size":1648},{"name":"settings.json","type":"file","size":14274}]},
-                {"name":".githooks","type":"dir","children":[{"name":"history-gate","type":"file","size":3080},{"name":"leak-scan","type":"file","size":3718},{"name":"pre-commit","type":"file","size":1409},{"name":"pre-push","type":"file","size":1419},{"name":"purged-history","type":"file","size":1087}]},
-                {"name":".github","type":"dir","children":[{"name":"workflows","type":"dir","children":[{"name":"leak-scan.yml","type":"file","size":6528}]}]},
-                {"name":".obsidian","type":"dir","children":[{"name":"app.json","type":"file","size":35},{"name":"appearance.json","type":"file","size":2},{"name":"core-plugins.json","type":"file","size":696}]},
-                {"name":".vscode","type":"dir","children":[{"name":"extensions.json","type":"file","size":454},{"name":"settings.json","type":"file","size":1354}]},
-                {"name":"0_hub","type":"dir","children":[{"name":"Projects-___","type":"submodule"}]},
-                {"name":".gitleaks.toml","type":"file","size":4168},
-                {"name":".gitmodules","type":"file","size":116},
-                {"name":".mcp.json","type":"file","size":1160},
-                {"name":"CG-___","type":"symlink","size":9,"target":"../CG-___"},
-                {"name":"check-repos-sot.sh","type":"file","size":1083},
-                {"name":"CLAUDE.md","type":"file","size":86},
-                {"name":"clone.sh","type":"file","size":8066},
-                {"name":"cloud-___","type":"symlink","size":12,"target":"../cloud-___"},
-                {"name":"LICENSE","type":"file","size":4649},
-                {"name":"LICENSING.md","type":"file","size":1015},
-                {"name":"README.md","type":"file","size":2691},
-                {"name":"repos.json","type":"file","size":1614}
-              ]
-            }
-          },
-          "farm": "6.Projects/DuckPeng",
-          "children": []
-        },
-        {
-          "code": "6.3",
-          "kind": "project",
           "name": "Library-KG",
           "label": "Library-KG",
           "icon": "📚",
           "description": "Knowledge-graph library: saved-collections board and the Chronos site.",
           "children": [
             {
-              "code": "6.3.1",
+              "code": "6.2.1",
               "kind": "family",
               "name": "Library-KG",
               "label": "Library-KG",
               "description": "",
               "children": [
                 {
-                  "code": "6.3.1.1",
+                  "code": "6.2.1.1",
                   "kind": "repo",
                   "name": "lib-chronos",
                   "label": "lib-chronos",
@@ -2925,7 +2933,8 @@
                     "HardTech-Chronos",
                     "Projects-Library-KG"
                   ],
-                  "doc": "Renamed from HardTech-Chronos (#1609), then from Projects-Library-KG to lib-chronos (#1789, owner order); its Chronos pages render inside Cloud Wiki. Root index.html + topics.md are the Library board cloned at runtime by Cloud KG Store Me (#1656); Chronos/ is the published site (formerly dist/), including 4.Astronomy-Astrological-sphere. Linked in front-html."
+                  "doc": "Renamed from HardTech-Chronos (#1609), then from Projects-Library-KG to lib-chronos (#1789, owner order); its Chronos pages render inside Cloud Wiki. Root index.html + topics.md are the Library board cloned at runtime by Cloud KG Store Me (#1656); Chronos/ is the published site (formerly dist/), including 4.Astronomy-Astrological-sphere. Linked in front-html.",
+                  "pages": true
                 }
               ]
             }
@@ -2992,7 +3001,8 @@
                       {"name":"loc.sh","type":"file","size":3159},
                       {"name":"README.md","type":"file","size":33977}
                     ]
-                  }
+                  },
+                  "pages": true
                 }
               ]
             }
@@ -3204,7 +3214,8 @@
                       {"name":"README.md","type":"file","size":14645},
                       {"name":"todo.md","type":"file","size":1048}
                     ]
-                  }
+                  },
+                  "pages": true
                 },
                 {
                   "code": "7.2.1.2",
@@ -3217,10 +3228,10 @@
                     "front-html",
                     "front-html___"
                   ],
-                  "description": "Hub of the owner's GitHub Pages sites: submodules plus the generated pages.json.",
+                  "description": "Hub of every HTML repo of any family that deploys pages: submodules plus the generated pages.json.",
                   "role": "hub",
                   "group": "c_gh",
-                  "doc": "Pages hub: submodules diegonmarcos.github.io and profile, and pages.json derived from the GitHub API by scripts/gen-pages.mjs (read at runtime by Cloud Browser). Placed beside front-diegonmarcos (the deployer it indexes) in 7.Others.",
+                  "doc": "Cross-family Pages hub (#2520). Membership = every repo this registry marks pages:true (html-repos.json and .gitmodules are derived from it by scripts/gen-gitmodules.mjs, guard pages-drift); pages.json is derived from the GitHub API by scripts/gen-pages.mjs (read at runtime by Cloud Browser). Carries the shared Pages/GHA plumbing.",
                   "tree": {
                     "source": "github-api",
                     "head": "ec7ac4da99ae5e9797430806b538e1bf1ee97163",
@@ -3238,14 +3249,17 @@
                 {
                   "code": "7.2.1.3",
                   "kind": "repo",
-                  "name": "_git-lfs____",
-                  "github": "_git-lfs____",
-                  "label": "_git-lfs____",
+                  "name": "_db___",
+                  "github": "_db___",
+                  "label": "_db___",
                   "visibility": "private",
-                  "description": "Hub of every owner repo that uses Git LFS: submodules plus the generated lfs-repos.json and index.",
+                  "description": "Private hub of every owner repo that holds data rather than code: submodules plus the generated db-repos.json and index.",
                   "role": "hub",
                   "group": "c_gh",
-                  "doc": "LFS hub (#1762), modelled on _front-html___: lfs-repos.json declares the repos whose root .gitattributes has filter=lfs (cloudy_db_LFS, hardtech-db-models); .gitmodules, index.json and index.html are generated by scripts/gen-lfs.mjs, guard lfs-drift. Private because cloudy_db_LFS is private."
+                  "doc": "Data hub (#2520, history of the LFS hub #1762). Membership = every non-archived repo this registry marks data:true; db-repos.json, .gitmodules, index.json and index.html are generated by scripts/gen-db.mjs, guard db-drift. Private because private repos are members.",
+                  "renamed_from": [
+                    "_git-lfs____"
+                  ]
                 }
               ]
             }
@@ -3727,6 +3741,96 @@
     "_renames_doc": "`renames` records an old name -> new name for things that are not (or not only) repos, so a path that still says the old name is findable and a guard can flag it. `kind: repo` = a repository rename (the entry also carries `renamed_from`); `kind: app-folder` = a folder/app inside a repo. Farmers never create the old name.",
     "renames": [
       {
+        "from": "lecole-42_back-Algo",
+        "to": "lecole-42_back-algo",
+        "kind": "repo",
+        "repo_id": 938850679,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_back-Graphic",
+        "to": "lecole-42_back-graphic",
+        "kind": "repo",
+        "repo_id": 938844358,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_back-System",
+        "to": "lecole-42_back-system",
+        "kind": "repo",
+        "repo_id": 938843663,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_ops-Mylibs",
+        "to": "lecole-42_ops-mylibs",
+        "kind": "repo",
+        "repo_id": 903552749,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_ml-Agentic",
+        "to": "lecole-42_ml-agentic",
+        "kind": "repo",
+        "repo_id": 1083227505,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_ml-DataScience",
+        "to": "lecole-42_ml-datascience",
+        "kind": "repo",
+        "repo_id": 1094908874,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_ml-MachineLearning",
+        "to": "lecole-42_ml-machinelearning",
+        "kind": "repo",
+        "repo_id": 1095710385,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42_cyber-Cyberwarfare",
+        "to": "lecole-42_cyber-cyberwarfare",
+        "kind": "repo",
+        "repo_id": 1095722262,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "lecole-42-projects",
+        "to": "lecole-42_projects",
+        "kind": "repo",
+        "repo_id": 943843114,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "École 42 names: lower case, lecole-42_<area>-<topic>. The old name redirects."
+      },
+      {
+        "from": "_git-lfs____",
+        "to": "_db___",
+        "kind": "repo",
+        "repo_id": 1459830865,
+        "since": "2027-01-01",
+        "ticket": "#2520",
+        "doc": "The LFS hub became the cross-family data hub (history kept)."
+      },
+      {
         "from": "Projects-Library-KG",
         "to": "lib-chronos",
         "kind": "repo",
@@ -4097,22 +4201,6 @@
       {
         "from": "DeepSc___",
         "to": "DeepSc-___",
-        "kind": "repo",
-        "since": "2026-10-28",
-        "ticket": "#1244",
-        "doc": "Intermediate hub name; the final form is <name>-___ so hubs sort first."
-      },
-      {
-        "from": "DuckPeng",
-        "to": "DuckPeng-___",
-        "kind": "repo",
-        "since": "2026-10-28",
-        "ticket": "#1244",
-        "doc": "Hub repo renamed with the ___ hub suffix; every reference follows, none rely on the redirect."
-      },
-      {
-        "from": "DuckPeng___",
-        "to": "DuckPeng-___",
         "kind": "repo",
         "since": "2026-10-28",
         "ticket": "#1244",
@@ -4620,6 +4708,10 @@
       {
         "name": "_git-repos-master",
         "reason": "this index itself (see _self_doc)"
+      },
+      {
+        "name": "DuckPeng-___",
+        "reason": "#2520 owner order: the hub is deleted; out of every declaration, the GitHub repo waits for the owner to delete it (no delete tool here)"
       }
     ],
     "_unregistered_doc": "GitHub repos (by GitHub name) that exist but deliberately have no entry. cloud-infra's repos-sot tester fails when the fetched GitHub inventory holds a repo that is neither registered above nor listed here, and when a pending_creation repo already shows up in the inventory (flip its status).",
@@ -4658,12 +4750,6 @@
       {
         "repo": "HardTech-___",
         "what": "HardTech project master subset (DeepXTech, Stack-CAD-Simulators)",
-        "reads": "repos.json (subset)",
-        "guard": "node 0_registry/repos-sot.js check-subset (run from _git-repos-master)"
-      },
-      {
-        "repo": "DuckPeng-___",
-        "what": "DuckPeng project master subset (CG, cloud)",
         "reads": "repos.json (subset)",
         "guard": "node 0_registry/repos-sot.js check-subset (run from _git-repos-master)"
       },
@@ -4944,7 +5030,9 @@
       "b_projects": "Projects (renamed from b_front 2026-10-28) — the front-end: the published site, its content, its assets and its experiments. Its project master is `Projects`. Kept out of a_cloud because it ships on its own cadence to its own hosts; folding it in was what made a_cloud mean nothing.",
       "c_gh": "Account-level GitHub repos — things that exist because GitHub requires a repo for them, not because they are a project.",
       "d_lecole": "42 / l'École coursework and its experiments. Project master is `lecole-42`; every member is lecole-42_<thing> (or lecole-42-projects), cloned at the root of base_dir like the other groups."
-    }
+    },
+    "_data_doc": "`data` is optional. true = the repository holds data rather than code: it is a member of the _db___ hub, which derives its membership from this field.",
+    "_pages_doc": "`pages` is optional. true = the repository declares a Pages/HTML deploy: it is a member of the _front-html___ hub, which derives its membership from this field."
   },
   "readme": {
     "template": "9_others/templates/README.md.tpl"

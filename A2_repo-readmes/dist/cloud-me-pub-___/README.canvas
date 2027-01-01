@@ -311,6 +311,26 @@
       "color": "1"
     },
     {
+      "id": "ccec3e29fbe17310",
+      "type": "group",
+      "label": "1.2.2.8 Buro",
+      "x": 1800,
+      "y": 1070,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "748383cb46c20d96",
+      "type": "text",
+      "text": "**cloud-me_buro**\ncode · 🔒 private · 1.2.2.8.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me_buro)",
+      "x": 1820,
+      "y": 1110,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
       "id": "d53f91c3f3e6039e",
       "type": "link",
       "url": "https://github.com/diegonmarcos/cloud-me-pub-___",
@@ -532,6 +552,14 @@
       "fromSide": "bottom",
       "toNode": "c226145e0cc3ce3d",
       "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "c1809cc535440f80",
+      "fromNode": "124afd16e059e653",
+      "fromSide": "right",
+      "toNode": "748383cb46c20d96",
+      "toSide": "left",
       "color": "1"
     }
   ]

@@ -27,7 +27,7 @@
       "x": 20,
       "y": 190,
       "width": 1380,
-      "height": 570,
+      "height": 800,
       "color": "5"
     },
     {
@@ -126,6 +126,26 @@
       "text": "**cloud-me-pub-shared**\ncode · 🌐 public · 1.2.1.2.1\nFront group b_MyData (split from front-projects, #1072)\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-shared)",
       "x": 1060,
       "y": 420,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
+      "id": "3e3ec8132b4580f5",
+      "type": "group",
+      "label": "1.2.1.3 Stack",
+      "x": 40,
+      "y": 760,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "c7c2fa7e94052b40",
+      "type": "text",
+      "text": "**cloud-me-pub-stack**\ncode · 🌐 public · 1.2.1.3.1\npenguins does have wings, but those are divers and swimmers!\n[GitHub](https://github.com/diegonmarcos/cloud-me-pub-stack)",
+      "x": 60,
+      "y": 800,
       "width": 300,
       "height": 130,
       "color": "4"
@@ -291,6 +311,26 @@
       "color": "1"
     },
     {
+      "id": "2d6e3ddf5451f3aa",
+      "type": "group",
+      "label": "1.2.2.8 Buro",
+      "x": 1800,
+      "y": 1070,
+      "width": 340,
+      "height": 210,
+      "color": "2"
+    },
+    {
+      "id": "fe1e5d85b8aece7e",
+      "type": "text",
+      "text": "**cloud-me_buro**\ncode · 🔒 private · 1.2.2.8.1\n\n[GitHub](https://github.com/diegonmarcos/cloud-me_buro)",
+      "x": 1820,
+      "y": 1110,
+      "width": 300,
+      "height": 130,
+      "color": "1"
+    },
+    {
       "id": "fbe3e32f31c3a1d4",
       "type": "link",
       "url": "https://github.com/diegonmarcos/cloud-me-pub-profiles-stark.x",
@@ -443,6 +483,14 @@
       "color": "4"
     },
     {
+      "id": "51d6eb836a02bdb0",
+      "fromNode": "3cd44a7256c537e7",
+      "fromSide": "bottom",
+      "toNode": "c7c2fa7e94052b40",
+      "toSide": "top",
+      "color": "4"
+    },
+    {
       "id": "d1ae1291e353288d",
       "fromNode": "169d01854ad5b33b",
       "fromSide": "right",
@@ -504,6 +552,14 @@
       "fromSide": "bottom",
       "toNode": "16d230c5c8569ae7",
       "toSide": "top",
+      "color": "1"
+    },
+    {
+      "id": "54465e3659ccaa0d",
+      "fromNode": "dde56e567cead93d",
+      "fromSide": "right",
+      "toNode": "fe1e5d85b8aece7e",
+      "toSide": "left",
       "color": "1"
     }
   ]

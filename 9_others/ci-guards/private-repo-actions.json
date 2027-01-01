@@ -3,7 +3,7 @@
  "private": [
   "CG-galaxy-gaia",
   "CG-unity",
-  "_git-lfs____",
+  "_db___",
   "cloud-me-pvt-cgc",
   "cloud-me-pvt-configs",
   "cloud-me-pvt-data",
@@ -13,7 +13,7 @@
   "cloud-me-pvt-vault",
   "cloudy-a-docs",
   "cloudy_db_LFS",
-  "lecole-42-projects",
+  "lecole-42_projects",
   "lecole-42_dev"
  ],
  "public": [

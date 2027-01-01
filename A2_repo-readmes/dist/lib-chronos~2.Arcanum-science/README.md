@@ -24,7 +24,7 @@ Arcanum Science pages of Cloud Wiki, after the Esoteric Arcanum master taxonomy.
 
 ## Commit activity
 
-last 52 weeks 2 commits, 2 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (2); GitHub REST history of every commit, fetched 2026-11-27
+last 52 weeks 2 commits, 2 in history, first 2026-11-23, latest 2026-11-23, busiest day 2026-11-23 (2); GitHub REST history of every commit, fetched 2026-12-31
 
 ## Workflows (0)
 
@@ -165,7 +165,6 @@ lib-chronos/2.Arcanum-science/
 
 - [lib-chronos/1.Modern-science](https://github.com/diegonmarcos/lib-chronos/tree/main/1.Modern-science) (sibling folder)
 - [lib-chronos/3.Projects](https://github.com/diegonmarcos/lib-chronos/tree/main/3.Projects) (sibling folder)
-- [DuckPeng-___](https://github.com/diegonmarcos/DuckPeng-___) hub · public
 - [Projects-endeavours](https://github.com/diegonmarcos/Projects-endeavours) html · public
 
 ## Repo parents

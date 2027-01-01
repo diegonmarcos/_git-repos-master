@@ -6,7 +6,7 @@
       "label": "4.3 Stack-CAD-Simulators",
       "x": 0,
       "y": 0,
-      "width": 380,
+      "width": 700,
       "height": 270,
       "color": "5"
     },
@@ -16,7 +16,7 @@
       "label": "4.3.1 CAD",
       "x": 20,
       "y": 40,
-      "width": 340,
+      "width": 660,
       "height": 210,
       "color": "2"
     },
@@ -31,10 +31,20 @@
       "color": "3"
     },
     {
+      "id": "997fed95f22f9ec5",
+      "type": "text",
+      "text": "**hardtech-db-models**\nlfs · 🌐 public · 4.3.1.2\nHardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest\n[GitHub](https://github.com/diegonmarcos/hardtech-db-models)",
+      "x": 360,
+      "y": 80,
+      "width": 300,
+      "height": 130,
+      "color": "4"
+    },
+    {
       "id": "3969088d315f8595",
       "type": "link",
       "url": "https://github.com/diegonmarcos/HardTech-Stack-CAD-Simulators",
-      "x": 460,
+      "x": 780,
       "y": 80,
       "width": 320,
       "height": 60,
@@ -44,7 +54,7 @@
       "id": "057f3d5bc7af9b45",
       "type": "link",
       "url": "https://diegonmarcos.github.io/",
-      "x": 460,
+      "x": 780,
       "y": 160,
       "width": 320,
       "height": 60,
@@ -54,7 +64,7 @@
       "id": "72accea06c514da4",
       "type": "link",
       "url": "https://raw.githubusercontent.com/diegonmarcos/HardTech-Stack-CAD-Simulators/main/README.html",
-      "x": 460,
+      "x": 780,
       "y": 240,
       "width": 320,
       "height": 60,
@@ -63,7 +73,7 @@
     {
       "id": "a82072ab2e15ca61",
       "type": "text",
-      "x": 460,
+      "x": 780,
       "y": -70,
       "width": 320,
       "height": 120,

@@ -36,4 +36,4 @@ Group: [[7.Others]]
 
 GitHub: https://github.com/diegonmarcos/diegonmarcos.github.io
 
-Related (Pages): [[_front-html___]], [[_git-lfs____]]
+Related (Pages): [[_db___]], [[_front-html___]]

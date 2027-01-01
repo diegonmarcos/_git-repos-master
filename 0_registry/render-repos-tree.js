@@ -22,7 +22,7 @@ const ghMeta = (g, n) => !g || g.error ? { description: '', language: '', topics
 function model(src) { // from THE ONE MASTER SOURCE projects-repos.json (registry-model.js), never from the rendered compat files
   const M = require('./registry-model.js'); src = src || M.load(); const x = M.expand(src);
   const nodes = x.repos.map(r => ({ name: r.github, code: r.code, url: r.url, project: r.project || '', family: r.family || '', field: r.area, developer: r.developer,
-    subcategory: r.subcategory || '', visibility: r.visibility, vis_icon: src.icons.visibility[r.visibility], role: r.kind === 'hub' ? 'hub' : (r.role || ''),
+    subcategory: r.subcategory || '', visibility: r.visibility, vis_icon: src.icons.visibility[r.visibility], role: r.kind === 'hub' ? 'hub' : (r.role || ''), data: !!r.data,
     farm: r.name === TOP ? '' : r.farm, link: r.name === TOP ? '' : `${r.farm}/${r.name}`, parent: r.name === TOP ? null : (r.up || TOP) }));
   const KI = readJ(`${SRC}/kinds.json`).repos || {}, GM = readJ(`${SRC}/gh-meta.json`).repos || {};
   for (const n of nodes) { const k = KI[n.name] || {}; n.html = !!k.html; n.lfs = !!k.lfs; n.repo_kind = k.kind || (k.html ? 'html' : k.lfs ? 'lfs' : 'code'); n.gh = ghMeta(GM[n.name], n); }
@@ -39,7 +39,7 @@ function buildTree(m) {
   const cmp = (a, b) => (b.hub - a.hub) || a.name.localeCompare(b.name);
   const leaf = n => ({ code: n.code, name: n.name, node: n.hub ? 'hub' : 'repo', farm: n.farm, link: n.link, project: hasProject(n) ? n.project : '', field: n.field || '',
     family: n.family || '', subcategory: n.subcategory, visibility: n.visibility, developer: n.developer, url: n.url,
-    kind: n.repo_kind, html_repo: n.html, lfs_repo: n.lfs, gh: n.gh });
+    kind: n.repo_kind, html_repo: n.html, lfs_repo: n.lfs, ...(n.data ? { data_repo: true } : {}), gh: n.gh });
   const build = n => { const o = leaf(n); if (n.hub) o.children = kidsOf(n, n.farm); return o; };
   function kidsOf(h, base) { // h's members, the ones in a deeper folder wrapped in a group node per folder
     const direct = [], groups = new Map();

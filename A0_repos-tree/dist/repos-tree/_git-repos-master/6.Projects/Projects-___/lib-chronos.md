@@ -1,8 +1,8 @@
 ---
 name: "lib-chronos"
 node: repo
-kind: code
-html_repo: false
+kind: html
+html_repo: true
 lfs_repo: false
 group: "6.Projects"
 hub: "Projects-___"
@@ -16,7 +16,7 @@ developer: "Projects"
 url: "https://github.com/diegonmarcos/lib-chronos"
 tags:
   - repo
-  - kind/code
+  - kind/html
   - area/Projects
   - project/Library-KG
   - family/Library-KG
@@ -28,7 +28,7 @@ tags:
 
 # lib-chronos
 
-#repo #kind/code #area/Projects #project/Library-KG #family/Library-KG #visibility/public #group/6-Projects
+#repo #kind/html #area/Projects #project/Library-KG #family/Library-KG #visibility/public #group/6-Projects
 
 Hub: [[Projects-___]]
 

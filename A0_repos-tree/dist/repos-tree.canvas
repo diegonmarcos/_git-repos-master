@@ -596,7 +596,7 @@
       "label": "4.HardTech",
       "x": 340,
       "y": 3380,
-      "width": 1020,
+      "width": 1340,
       "height": 380,
       "color": "5"
     },
@@ -606,7 +606,7 @@
       "label": "HardTech-___",
       "x": 680,
       "y": 3420,
-      "width": 660,
+      "width": 980,
       "height": 320,
       "color": "6"
     },
@@ -621,10 +621,20 @@
       "color": "6"
     },
     {
+      "id": "d04a615f04752ab7",
+      "type": "text",
+      "text": "**hardtech-db-models**\nStack-CAD-Simulators · CAD\n🌐 public · Stark.x · lfs\n[GitHub](https://github.com/diegonmarcos/hardtech-db-models)",
+      "x": 700,
+      "y": 3600,
+      "width": 300,
+      "height": 120,
+      "color": "4"
+    },
+    {
       "id": "a8fd9977049c760b",
       "type": "text",
       "text": "**HardTech-DeepXTech**\nDeepXTech · Sailytics\n🌐 public · Stark.x · html\n[GitHub](https://github.com/diegonmarcos/HardTech-DeepXTech)",
-      "x": 700,
+      "x": 1020,
       "y": 3600,
       "width": 300,
       "height": 120,
@@ -634,7 +644,7 @@
       "id": "06974b1599c18225",
       "type": "text",
       "text": "**HardTech-Stack-CAD-Simulators**\nStack-CAD-Simulators · CAD\n🌐 public · Stark.x · code\n[GitHub](https://github.com/diegonmarcos/HardTech-Stack-CAD-Simulators)",
-      "x": 1020,
+      "x": 1340,
       "y": 3600,
       "width": 300,
       "height": 120,
@@ -671,9 +681,9 @@
       "color": "6"
     },
     {
-      "id": "410a5a5a0e056368",
+      "id": "75f0db8c81b9dcc5",
       "type": "text",
-      "text": "**lecole-42_back-Algo**\n42-algo · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-Algo)",
+      "text": "**lecole-42_back-algo**\n42-algo · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-algo)",
       "x": 700,
       "y": 4000,
       "width": 300,
@@ -681,9 +691,9 @@
       "color": "4"
     },
     {
-      "id": "abe2ba79f64a446c",
+      "id": "cec06129020ef7ed",
       "type": "text",
-      "text": "**lecole-42_back-Graphic**\n42-graphic · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-Graphic)",
+      "text": "**lecole-42_back-graphic**\n42-graphic · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-graphic)",
       "x": 1020,
       "y": 4000,
       "width": 300,
@@ -691,9 +701,9 @@
       "color": "4"
     },
     {
-      "id": "a55b564d17fa733d",
+      "id": "652b297ffe83a020",
       "type": "text",
-      "text": "**lecole-42_back-System**\n42-system · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-System)",
+      "text": "**lecole-42_back-system**\n42-system · Back\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-system)",
       "x": 1340,
       "y": 4000,
       "width": 300,
@@ -701,9 +711,9 @@
       "color": "4"
     },
     {
-      "id": "d1bb52a669f39066",
+      "id": "105d1cbc96bd2f27",
       "type": "text",
-      "text": "**lecole-42_cyber-Cyberwarfare**\n42-cyberwarfare · Cyber\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare)",
+      "text": "**lecole-42_cyber-cyberwarfare**\n42-cyberwarfare · Cyber\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare)",
       "x": 700,
       "y": 4140,
       "width": 300,
@@ -721,9 +731,9 @@
       "color": "1"
     },
     {
-      "id": "60ea35300e666473",
+      "id": "edbe0df93f7d9f6d",
       "type": "text",
-      "text": "**lecole-42_ml-Agentic**\n42-agentic · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-Agentic)",
+      "text": "**lecole-42_ml-agentic**\n42-agentic · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-agentic)",
       "x": 1340,
       "y": 4140,
       "width": 300,
@@ -731,9 +741,9 @@
       "color": "4"
     },
     {
-      "id": "c95b02dff90cc928",
+      "id": "b644e1c587f29d9a",
       "type": "text",
-      "text": "**lecole-42_ml-DataScience**\n42-datascience · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-DataScience)",
+      "text": "**lecole-42_ml-datascience**\n42-datascience · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-datascience)",
       "x": 700,
       "y": 4280,
       "width": 300,
@@ -741,9 +751,9 @@
       "color": "4"
     },
     {
-      "id": "8f3b1f3baa94f27d",
+      "id": "f9bdae848a1fc33a",
       "type": "text",
-      "text": "**lecole-42_ml-MachineLearning**\n42-machinelearning · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-MachineLearning)",
+      "text": "**lecole-42_ml-machinelearning**\n42-machinelearning · ML\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-machinelearning)",
       "x": 1020,
       "y": 4280,
       "width": 300,
@@ -751,9 +761,9 @@
       "color": "4"
     },
     {
-      "id": "555ff82834d9ce0c",
+      "id": "42a853bcfc32ab3d",
       "type": "text",
-      "text": "**lecole-42_ops-Mylibs**\n42-mylibs · Ops\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ops-Mylibs)",
+      "text": "**lecole-42_ops-mylibs**\n42-mylibs · Ops\n🌐 public · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_ops-mylibs)",
       "x": 1340,
       "y": 4280,
       "width": 300,
@@ -761,9 +771,9 @@
       "color": "4"
     },
     {
-      "id": "59b48cae7f449c44",
+      "id": "14748e6f15031196",
       "type": "text",
-      "text": "**lecole-42-projects**\n42-projects · Curriculum\n🔒 private · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42-projects)",
+      "text": "**lecole-42_projects**\n42-projects · Curriculum\n🔒 private · lecole42 · code\n[GitHub](https://github.com/diegonmarcos/lecole-42_projects)",
       "x": 700,
       "y": 4420,
       "width": 300,
@@ -776,7 +786,7 @@
       "label": "6.Projects",
       "x": 340,
       "y": 4600,
-      "width": 1740,
+      "width": 1020,
       "height": 380,
       "color": "5"
     },
@@ -786,7 +796,7 @@
       "label": "Projects-___",
       "x": 680,
       "y": 4640,
-      "width": 1380,
+      "width": 660,
       "height": 320,
       "color": "4"
     },
@@ -803,7 +813,7 @@
     {
       "id": "20be3b137b2479d2",
       "type": "text",
-      "text": "**lib-chronos**\nLibrary-KG · Library-KG\n🌐 public · Projects · code\n[GitHub](https://github.com/diegonmarcos/lib-chronos)",
+      "text": "**lib-chronos**\nLibrary-KG · Library-KG\n🌐 public · Projects · html\n[GitHub](https://github.com/diegonmarcos/lib-chronos)",
       "x": 700,
       "y": 4820,
       "width": 300,
@@ -821,36 +831,6 @@
       "color": "4"
     },
     {
-      "id": "ab33eb35318fae9e",
-      "type": "group",
-      "label": "6.Projects/DuckPeng",
-      "x": 1340,
-      "y": 4680,
-      "width": 700,
-      "height": 240,
-      "color": "5"
-    },
-    {
-      "id": "b2834c84bed9af16",
-      "type": "group",
-      "label": "DuckPeng-___",
-      "x": 1680,
-      "y": 4720,
-      "width": 340,
-      "height": 180,
-      "color": "4"
-    },
-    {
-      "id": "99c6d4483cceaf9c",
-      "type": "text",
-      "text": "**DuckPeng-___**\nDuckPeng · Hub\n🌐 public · Leaf.y · code\n[GitHub](https://github.com/diegonmarcos/DuckPeng-___)",
-      "x": 1700,
-      "y": 4760,
-      "width": 300,
-      "height": 120,
-      "color": "6"
-    },
-    {
       "id": "0cda0fb9e52425c1",
       "type": "group",
       "label": "7.Others",
@@ -861,24 +841,24 @@
       "color": "5"
     },
     {
-      "id": "fc30c4ab78b13d94",
+      "id": "1ff127b4aa14e16d",
       "type": "text",
-      "text": "**_front-html___**\nPages · Deployer\n🌐 public · Gh · html\n[GitHub](https://github.com/diegonmarcos/_front-html___)",
+      "text": "**_db___**\nPages · Deployer\n🔒 private · Gh · code\n[GitHub](https://github.com/diegonmarcos/_db___)",
       "x": 360,
       "y": 5040,
       "width": 300,
       "height": 120,
-      "color": "4"
+      "color": "1"
     },
     {
-      "id": "f90409ff3ce0d22a",
+      "id": "fc30c4ab78b13d94",
       "type": "text",
-      "text": "**_git-lfs____**\nPages · Deployer\n🔒 private · Gh · lfs\n[GitHub](https://github.com/diegonmarcos/_git-lfs____)",
+      "text": "**_front-html___**\nPages · Deployer\n🌐 public · Gh · html\n[GitHub](https://github.com/diegonmarcos/_front-html___)",
       "x": 680,
       "y": 5040,
       "width": 300,
       "height": 120,
-      "color": "1"
+      "color": "4"
     },
     {
       "id": "2a655d68e7c73111",
@@ -1419,11 +1399,19 @@
       "color": "4"
     },
     {
-      "id": "f13971f05e7f8bec",
+      "id": "51bf58ac90b4cefc",
       "fromNode": "c58fc671fb7c8773",
       "fromSide": "bottom",
-      "toNode": "a8fd9977049c760b",
+      "toNode": "d04a615f04752ab7",
       "toSide": "top",
+      "color": "4"
+    },
+    {
+      "id": "f13971f05e7f8bec",
+      "fromNode": "c58fc671fb7c8773",
+      "fromSide": "right",
+      "toNode": "a8fd9977049c760b",
+      "toSide": "left",
       "color": "4"
     },
     {
@@ -1443,34 +1431,34 @@
       "color": "4"
     },
     {
-      "id": "0df94cb3663e067a",
+      "id": "e8e23507b5e525d4",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "bottom",
-      "toNode": "410a5a5a0e056368",
+      "toNode": "75f0db8c81b9dcc5",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "09e23976c0b15810",
+      "id": "3c1a506f049aebc2",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "right",
-      "toNode": "abe2ba79f64a446c",
+      "toNode": "cec06129020ef7ed",
       "toSide": "left",
       "color": "4"
     },
     {
-      "id": "355af9ee260148e9",
+      "id": "9bcf0a0f338eb902",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "right",
-      "toNode": "a55b564d17fa733d",
+      "toNode": "652b297ffe83a020",
       "toSide": "left",
       "color": "4"
     },
     {
-      "id": "55909a8ffb25842f",
+      "id": "b035c655769884c4",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "bottom",
-      "toNode": "d1bb52a669f39066",
+      "toNode": "105d1cbc96bd2f27",
       "toSide": "top",
       "color": "4"
     },
@@ -1483,42 +1471,42 @@
       "color": "1"
     },
     {
-      "id": "c1c9d29feffad12f",
+      "id": "ef2dc864ade74e07",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "right",
-      "toNode": "60ea35300e666473",
+      "toNode": "edbe0df93f7d9f6d",
       "toSide": "left",
       "color": "4"
     },
     {
-      "id": "db41be1c696a2ed3",
+      "id": "2e5e95e48c2e2057",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "bottom",
-      "toNode": "c95b02dff90cc928",
+      "toNode": "b644e1c587f29d9a",
       "toSide": "top",
       "color": "4"
     },
     {
-      "id": "a61346db3cd48a83",
+      "id": "7b1deef9530ff9d5",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "right",
-      "toNode": "8f3b1f3baa94f27d",
+      "toNode": "f9bdae848a1fc33a",
       "toSide": "left",
       "color": "4"
     },
     {
-      "id": "0afbb2781242fd4f",
+      "id": "a8b443cdc66dbb09",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "right",
-      "toNode": "555ff82834d9ce0c",
+      "toNode": "42a853bcfc32ab3d",
       "toSide": "left",
       "color": "4"
     },
     {
-      "id": "ef9b885cf9e492d6",
+      "id": "92cfe67bf12e731c",
       "fromNode": "2f921c609809b9c1",
       "fromSide": "bottom",
-      "toNode": "59b48cae7f449c44",
+      "toNode": "14748e6f15031196",
       "toSide": "top",
       "color": "1"
     },
@@ -1527,14 +1515,6 @@
       "fromNode": "61b37abb2d70ec68",
       "fromSide": "right",
       "toNode": "99e82aea5183040e",
-      "toSide": "left",
-      "color": "4"
-    },
-    {
-      "id": "2fa9d46c53af2588",
-      "fromNode": "99e82aea5183040e",
-      "fromSide": "right",
-      "toNode": "99c6d4483cceaf9c",
       "toSide": "left",
       "color": "4"
     },
@@ -1555,20 +1535,20 @@
       "color": "4"
     },
     {
+      "id": "80378fc8a1a86431",
+      "fromNode": "61b37abb2d70ec68",
+      "fromSide": "right",
+      "toNode": "1ff127b4aa14e16d",
+      "toSide": "left",
+      "color": "1"
+    },
+    {
       "id": "d6606a5eb02d2fa3",
       "fromNode": "61b37abb2d70ec68",
       "fromSide": "right",
       "toNode": "fc30c4ab78b13d94",
       "toSide": "left",
       "color": "4"
-    },
-    {
-      "id": "45ba86394e29033a",
-      "fromNode": "61b37abb2d70ec68",
-      "fromSide": "right",
-      "toNode": "f90409ff3ce0d22a",
-      "toSide": "left",
-      "color": "1"
     },
     {
       "id": "8577fac940878b9c",

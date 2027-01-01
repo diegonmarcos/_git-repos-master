@@ -38,7 +38,7 @@ function v1(src, x) {
     if (r.group) e.group = r.group;
     if (r.kind === 'hub') e.parent_hub = r.up; else if (r.up) e.hub = r.up;
     e.url = r.ssh_url; e.private = r.private;
-    for (const k of ['lfs', 'school', 'status', 'parts', 'renamed_from', 'doc']) if (r[k] !== undefined) e[k] = r[k];
+    for (const k of ['lfs', 'data', 'pages', 'school', 'status', 'parts', 'renamed_from', 'doc']) if (r[k] !== undefined) e[k] = r[k];
     return e;
   });
   return JSON.stringify(out, null, 2) + '\n';

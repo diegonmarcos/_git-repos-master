@@ -41,9 +41,9 @@
       "color": "2"
     },
     {
-      "id": "bb68bc8127ec6df0",
+      "id": "aa01e99019f2d12b",
       "type": "text",
-      "text": "**lecole-42_back-Algo**\ncode · 🌐 public · 5.1.1.1\nwhere dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unl\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-Algo)",
+      "text": "**lecole-42_back-algo**\ncode · 🌐 public · 5.1.1.1\nwhere dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unl\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-algo)",
       "x": 60,
       "y": 270,
       "width": 300,
@@ -71,9 +71,9 @@
       "color": "2"
     },
     {
-      "id": "0f8c17c7da1a6922",
+      "id": "fc0bbe446420e42b",
       "type": "text",
-      "text": "**lecole-42_back-Graphic**\ncode · 🌐 public · 5.2.1.1\nFilling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for me\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-Graphic)",
+      "text": "**lecole-42_back-graphic**\ncode · 🌐 public · 5.2.1.1\nFilling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for me\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-graphic)",
       "x": 460,
       "y": 270,
       "width": 300,
@@ -101,9 +101,9 @@
       "color": "2"
     },
     {
-      "id": "e7dcfb7170bbffde",
+      "id": "f8aa15e9ff56b5da",
       "type": "text",
-      "text": "**lecole-42_back-System**\ncode · 🌐 public · 5.3.1.1\n The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers.\"\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-System)",
+      "text": "**lecole-42_back-system**\ncode · 🌐 public · 5.3.1.1\n The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers.\"\n[GitHub](https://github.com/diegonmarcos/lecole-42_back-system)",
       "x": 60,
       "y": 560,
       "width": 300,
@@ -131,9 +131,9 @@
       "color": "2"
     },
     {
-      "id": "5865dab0c19c0247",
+      "id": "39c89790ba5893f9",
       "type": "text",
-      "text": "**lecole-42_ops-Mylibs**\ncode · 🌐 public · 5.4.1.1\n__\"Every library has its first book, but not the last\"__: MyLibC, MylibC++, MyTools, for Memory Management and\n[GitHub](https://github.com/diegonmarcos/lecole-42_ops-Mylibs)",
+      "text": "**lecole-42_ops-mylibs**\ncode · 🌐 public · 5.4.1.1\n__\"Every library has its first book, but not the last\"__: MyLibC, MylibC++, MyTools, for Memory Management and\n[GitHub](https://github.com/diegonmarcos/lecole-42_ops-mylibs)",
       "x": 460,
       "y": 560,
       "width": 300,
@@ -161,9 +161,9 @@
       "color": "2"
     },
     {
-      "id": "1a399938b9d9a906",
+      "id": "ad5d47a81c155cda",
       "type": "text",
-      "text": "**lecole-42-projects**\ncode · 🔒 private · 5.5.1.1\n\n[GitHub](https://github.com/diegonmarcos/lecole-42-projects)",
+      "text": "**lecole-42_projects**\ncode · 🔒 private · 5.5.1.1\n\n[GitHub](https://github.com/diegonmarcos/lecole-42_projects)",
       "x": 60,
       "y": 850,
       "width": 300,
@@ -191,9 +191,9 @@
       "color": "2"
     },
     {
-      "id": "62510ae41fd5acb0",
+      "id": "bf958dfcfbfa1d02",
       "type": "text",
-      "text": "**lecole-42_ml-Agentic**\ncode · 🌐 public · 5.6.1.1\nIt's basically a highly-paid, very fast committee of AIs arguing until a solution pops out.\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-Agentic)",
+      "text": "**lecole-42_ml-agentic**\ncode · 🌐 public · 5.6.1.1\nIt's basically a highly-paid, very fast committee of AIs arguing until a solution pops out.\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-agentic)",
       "x": 460,
       "y": 850,
       "width": 300,
@@ -221,9 +221,9 @@
       "color": "2"
     },
     {
-      "id": "cc9ccbc2d103b333",
+      "id": "131abbc672fdd6f6",
       "type": "text",
-      "text": "**lecole-42_ml-DataScience**\ncode · 🌐 public · 5.7.1.1\nNotebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos).\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-DataScience)",
+      "text": "**lecole-42_ml-datascience**\ncode · 🌐 public · 5.7.1.1\nNotebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos).\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-datascience)",
       "x": 60,
       "y": 1140,
       "width": 300,
@@ -251,9 +251,9 @@
       "color": "2"
     },
     {
-      "id": "ea36967b92865f7c",
+      "id": "f809ef80407288d4",
       "type": "text",
-      "text": "**lecole-42_ml-MachineLearning**\ncode · 🌐 public · 5.8.1.1\n\"Where I teach computers to be smart so I don't have to be.\"\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-MachineLearning)",
+      "text": "**lecole-42_ml-machinelearning**\ncode · 🌐 public · 5.8.1.1\n\"Where I teach computers to be smart so I don't have to be.\"\n[GitHub](https://github.com/diegonmarcos/lecole-42_ml-machinelearning)",
       "x": 460,
       "y": 1140,
       "width": 300,
@@ -281,9 +281,9 @@
       "color": "2"
     },
     {
-      "id": "c36e37927dde5d31",
+      "id": "a50dd9158b61234a",
       "type": "text",
-      "text": "**lecole-42_cyber-Cyberwarfare**\ncode · 🌐 public · 5.9.1.1\n\n[GitHub](https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare)",
+      "text": "**lecole-42_cyber-cyberwarfare**\ncode · 🌐 public · 5.9.1.1\n\n[GitHub](https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare)",
       "x": 60,
       "y": 1430,
       "width": 300,
@@ -390,74 +390,74 @@
       "label": "README.html (raw)"
     },
     {
-      "id": "5811f156d261a1a2",
+      "id": "8391c0ee395f5471",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "bottom",
-      "toNode": "bb68bc8127ec6df0",
+      "toNode": "aa01e99019f2d12b",
       "toSide": "top",
       "color": "3"
     },
     {
-      "id": "dcad534574b16f55",
+      "id": "abad4d66039a7818",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "right",
-      "toNode": "0f8c17c7da1a6922",
+      "toNode": "fc0bbe446420e42b",
       "toSide": "left",
       "color": "3"
     },
     {
-      "id": "cc51321750fdbe78",
+      "id": "1cd2a5417abe93cf",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "bottom",
-      "toNode": "e7dcfb7170bbffde",
+      "toNode": "f8aa15e9ff56b5da",
       "toSide": "top",
       "color": "3"
     },
     {
-      "id": "5266a9eef734f46f",
+      "id": "7409c68cc74ad44e",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "right",
-      "toNode": "5865dab0c19c0247",
+      "toNode": "39c89790ba5893f9",
       "toSide": "left",
       "color": "3"
     },
     {
-      "id": "bf00c08ef81d1727",
+      "id": "7fc9a8ef5ba49d56",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "bottom",
-      "toNode": "1a399938b9d9a906",
+      "toNode": "ad5d47a81c155cda",
       "toSide": "top",
       "color": "3"
     },
     {
-      "id": "6cce4362887c0436",
+      "id": "97cc13b18e478c90",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "right",
-      "toNode": "62510ae41fd5acb0",
+      "toNode": "bf958dfcfbfa1d02",
       "toSide": "left",
       "color": "3"
     },
     {
-      "id": "6745e150b922c0ae",
+      "id": "ed33815eeabf51c9",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "bottom",
-      "toNode": "cc9ccbc2d103b333",
+      "toNode": "131abbc672fdd6f6",
       "toSide": "top",
       "color": "3"
     },
     {
-      "id": "3282782c3541d63e",
+      "id": "636bf94da4ae7298",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "right",
-      "toNode": "ea36967b92865f7c",
+      "toNode": "f809ef80407288d4",
       "toSide": "left",
       "color": "3"
     },
     {
-      "id": "791ff9121b121665",
+      "id": "c03af91c49f5e109",
       "fromNode": "97f7f6edbc4495df",
       "fromSide": "bottom",
-      "toNode": "c36e37927dde5d31",
+      "toNode": "a50dd9158b61234a",
       "toSide": "top",
       "color": "3"
     },

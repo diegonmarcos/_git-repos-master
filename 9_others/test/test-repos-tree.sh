@@ -104,7 +104,7 @@ node -e '
 const fs=require("fs"),root=process.argv[1],e=[];
 const j=JSON.parse(fs.readFileSync(root+"/A0_repos-tree/dist/repos-tree.json","utf8")),all=[]; (function w(o){ if(o.node!=="group") all.push(o); (o.children||[]).forEach(w); })(j.tree);
 const by=Object.fromEntries(all.map(o=>[o.name,o]));
-const want={"CG-circus":"html","cloud-me-pub-profiles-_lnktree":"html","diegonmarcos.github.io":"html","_front-html___":"html","cloudy_db_LFS":"lfs","_git-lfs____":"lfs","cloudy-u-android":"code","cloudy-t-infra":"code","_git-repos-master":"code"};
+const want={"CG-circus":"html","cloud-me-pub-profiles-_lnktree":"html","diegonmarcos.github.io":"html","_front-html___":"html","cloudy_db_LFS":"lfs","_db___":"code","cloudy-u-android":"code","cloudy-t-infra":"code","_git-repos-master":"code"};
 for(const [n,k] of Object.entries(want)) if(!by[n]||by[n].kind!==k) e.push(n+" kind "+(by[n]&&by[n].kind)+" != "+k);
 if(by["cloudy_db_LFS"]&&(!by["cloudy_db_LFS"].lfs_repo||by["cloudy_db_LFS"].html_repo)) e.push("cloudy_db_LFS flags");
 if(by["CG-circus"]&&(by["CG-circus"].lfs_repo||!by["CG-circus"].html_repo)) e.push("CG-circus flags");

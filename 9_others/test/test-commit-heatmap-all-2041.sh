@@ -83,7 +83,8 @@ if (mode === 'fixture') {
   if (oj) { const nb = new Map(rj.rows.map(r => [r.name, r]));
     // #2513 a repo renamed since the baseline is the same row under its new name (registry renamed_from)
     const now = new Map(JSON.parse(fs.readFileSync(path.join(root, '0_registry/repos.json'), 'utf8')).repos.flatMap(x => (x.renamed_from || []).map(o => [o, x.name])));
-    for (const r of oj.rows) { const n = nb.get(r.name) || nb.get(now.get(r.name)); if (!n) { P.push(`P1 row ${r.name} lost`); continue; } for (const k of Object.keys(r)) if (!(k in n)) P.push(`P1 ${r.name}.${k} lost`); }
+    const removed = new Set(['DuckPeng-___']); // #2520 owner order: this hub is deleted; every other baseline row must survive
+    for (const r of oj.rows) { const n = nb.get(r.name) || nb.get(now.get(r.name)); if (!n && removed.has(r.name)) continue; if (!n) { P.push(`P1 row ${r.name} lost`); continue; } for (const k of Object.keys(r)) if (!(k in n)) P.push(`P1 ${r.name}.${k} lost`); }
     for (const k of new Set(oh.match(/id="[\w-]+"|data-m="\w+"|data-k="\w+"|chips\("f\w","\w+"/g))) if (!H.includes(k)) P.push(`P2 page control ${k} lost`);
     const m = /var J=(\{.*?\}),R=J\.rows/s.exec(H); if (!m || JSON.stringify(JSON.parse(m[1].replace(/\\u003c/g, '<'))) !== JSON.stringify(rj)) P.push('P3 the page rows differ from repos-explorer.json'); }
 } else if (mode === 'fresh') { // dist is what render-repos-explorer.js writes now (no hand edit, no stale data)

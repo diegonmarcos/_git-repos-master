@@ -21,24 +21,24 @@
       "color": "2"
     },
     {
-      "id": "2b3bedaeecc3cc11",
+      "id": "905e226ab1584e60",
       "type": "text",
-      "text": "**_front-html___**\nhub · 🌐 public · 7.2.1.2\nHub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generate\n[GitHub](https://github.com/diegonmarcos/_front-html___)",
+      "text": "**_db___**\nhub · 🔒 private · 7.2.1.3\n\n[GitHub](https://github.com/diegonmarcos/_db___)",
       "x": 40,
       "y": 80,
       "width": 300,
       "height": 130,
-      "color": "4"
+      "color": "1"
     },
     {
-      "id": "e8d4051b522b6de4",
+      "id": "2b3bedaeecc3cc11",
       "type": "text",
-      "text": "**_git-lfs____**\nhub · 🔒 private · 7.2.1.3\n\n[GitHub](https://github.com/diegonmarcos/_git-lfs____)",
+      "text": "**_front-html___**\nhub · 🌐 public · 7.2.1.2\nHub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generate\n[GitHub](https://github.com/diegonmarcos/_front-html___)",
       "x": 360,
       "y": 80,
       "width": 300,
       "height": 130,
-      "color": "1"
+      "color": "4"
     },
     {
       "id": "9307d96851eb2e4d",

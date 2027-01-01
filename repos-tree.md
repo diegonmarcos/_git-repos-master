@@ -1,12 +1,12 @@
 ---
 title: Repos tree
 generated_by: gen-registry.js
-repos: 79
-hubs: 13
+repos: 80
+hubs: 12
 groups: 9
 public: 60
-private: 19
-html: 15
+private: 20
+html: 16
 lfs: 2
 code: 62
 tags: [hub, repos-tree]
@@ -22,7 +22,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 
 ## Tree
 
-### Full list (79 repos)
+### Full list (80 repos)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -53,6 +53,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
           - [[cloud-me-pub-stack]] · 🌐 public · Cloud-Me · 💻 code
       - 📁 **Pvt/**
         - **[[cloud-me-pvt-___]]** · 🌐 public · Cloud-Me · 💻 code
+          - [[cloud-me_buro]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-cgc]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-configs]] · 🔒 private · Cloud-Me · 💻 code
           - [[cloud-me-pvt-data]] · 🔒 private · Cloud-Me · 💻 code
@@ -76,29 +77,28 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
         - [[Capital-Micro-Asset-Management]] · 🌐 public · Micro-Asset-Management · 💻 code
   - 📁 **4.HardTech/** · HardTech (4): hub HardTech-___ and its members. HardTech: deep science projects and CAD / simulation tools.
     - **[[HardTech-___]]** · 🌐 public · 💻 code
+      - [[hardtech-db-models]] · 🌐 public · Stack-CAD-Simulators · 📦 LFS
       - [[HardTech-DeepXTech]] · 🌐 public · DeepXTech · 🌐 HTML
       - [[HardTech-Stack-CAD-Simulators]] · 🌐 public · Stack-CAD-Simulators · 💻 code
   - 📁 **5.Lecole-42/** · 42 (5): hub lecole-42-___ and its members. 42 school coursework (a school, not a project): one project per curriculum repo.
     - **[[lecole-42-___]]** · 🌐 public · 💻 code
-      - [[lecole-42_back-Algo]] · 🌐 public · 42-algo · 💻 code
-      - [[lecole-42_back-Graphic]] · 🌐 public · 42-graphic · 💻 code
-      - [[lecole-42_back-System]] · 🌐 public · 42-system · 💻 code
-      - [[lecole-42_cyber-Cyberwarfare]] · 🌐 public · 42-cyberwarfare · 💻 code
+      - [[lecole-42_back-algo]] · 🌐 public · 42-algo · 💻 code
+      - [[lecole-42_back-graphic]] · 🌐 public · 42-graphic · 💻 code
+      - [[lecole-42_back-system]] · 🌐 public · 42-system · 💻 code
+      - [[lecole-42_cyber-cyberwarfare]] · 🌐 public · 42-cyberwarfare · 💻 code
       - [[lecole-42_dev]] · 🔒 private · 42-dev · 💻 code
-      - [[lecole-42_ml-Agentic]] · 🌐 public · 42-agentic · 💻 code
-      - [[lecole-42_ml-DataScience]] · 🌐 public · 42-datascience · 💻 code
-      - [[lecole-42_ml-MachineLearning]] · 🌐 public · 42-machinelearning · 💻 code
-      - [[lecole-42_ops-Mylibs]] · 🌐 public · 42-mylibs · 💻 code
-      - [[lecole-42-projects]] · 🔒 private · 42-projects · 💻 code
-  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours, lab tools and DuckPeng.
+      - [[lecole-42_ml-agentic]] · 🌐 public · 42-agentic · 💻 code
+      - [[lecole-42_ml-datascience]] · 🌐 public · 42-datascience · 💻 code
+      - [[lecole-42_ml-machinelearning]] · 🌐 public · 42-machinelearning · 💻 code
+      - [[lecole-42_ops-mylibs]] · 🌐 public · 42-mylibs · 💻 code
+      - [[lecole-42_projects]] · 🔒 private · 42-projects · 💻 code
+  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours and lab tools.
     - **[[Projects-___]]** · 🌐 public · 💻 code
-      - 📁 **DuckPeng/**
-        - **[[DuckPeng-___]]** · 🌐 public · DuckPeng · 💻 code
-      - [[lib-chronos]] · 🌐 public · Library-KG · 💻 code
+      - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
+    - [[_db___]] · 🔒 private · Pages · 💻 code
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
-    - [[_git-lfs____]] · 🔒 private · Pages · 📦 LFS
     - [[diegonmarcos]] · 🌐 public · Profile · 🌐 HTML
     - [[diegonmarcos.github.io]] · 🌐 public · Pages · 🌐 HTML
   - 📁 **8.Archived/** · Archived (8): hub z-archived-___ and its members. Every z-archived_* repo, under the hub z-archived-___.
@@ -119,7 +119,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
       - [[z-archived_My-ai-memory]] · 🔒 private · Z-archived · 💻 code
       - [[z-archived_Projects-labtools]] · 🌐 public · Z-archived · 💻 code
 
-### HTML repos (15)
+### HTML repos (16)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -145,8 +145,9 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
   - 📁 **4.HardTech/** · HardTech (4): hub HardTech-___ and its members. HardTech: deep science projects and CAD / simulation tools.
     - **[[HardTech-___]]** · 🌐 public · 💻 code
       - [[HardTech-DeepXTech]] · 🌐 public · DeepXTech · 🌐 HTML
-  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours, lab tools and DuckPeng.
+  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours and lab tools.
     - **[[Projects-___]]** · 🌐 public · 💻 code
+      - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
@@ -159,8 +160,9 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
     - **[[cloudy-___]]** · 🌐 public · Cloudy · 💻 code
       - [[cloudy_db_LFS]] · 🔒 private · Cloudy · 📦 LFS
-  - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
-    - [[_git-lfs____]] · 🔒 private · Pages · 📦 LFS
+  - 📁 **4.HardTech/** · HardTech (4): hub HardTech-___ and its members. HardTech: deep science projects and CAD / simulation tools.
+    - **[[HardTech-___]]** · 🌐 public · 💻 code
+      - [[hardtech-db-models]] · 🌐 public · Stack-CAD-Simulators · 📦 LFS
 
 ## Table
 
@@ -192,6 +194,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[cloud-me-pub-shared]] | `1.2.1.2.1` | code | no | no | 🌐 public | Cloud-Me | TypeScript | Front group b_MyData (split from front-projects, #1072) |
 | [[cloud-me-pub-stack]] | `1.2.1.3.1` | code | no | no | 🌐 public | Cloud-Me | Shell | penguins does have wings, but those are divers and swimmers! |
 | [[cloud-me-pvt-___]] | `1.2.2.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pvt hub: index of the private cloud-me family |
+| [[cloud-me_buro]] | `1.2.2.8.1` | code | no | no | 🔒 private | Cloud-Me | — | — |
 | [[cloud-me-pvt-cgc]] | `1.2.2.2.1` | code | no | no | 🔒 private | Cloud-Me | Shell | Private half of the cgc pipeline: indexes the private repos into the cgc-pvt surface by calling cloud-u-containers_cgc's reusable workflow pinned by sha. Logs stay private. |
 | [[cloud-me-pvt-configs]] | `1.2.2.3.1` | code | no | no | 🔒 private | Cloud-Me | Shell | cloud-me_configs — cloud-me family |
 | [[cloud-me-pvt-data]] | `1.2.2.4.1` | code | no | no | 🔒 private | Cloud-Me | Shell | — |
@@ -210,25 +213,25 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[Capital-Stack-Fin-Terminal]] | `3.3.1.1` | code | no | no | 🌐 public | Stack-Fin-Terminal | JavaScript | Blmbrg — fin-term, market watch and news |
 | [[Capital-Micro-Asset-Management]] | `3.2.1.1` | code | no | no | 🌐 public | Micro-Asset-Management | Shell | Fin: Corporate finance |
 | [[HardTech-___]] | `4.0` | code | no | no | 🌐 public | — | Shell | DeepSc — hub: deep science (StarkX, X) |
+| [[hardtech-db-models]] | `4.3.1.2` | lfs | no | yes | 🌐 public | Stack-CAD-Simulators | JavaScript | Hardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest |
 | [[HardTech-DeepXTech]] | `4.2.1.1` | html | yes | no | 🌐 public | DeepXTech | Shell | DeepSc-X — deep science projects |
 | [[HardTech-Stack-CAD-Simulators]] | `4.3.1.1` | code | no | no | 🌐 public | Stack-CAD-Simulators | JavaScript | DeepSc tools: agentic CAD (MCP) and more |
 | [[lecole-42-___]] | `5.0` | code | no | no | 🌐 public | — | Shell | Master repo for the lecole-42_* repos: registry + symlinks |
-| [[lecole-42_back-Algo]] | `5.1.1.1` | code | no | no | 🌐 public | 42-algo | C | where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited`  |
-| [[lecole-42_back-Graphic]] | `5.2.1.1` | code | no | no | 🌐 public | 42-graphic | C | Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy. |
-| [[lecole-42_back-System]] | `5.3.1.1` | code | no | no | 🌐 public | 42-system | C |  The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers." |
-| [[lecole-42_cyber-Cyberwarfare]] | `5.9.1.1` | code | no | no | 🌐 public | 42-cyberwarfare | Shell | — |
+| [[lecole-42_back-algo]] | `5.1.1.1` | code | no | no | 🌐 public | 42-algo | C | where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited`  |
+| [[lecole-42_back-graphic]] | `5.2.1.1` | code | no | no | 🌐 public | 42-graphic | C | Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy. |
+| [[lecole-42_back-system]] | `5.3.1.1` | code | no | no | 🌐 public | 42-system | C |  The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers." |
+| [[lecole-42_cyber-cyberwarfare]] | `5.9.1.1` | code | no | no | 🌐 public | 42-cyberwarfare | Shell | — |
 | [[lecole-42_dev]] | `5.10.1.1` | code | no | no | 🔒 private | 42-dev | Shell | — |
-| [[lecole-42_ml-Agentic]] | `5.6.1.1` | code | no | no | 🌐 public | 42-agentic | Python | It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out. |
-| [[lecole-42_ml-DataScience]] | `5.7.1.1` | code | no | no | 🌐 public | 42-datascience | Jupyter Notebook | Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos). |
-| [[lecole-42_ml-MachineLearning]] | `5.8.1.1` | code | no | no | 🌐 public | 42-machinelearning | Shell | "Where I teach computers to be smart so I don't have to be." |
-| [[lecole-42_ops-Mylibs]] | `5.4.1.1` | code | no | no | 🌐 public | 42-mylibs | C | __"Every library has its first book, but not the last"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation. |
-| [[lecole-42-projects]] | `5.5.1.1` | code | no | no | 🔒 private | 42-projects | Python | — |
+| [[lecole-42_ml-agentic]] | `5.6.1.1` | code | no | no | 🌐 public | 42-agentic | Python | It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out. |
+| [[lecole-42_ml-datascience]] | `5.7.1.1` | code | no | no | 🌐 public | 42-datascience | Jupyter Notebook | Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos). |
+| [[lecole-42_ml-machinelearning]] | `5.8.1.1` | code | no | no | 🌐 public | 42-machinelearning | Shell | "Where I teach computers to be smart so I don't have to be." |
+| [[lecole-42_ops-mylibs]] | `5.4.1.1` | code | no | no | 🌐 public | 42-mylibs | C | __"Every library has its first book, but not the last"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation. |
+| [[lecole-42_projects]] | `5.5.1.1` | code | no | no | 🔒 private | 42-projects | Python | — |
 | [[Projects-___]] | `6.0` | code | no | no | 🌐 public | — | Shell | Registry index for the front-* repo family (front-master, mirrors cloud-master) |
-| [[DuckPeng-___]] | `6.2.0` | code | no | no | 🌐 public | DuckPeng | Shell | DuckPeng — hub: CG, Cloud and LeafY |
-| [[lib-chronos]] | `6.3.1.1` | code | no | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
+| [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
+| [[_db___]] | `7.2.1.3` | code | no | no | 🔒 private | Pages | HTML | Hub of every fleet repo that uses Git LFS: submodules plus a generated lfs-repos.json and index |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
-| [[_git-lfs____]] | `7.2.1.3` | lfs | no | yes | 🔒 private | Pages | HTML | Hub of every fleet repo that uses Git LFS: submodules plus a generated lfs-repos.json and index |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
 | [[diegonmarcos.github.io]] | `7.2.1.1` | html | yes | no | 🌐 public | Pages | TypeScript | Does Ducks lives in the north pole with bears or south with Penguins?  |
 | [[z-archived-___]] | `8.0` | code | no | no | 🌐 public | — | Shell | Hub of the archived repos (z-archived_*): repos.json subset, clone.sh, README. Parent hub: _git-repos-master. |
@@ -263,6 +266,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | [[CG-galaxy]] | `2.1.1.1` | html | yes | no | 🌐 public | Galaxy | JavaScript | Front group b_Projects (split from front-projects, #1072) |
 | [[CG-galaxy-gaia]] | `2.1.1.2` | html | yes | no | 🔒 private | Galaxy | Python | front-galaxy-gaia |
 | [[HardTech-DeepXTech]] | `4.2.1.1` | html | yes | no | 🌐 public | DeepXTech | Shell | DeepSc-X — deep science projects |
+| [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
@@ -273,7 +277,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 | Repo | Code | Kind | HTML repo? | LFS repo? | Visibility | Project | Language | Description |
 |---|---|---|---|---|---|---|---|---|
 | [[cloudy_db_LFS]] | `1.1.2.2.3` | lfs | no | yes | 🔒 private | Cloudy | Shell | Cloud data storage using Git LFS |
-| [[_git-lfs____]] | `7.2.1.3` | lfs | no | yes | 🔒 private | Pages | HTML | Hub of every fleet repo that uses Git LFS: submodules plus a generated lfs-repos.json and index |
+| [[hardtech-db-models]] | `4.3.1.2` | lfs | no | yes | 🌐 public | Stack-CAD-Simulators | JavaScript | Hardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest |
 
 ## Mermaid
 
@@ -308,6 +312,7 @@ graph LR
   n_cloud_me_pub_stack["cloud-me-pub-stack"]
   n_group_1_2_Cloud_me_Pvt["Pvt/"]
   n_cloud_me_pvt____["cloud-me-pvt-___"]
+  n_cloud_me_buro["cloud-me_buro"]
   n_cloud_me_pvt_cgc["cloud-me-pvt-cgc"]
   n_cloud_me_pvt_configs["cloud-me-pvt-configs"]
   n_cloud_me_pvt_data["cloud-me-pvt-data"]
@@ -331,29 +336,28 @@ graph LR
   n_Capital_Micro_Asset_Management["Capital-Micro-Asset-Management"]
   n_group_4_HardTech["4.HardTech/"]
   n_HardTech____["HardTech-___"]
+  n_hardtech_db_models["hardtech-db-models"]
   n_HardTech_DeepXTech["HardTech-DeepXTech"]
   n_HardTech_Stack_CAD_Simulators["HardTech-Stack-CAD-Simulators"]
   n_group_5_Lecole_42["5.Lecole-42/"]
   n_lecole_42____["lecole-42-___"]
-  n_lecole_42_back_Algo["lecole-42_back-Algo"]
-  n_lecole_42_back_Graphic["lecole-42_back-Graphic"]
-  n_lecole_42_back_System["lecole-42_back-System"]
-  n_lecole_42_cyber_Cyberwarfare["lecole-42_cyber-Cyberwarfare"]
+  n_lecole_42_back_algo["lecole-42_back-algo"]
+  n_lecole_42_back_graphic["lecole-42_back-graphic"]
+  n_lecole_42_back_system["lecole-42_back-system"]
+  n_lecole_42_cyber_cyberwarfare["lecole-42_cyber-cyberwarfare"]
   n_lecole_42_dev["lecole-42_dev"]
-  n_lecole_42_ml_Agentic["lecole-42_ml-Agentic"]
-  n_lecole_42_ml_DataScience["lecole-42_ml-DataScience"]
-  n_lecole_42_ml_MachineLearning["lecole-42_ml-MachineLearning"]
-  n_lecole_42_ops_Mylibs["lecole-42_ops-Mylibs"]
-  n_lecole_42_projects["lecole-42-projects"]
+  n_lecole_42_ml_agentic["lecole-42_ml-agentic"]
+  n_lecole_42_ml_datascience["lecole-42_ml-datascience"]
+  n_lecole_42_ml_machinelearning["lecole-42_ml-machinelearning"]
+  n_lecole_42_ops_mylibs["lecole-42_ops-mylibs"]
+  n_lecole_42_projects["lecole-42_projects"]
   n_group_6_Projects["6.Projects/"]
   n_Projects____["Projects-___"]
-  n_group_6_Projects_DuckPeng["DuckPeng/"]
-  n_DuckPeng____["DuckPeng-___"]
   n_lib_chronos["lib-chronos"]
   n_Projects_endeavours["Projects-endeavours"]
   n_group_7_Others["7.Others/"]
+  n__db___["_db___"]
   n__front_html___["_front-html___"]
-  n__git_lfs____["_git-lfs____"]
   n_diegonmarcos["diegonmarcos"]
   n_diegonmarcos_github_io["diegonmarcos.github.io"]
   n_group_8_Archived["8.Archived/"]
@@ -401,6 +405,7 @@ graph LR
   n_cloud_me_pub____ --> n_cloud_me_pub_stack
   n_cloud_me____ --> n_group_1_2_Cloud_me_Pvt
   n_group_1_2_Cloud_me_Pvt --> n_cloud_me_pvt____
+  n_cloud_me_pvt____ --> n_cloud_me_buro
   n_cloud_me_pvt____ --> n_cloud_me_pvt_cgc
   n_cloud_me_pvt____ --> n_cloud_me_pvt_configs
   n_cloud_me_pvt____ --> n_cloud_me_pvt_data
@@ -424,29 +429,28 @@ graph LR
   n_group_3_Capital_Corporate --> n_Capital_Micro_Asset_Management
   n__git_repos_master --> n_group_4_HardTech
   n_group_4_HardTech --> n_HardTech____
+  n_HardTech____ --> n_hardtech_db_models
   n_HardTech____ --> n_HardTech_DeepXTech
   n_HardTech____ --> n_HardTech_Stack_CAD_Simulators
   n__git_repos_master --> n_group_5_Lecole_42
   n_group_5_Lecole_42 --> n_lecole_42____
-  n_lecole_42____ --> n_lecole_42_back_Algo
-  n_lecole_42____ --> n_lecole_42_back_Graphic
-  n_lecole_42____ --> n_lecole_42_back_System
-  n_lecole_42____ --> n_lecole_42_cyber_Cyberwarfare
+  n_lecole_42____ --> n_lecole_42_back_algo
+  n_lecole_42____ --> n_lecole_42_back_graphic
+  n_lecole_42____ --> n_lecole_42_back_system
+  n_lecole_42____ --> n_lecole_42_cyber_cyberwarfare
   n_lecole_42____ --> n_lecole_42_dev
-  n_lecole_42____ --> n_lecole_42_ml_Agentic
-  n_lecole_42____ --> n_lecole_42_ml_DataScience
-  n_lecole_42____ --> n_lecole_42_ml_MachineLearning
-  n_lecole_42____ --> n_lecole_42_ops_Mylibs
+  n_lecole_42____ --> n_lecole_42_ml_agentic
+  n_lecole_42____ --> n_lecole_42_ml_datascience
+  n_lecole_42____ --> n_lecole_42_ml_machinelearning
+  n_lecole_42____ --> n_lecole_42_ops_mylibs
   n_lecole_42____ --> n_lecole_42_projects
   n__git_repos_master --> n_group_6_Projects
   n_group_6_Projects --> n_Projects____
-  n_Projects____ --> n_group_6_Projects_DuckPeng
-  n_group_6_Projects_DuckPeng --> n_DuckPeng____
   n_Projects____ --> n_lib_chronos
   n_Projects____ --> n_Projects_endeavours
   n__git_repos_master --> n_group_7_Others
+  n_group_7_Others --> n__db___
   n_group_7_Others --> n__front_html___
-  n_group_7_Others --> n__git_lfs____
   n_group_7_Others --> n_diegonmarcos
   n_group_7_Others --> n_diegonmarcos_github_io
   n__git_repos_master --> n_group_8_Archived

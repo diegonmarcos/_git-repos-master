@@ -8681,6 +8681,43 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
           - `README.md` · 319 B
   - 📁 **4.HardTech/** (group)
     - **HardTech-___/** (hub)
+      - **[hardtech-db-models](https://github.com/diegonmarcos/hardtech-db-models)** · 🌐 public
+        - 📁 `architecture`
+          - 📁 `skp`
+            - `campidoglio-palazzo-senatorio-roma.skp` · 132 B
+        - 📁 `boats`
+          - 📁 `glb`
+            - `house-boat.view.glb` · 132 B
+            - `one-lilo-36m-sailing-yacht.view.glb` · 132 B
+          - 📁 `iges`
+            - `one-lilo-36m-sailing-yacht.igs` · 133 B
+          - 📁 `obj`
+            - `house-boat.colours.json` · 283 B
+            - `house-boat.obj` · 132 B
+          - 📁 `photos`
+            - `house-boat-1.jpg` · 69.4 KiB
+            - `house-boat-2.jpg` · 134.1 KiB
+            - `house-boat-3.jpg` · 133.7 KiB
+            - `house-boat-4.jpg` · 155.1 KiB
+            - `house-boat-5.jpg` · 132.3 KiB
+            - `house-boat-6.jpg` · 197.0 KiB
+            - `house-boat-7.jpg` · 58.4 KiB
+        - 📁 `mechanics`
+          - 📁 `glb`
+            - `dji-s900-hex-rotor-drone.view.glb` · 132 B
+          - 📁 `photos`
+            - `dji-s900-hex-rotor-drone.jpg` · 97.7 KiB
+          - 📁 `step`
+            - `dji-s900-hex-rotor-drone.step` · 133 B
+        - 📁 `tools`
+          - `brep2glb-parts.mjs` · 1.4 KiB
+          - `brep2glb.mjs` · 4.4 KiB
+          - `obj2glb.mjs` · 4.5 KiB
+          - `tess.js` · 5.9 KiB
+        - `.gitattributes` · 633 B
+        - `LICENSE` · 1.7 KiB
+        - `models.json` · 4.2 KiB
+        - `README.md` · 1.6 KiB
       - **[HardTech-DeepXTech](https://github.com/diegonmarcos/HardTech-DeepXTech)** · 🌐 public
         - 📁 `0_hub`
           - 📦 `HardTech-___` (submodule)
@@ -8729,7 +8766,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `README.md` · 2.6 KiB
   - 📁 **5.Lecole-42/** (group)
     - **lecole-42-___/** (hub)
-      - **[lecole-42_back-Algo](https://github.com/diegonmarcos/lecole-42_back-Algo)** · 🌐 public
+      - **[lecole-42_back-algo](https://github.com/diegonmarcos/lecole-42_back-algo)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -8781,7 +8818,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 961 B
         - `readme.md` · 1.6 KiB
-      - **[lecole-42_back-Graphic](https://github.com/diegonmarcos/lecole-42_back-Graphic)** · 🌐 public
+      - **[lecole-42_back-graphic](https://github.com/diegonmarcos/lecole-42_back-graphic)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -8807,7 +8844,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 961 B
         - `readme.md` · 1.1 KiB
-      - **[lecole-42_back-System](https://github.com/diegonmarcos/lecole-42_back-System)** · 🌐 public
+      - **[lecole-42_back-system](https://github.com/diegonmarcos/lecole-42_back-system)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -8857,7 +8894,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 961 B
         - `readme.md` · 2.2 KiB
-      - **[lecole-42_cyber-Cyberwarfare](https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare)** · 🌐 public
+      - **[lecole-42_cyber-cyberwarfare](https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -8868,7 +8905,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSING.md` · 961 B
         - `README.md` · 15 B
       - **[lecole-42_dev](https://github.com/diegonmarcos/lecole-42_dev)** · 🔒 private
-      - **[lecole-42_ml-Agentic](https://github.com/diegonmarcos/lecole-42_ml-Agentic)** · 🌐 public
+      - **[lecole-42_ml-agentic](https://github.com/diegonmarcos/lecole-42_ml-agentic)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `.github`
@@ -9041,7 +9078,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `pyproject.toml` · 911 B
         - `README.md` · 8.5 KiB
         - `requirements.txt` · 3.1 KiB
-      - **[lecole-42_ml-DataScience](https://github.com/diegonmarcos/lecole-42_ml-DataScience)** · 🌐 public
+      - **[lecole-42_ml-datascience](https://github.com/diegonmarcos/lecole-42_ml-datascience)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -9052,7 +9089,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSING.md` · 961 B
         - `README.md` · 9.3 KiB
         - `risk_analysis_1.ipynb` · 1.6 MiB
-      - **[lecole-42_ml-MachineLearning](https://github.com/diegonmarcos/lecole-42_ml-MachineLearning)** · 🌐 public
+      - **[lecole-42_ml-machinelearning](https://github.com/diegonmarcos/lecole-42_ml-machinelearning)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -9081,7 +9118,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `README.md` · 13.6 KiB
         - `UI_DESIGN.md` · 49.4 KiB
         - `VPS_PROVIDERS.md` · 21.9 KiB
-      - **[lecole-42_ops-Mylibs](https://github.com/diegonmarcos/lecole-42_ops-Mylibs)** · 🌐 public
+      - **[lecole-42_ops-mylibs](https://github.com/diegonmarcos/lecole-42_ops-mylibs)** · 🌐 public
         - 📁 `.claude`
           - `SESSION-SURVIVAL.md` · 1.6 KiB
         - 📁 `0_hub`
@@ -9208,11 +9245,9 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `LICENSE` · 4.5 KiB
         - `LICENSING.md` · 961 B
         - `README.md` · 2.7 KiB
-      - **[lecole-42-projects](https://github.com/diegonmarcos/lecole-42-projects)** · 🔒 private
+      - **[lecole-42_projects](https://github.com/diegonmarcos/lecole-42_projects)** · 🔒 private
   - 📁 **6.Projects/** (group)
     - **Projects-___/** (hub)
-      - 📁 **DuckPeng/** (group)
-        - **DuckPeng-___/** (hub)
       - **[lib-chronos](https://github.com/diegonmarcos/lib-chronos)** · ⚠️ unreadable
       - **[Projects-endeavours](https://github.com/diegonmarcos/Projects-endeavours)** · 🌐 public
         - 📁 `0_hub`
@@ -9275,6 +9310,7 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
         - `README.md` · 501 B
         - `SPLIT-PATHS.txt` · 76 B
   - 📁 **7.Others/** (group)
+    - **[_db___](https://github.com/diegonmarcos/_db___)** · 🔒 private
     - **[_front-html___](https://github.com/diegonmarcos/_front-html___)** · 🌐 public
       - 📁 `.github`
         - 📁 `workflows`
@@ -9286,7 +9322,6 @@ Legend: 📁 folder · 📦 submodule · 🔗 symlink (→ target) · sizes from
       - `pages.json` · 602 B
       - 📦 `profile` (submodule)
       - `README.md` · 1006 B
-    - **[_git-lfs____](https://github.com/diegonmarcos/_git-lfs____)** · 🔒 private
     - **[diegonmarcos](https://github.com/diegonmarcos/diegonmarcos)** · 🌐 public
       - 📁 `.claude`
         - `SESSION-SURVIVAL.md` · 1.6 KiB

@@ -37,5 +37,6 @@ GitHub: https://github.com/diegonmarcos/HardTech-___
 
 ## Children
 
+- [[hardtech-db-models]]
 - [[HardTech-DeepXTech]]
 - [[HardTech-Stack-CAD-Simulators]]

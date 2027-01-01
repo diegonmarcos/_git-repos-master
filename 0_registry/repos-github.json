@@ -892,6 +892,24 @@
       "description": "DeepSc tools: agentic CAD (MCP) and more"
     },
     {
+      "family": "CAD",
+      "name": "hardtech-db-models",
+      "url": "https://github.com/diegonmarcos/hardtech-db-models",
+      "role": "",
+      "visibility": "public",
+      "project": "Stack-CAD-Simulators",
+      "field": "HardTech",
+      "developer": "Stark.x",
+      "code": "4.3.1.2",
+      "area_code": "4",
+      "project_code": "4.3",
+      "family_code": "4.3.1",
+      "registry_name": "hardtech-db-models",
+      "hub": "HardTech-___",
+      "farm": "4.HardTech",
+      "description": "Hardtech-CAD model library (Boats, Architecture): CAD/BIM models in Git LFS with a models.json manifest"
+    },
+    {
       "family": "Hub",
       "name": "lecole-42-___",
       "url": "https://github.com/diegonmarcos/lecole-42-___",
@@ -911,8 +929,8 @@
     },
     {
       "family": "Back",
-      "name": "lecole-42_back-Algo",
-      "url": "https://github.com/diegonmarcos/lecole-42_back-Algo",
+      "name": "lecole-42_back-algo",
+      "url": "https://github.com/diegonmarcos/lecole-42_back-algo",
       "role": "",
       "visibility": "public",
       "project": "42-algo",
@@ -923,15 +941,15 @@
       "area_code": "5",
       "project_code": "5.1",
       "family_code": "5.1.1",
-      "registry_name": "lecole-42_back-Algo",
+      "registry_name": "lecole-42_back-algo",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "where dead-ends are just recursive detours and you will try to overcome stack overflows with a `ulimit - s unlimited`"
     },
     {
       "family": "Back",
-      "name": "lecole-42_back-Graphic",
-      "url": "https://github.com/diegonmarcos/lecole-42_back-Graphic",
+      "name": "lecole-42_back-graphic",
+      "url": "https://github.com/diegonmarcos/lecole-42_back-graphic",
       "role": "",
       "visibility": "public",
       "project": "42-graphic",
@@ -942,15 +960,15 @@
       "area_code": "5",
       "project_code": "5.2",
       "family_code": "5.2.1",
-      "registry_name": "lecole-42_back-Graphic",
+      "registry_name": "lecole-42_back-graphic",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "Filling Wireframes, rendering matrixes and applying ray tracing one pixel at a time, until the GPU begs for mercy."
     },
     {
       "family": "Back",
-      "name": "lecole-42_back-System",
-      "url": "https://github.com/diegonmarcos/lecole-42_back-System",
+      "name": "lecole-42_back-system",
+      "url": "https://github.com/diegonmarcos/lecole-42_back-system",
       "role": "",
       "visibility": "public",
       "project": "42-system",
@@ -961,15 +979,15 @@
       "area_code": "5",
       "project_code": "5.3",
       "family_code": "5.3.1",
-      "registry_name": "lecole-42_back-System",
+      "registry_name": "lecole-42_back-system",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "The Unix Alchemist: Transmuting recursive pipes into web servers and containers into… well, more containers.\""
     },
     {
       "family": "Ops",
-      "name": "lecole-42_ops-Mylibs",
-      "url": "https://github.com/diegonmarcos/lecole-42_ops-Mylibs",
+      "name": "lecole-42_ops-mylibs",
+      "url": "https://github.com/diegonmarcos/lecole-42_ops-mylibs",
       "role": "",
       "visibility": "public",
       "project": "42-mylibs",
@@ -980,15 +998,15 @@
       "area_code": "5",
       "project_code": "5.4",
       "family_code": "5.4.1",
-      "registry_name": "lecole-42_ops-Mylibs",
+      "registry_name": "lecole-42_ops-mylibs",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "__\"Every library has its first book, but not the last\"__: MyLibC, MylibC++, MyTools, for Memory Management and Data Manipulation."
     },
     {
       "family": "Curriculum",
-      "name": "lecole-42-projects",
-      "url": "https://github.com/diegonmarcos/lecole-42-projects",
+      "name": "lecole-42_projects",
+      "url": "https://github.com/diegonmarcos/lecole-42_projects",
       "role": "",
       "visibility": "private",
       "project": "42-projects",
@@ -999,15 +1017,15 @@
       "area_code": "5",
       "project_code": "5.5",
       "family_code": "5.5.1",
-      "registry_name": "lecole-42-projects",
+      "registry_name": "lecole-42_projects",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": ""
     },
     {
       "family": "ML",
-      "name": "lecole-42_ml-Agentic",
-      "url": "https://github.com/diegonmarcos/lecole-42_ml-Agentic",
+      "name": "lecole-42_ml-agentic",
+      "url": "https://github.com/diegonmarcos/lecole-42_ml-agentic",
       "role": "",
       "visibility": "public",
       "project": "42-agentic",
@@ -1018,15 +1036,15 @@
       "area_code": "5",
       "project_code": "5.6",
       "family_code": "5.6.1",
-      "registry_name": "lecole-42_ml-Agentic",
+      "registry_name": "lecole-42_ml-agentic",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "It's basically a highly-paid, very fast committee of AIs arguing until a solution pops out."
     },
     {
       "family": "ML",
-      "name": "lecole-42_ml-DataScience",
-      "url": "https://github.com/diegonmarcos/lecole-42_ml-DataScience",
+      "name": "lecole-42_ml-datascience",
+      "url": "https://github.com/diegonmarcos/lecole-42_ml-datascience",
       "role": "",
       "visibility": "public",
       "project": "42-datascience",
@@ -1037,15 +1055,15 @@
       "area_code": "5",
       "project_code": "5.7",
       "family_code": "5.7.1",
-      "registry_name": "lecole-42_ml-DataScience",
+      "registry_name": "lecole-42_ml-datascience",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "Notebooks > Excel - for people who prefer code cells to pivot tables (and occasional chaos)."
     },
     {
       "family": "ML",
-      "name": "lecole-42_ml-MachineLearning",
-      "url": "https://github.com/diegonmarcos/lecole-42_ml-MachineLearning",
+      "name": "lecole-42_ml-machinelearning",
+      "url": "https://github.com/diegonmarcos/lecole-42_ml-machinelearning",
       "role": "",
       "visibility": "public",
       "project": "42-machinelearning",
@@ -1056,15 +1074,15 @@
       "area_code": "5",
       "project_code": "5.8",
       "family_code": "5.8.1",
-      "registry_name": "lecole-42_ml-MachineLearning",
+      "registry_name": "lecole-42_ml-machinelearning",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": "\"Where I teach computers to be smart so I don't have to be.\""
     },
     {
       "family": "Cyber",
-      "name": "lecole-42_cyber-Cyberwarfare",
-      "url": "https://github.com/diegonmarcos/lecole-42_cyber-Cyberwarfare",
+      "name": "lecole-42_cyber-cyberwarfare",
+      "url": "https://github.com/diegonmarcos/lecole-42_cyber-cyberwarfare",
       "role": "",
       "visibility": "public",
       "project": "42-cyberwarfare",
@@ -1075,7 +1093,7 @@
       "area_code": "5",
       "project_code": "5.9",
       "family_code": "5.9.1",
-      "registry_name": "lecole-42_cyber-Cyberwarfare",
+      "registry_name": "lecole-42_cyber-cyberwarfare",
       "hub": "lecole-42-___",
       "farm": "5.Lecole-42",
       "description": ""
@@ -1136,24 +1154,6 @@
       "description": "Front group a_Companies (split from front-projects, #1072)"
     },
     {
-      "family": "Hub",
-      "name": "DuckPeng-___",
-      "url": "https://github.com/diegonmarcos/DuckPeng-___",
-      "role": "hub",
-      "visibility": "public",
-      "project": "DuckPeng",
-      "field": "Projects",
-      "developer": "Leaf.y",
-      "code": "6.2.0",
-      "area_code": "6",
-      "project_code": "6.2",
-      "family_code": null,
-      "registry_name": "DuckPeng-___",
-      "hub": "Projects-___",
-      "farm": "6.Projects/DuckPeng",
-      "description": "DuckPeng — hub: CG, Cloud and LeafY"
-    },
-    {
       "family": "Library-KG",
       "name": "lib-chronos",
       "url": "https://github.com/diegonmarcos/lib-chronos",
@@ -1162,10 +1162,10 @@
       "project": "Library-KG",
       "field": "Projects",
       "developer": "Projects",
-      "code": "6.3.1.1",
+      "code": "6.2.1.1",
       "area_code": "6",
-      "project_code": "6.3",
-      "family_code": "6.3.1",
+      "project_code": "6.2",
+      "family_code": "6.2.1",
       "registry_name": "lib-chronos",
       "hub": "Projects-___",
       "farm": "6.Projects",
@@ -1223,12 +1223,12 @@
       "registry_name": "_front-html___",
       "hub": null,
       "farm": "7.Others",
-      "description": "Hub of the owner's GitHub Pages sites: submodules plus the generated pages.json."
+      "description": "Hub of every HTML repo of any family that deploys pages: submodules plus the generated pages.json."
     },
     {
       "family": "Deployer",
-      "name": "_git-lfs____",
-      "url": "https://github.com/diegonmarcos/_git-lfs____",
+      "name": "_db___",
+      "url": "https://github.com/diegonmarcos/_db___",
       "role": "hub",
       "visibility": "private",
       "project": "Pages",
@@ -1238,10 +1238,10 @@
       "area_code": "7",
       "project_code": "7.2",
       "family_code": "7.2.1",
-      "registry_name": "_git-lfs____",
+      "registry_name": "_db___",
       "hub": null,
       "farm": "7.Others",
-      "description": "Hub of every owner repo that uses Git LFS: submodules plus the generated lfs-repos.json and index."
+      "description": "Private hub of every owner repo that holds data rather than code: submodules plus the generated db-repos.json and index."
     },
     {
       "family": "Hub",
@@ -2205,7 +2205,7 @@
       "description": "HardTech: deep science projects and CAD / simulation tools.",
       "hub": "HardTech-___",
       "farm": "4.HardTech",
-      "repos_count": 3,
+      "repos_count": 4,
       "children": [
         {
           "code": "4.1",
@@ -2259,7 +2259,7 @@
           "description": "Agentic CAD (MCP) and simulators.",
           "hub": null,
           "farm": "4.HardTech",
-          "repos_count": 1,
+          "repos_count": 2,
           "children": [
             {
               "code": "4.3.1",
@@ -2270,9 +2270,10 @@
               "description": "",
               "hub": null,
               "farm": "4.HardTech",
-              "repos_count": 1,
+              "repos_count": 2,
               "repos": [
-                "HardTech-Stack-CAD-Simulators"
+                "HardTech-Stack-CAD-Simulators",
+                "hardtech-db-models"
               ]
             }
           ]
@@ -2319,7 +2320,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_back-Algo"
+                "lecole-42_back-algo"
               ]
             }
           ]
@@ -2348,7 +2349,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_back-Graphic"
+                "lecole-42_back-graphic"
               ]
             }
           ]
@@ -2377,7 +2378,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_back-System"
+                "lecole-42_back-system"
               ]
             }
           ]
@@ -2406,7 +2407,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_ops-Mylibs"
+                "lecole-42_ops-mylibs"
               ]
             }
           ]
@@ -2435,7 +2436,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42-projects"
+                "lecole-42_projects"
               ]
             }
           ]
@@ -2464,7 +2465,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_ml-Agentic"
+                "lecole-42_ml-agentic"
               ]
             }
           ]
@@ -2493,7 +2494,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_ml-DataScience"
+                "lecole-42_ml-datascience"
               ]
             }
           ]
@@ -2522,7 +2523,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_ml-MachineLearning"
+                "lecole-42_ml-machinelearning"
               ]
             }
           ]
@@ -2551,7 +2552,7 @@
               "farm": "5.Lecole-42",
               "repos_count": 1,
               "repos": [
-                "lecole-42_cyber-Cyberwarfare"
+                "lecole-42_cyber-cyberwarfare"
               ]
             }
           ]
@@ -2598,10 +2599,10 @@
         "lnktree"
       ],
       "developer": "Projects",
-      "description": "Projects (formerly Front): endeavours, lab tools and DuckPeng.",
+      "description": "Projects (formerly Front): endeavours and lab tools.",
       "hub": "Projects-___",
       "farm": "6.Projects",
-      "repos_count": 4,
+      "repos_count": 3,
       "children": [
         {
           "code": "6.1",
@@ -2634,19 +2635,6 @@
         {
           "code": "6.2",
           "kind": "project",
-          "name": "DuckPeng",
-          "label": "DuckPeng",
-          "icon": "🦆",
-          "developer": "Leaf.y",
-          "description": "DuckPeng hub: cross-links CG, Cloud and LeafY (no member repos of its own).",
-          "hub": "DuckPeng-___",
-          "farm": "6.Projects/DuckPeng",
-          "repos_count": 1,
-          "children": []
-        },
-        {
-          "code": "6.3",
-          "kind": "project",
           "name": "Library-KG",
           "label": "Library-KG",
           "icon": "📚",
@@ -2657,7 +2645,7 @@
           "repos_count": 1,
           "children": [
             {
-              "code": "6.3.1",
+              "code": "6.2.1",
               "kind": "family",
               "name": "Library-KG",
               "label": "Library-KG",
@@ -2740,7 +2728,7 @@
               "repos": [
                 "diegonmarcos.github.io",
                 "_front-html___",
-                "_git-lfs____"
+                "_db___"
               ]
             }
           ]

@@ -6,8 +6,8 @@
       "label": "6 Projects",
       "x": 0,
       "y": 0,
-      "width": 780,
-      "height": 770,
+      "width": 820,
+      "height": 480,
       "color": "5"
     },
     {
@@ -53,39 +53,19 @@
     {
       "id": "b4954e32bd0cc846",
       "type": "group",
-      "label": "6.2 DuckPeng",
+      "label": "6.2 Library-KG",
       "x": 420,
       "y": 190,
-      "width": 340,
-      "height": 210,
-      "color": "5"
-    },
-    {
-      "id": "5d3797d38da1183a",
-      "type": "text",
-      "text": "**DuckPeng-___**\nhub · 🌐 public · 6.2.0\nDuckPeng — hub: CG, Cloud and LeafY\n[GitHub](https://github.com/diegonmarcos/DuckPeng-___)",
-      "x": 440,
-      "y": 230,
-      "width": 300,
-      "height": 130,
-      "color": "6"
-    },
-    {
-      "id": "2a345d0fe3437195",
-      "type": "group",
-      "label": "6.3 Library-KG",
-      "x": 20,
-      "y": 480,
       "width": 380,
       "height": 270,
       "color": "5"
     },
     {
-      "id": "618f5cc1ad0a4cc8",
+      "id": "2c0dca6696d64da6",
       "type": "group",
-      "label": "6.3.1 Library-KG",
-      "x": 40,
-      "y": 520,
+      "label": "6.2.1 Library-KG",
+      "x": 440,
+      "y": 230,
       "width": 340,
       "height": 210,
       "color": "2"
@@ -93,9 +73,9 @@
     {
       "id": "78b66e278afa4897",
       "type": "text",
-      "text": "**lib-chronos**\ncode · 🌐 public · 6.3.1.1\nChronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum.\n[GitHub](https://github.com/diegonmarcos/lib-chronos)",
-      "x": 60,
-      "y": 560,
+      "text": "**lib-chronos**\nhtml · 🌐 public · 6.2.1.1\nChronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum.\n[GitHub](https://github.com/diegonmarcos/lib-chronos)",
+      "x": 460,
+      "y": 270,
       "width": 300,
       "height": 130,
       "color": "4"
@@ -104,7 +84,7 @@
       "id": "f5b3f8512116ae27",
       "type": "link",
       "url": "https://github.com/diegonmarcos/Projects-___",
-      "x": 860,
+      "x": 900,
       "y": 40,
       "width": 320,
       "height": 60,
@@ -114,7 +94,7 @@
       "id": "8612e3efd3fbecd9",
       "type": "link",
       "url": "https://diegonmarcos.github.io/",
-      "x": 860,
+      "x": 900,
       "y": 120,
       "width": 320,
       "height": 60,
@@ -124,7 +104,7 @@
       "id": "7924b49a076fa6ed",
       "type": "link",
       "url": "https://raw.githubusercontent.com/diegonmarcos/Projects-___/main/README.html",
-      "x": 860,
+      "x": 900,
       "y": 200,
       "width": 320,
       "height": 60,
@@ -133,7 +113,7 @@
     {
       "id": "f9bd6dfa0b0a2716",
       "type": "text",
-      "x": 860,
+      "x": 900,
       "y": -110,
       "width": 320,
       "height": 120,
@@ -178,19 +158,11 @@
       "color": "3"
     },
     {
-      "id": "eb3279431b1daa14",
-      "fromNode": "5ab601447e1b2e71",
-      "fromSide": "right",
-      "toNode": "5d3797d38da1183a",
-      "toSide": "left",
-      "color": "3"
-    },
-    {
       "id": "02d2690047264b36",
       "fromNode": "5ab601447e1b2e71",
-      "fromSide": "bottom",
+      "fromSide": "right",
       "toNode": "78b66e278afa4897",
-      "toSide": "top",
+      "toSide": "left",
       "color": "3"
     }
   ]

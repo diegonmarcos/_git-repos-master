@@ -4,10 +4,10 @@
  "source": "GitHub REST /repos/{owner}/{repo}/commits (full history, author date, UTC day; merges included; README deploy commits excluded)",
  "fetched": "2026-12-31T19:00:02Z",
  "private_policy": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published",
- "repos_total": 79,
+ "repos_total": 80,
  "repos_included": 60,
- "repos_excluded": 19,
- "total": 37359,
+ "repos_excluded": 20,
+ "total": 37297,
  "days": {
   "2024-06-15": 24,
   "2024-06-16": 7,
@@ -434,36 +434,36 @@
   "2026-10-24": 141,
   "2026-10-25": 244,
   "2026-10-26": 93,
-  "2026-10-27": 57,
-  "2026-10-28": 403,
-  "2026-10-29": 445,
-  "2026-10-30": 376,
+  "2026-10-27": 56,
+  "2026-10-28": 398,
+  "2026-10-29": 436,
+  "2026-10-30": 373,
   "2026-10-31": 415,
-  "2026-11-01": 114,
+  "2026-11-01": 115,
   "2026-11-02": 3,
-  "2026-11-03": 159,
-  "2026-11-04": 298,
+  "2026-11-03": 160,
+  "2026-11-04": 297,
   "2026-11-05": 213,
-  "2026-11-06": 290,
+  "2026-11-06": 289,
   "2026-11-07": 91,
   "2026-11-08": 50,
   "2026-11-09": 3,
   "2026-11-10": 55,
   "2026-11-11": 139,
-  "2026-11-12": 282,
+  "2026-11-12": 284,
   "2026-11-13": 366,
   "2026-11-14": 93,
   "2026-11-15": 49,
   "2026-11-16": 75,
-  "2026-11-17": 216,
-  "2026-11-18": 399,
+  "2026-11-17": 215,
+  "2026-11-18": 398,
   "2026-11-19": 119,
   "2026-11-20": 91,
   "2026-11-21": 109,
   "2026-11-22": 131,
   "2026-11-23": 105,
   "2026-11-24": 240,
-  "2026-11-25": 639,
+  "2026-11-25": 632,
   "2026-11-26": 121,
   "2026-11-27": 302,
   "2026-11-28": 104,
@@ -480,26 +480,26 @@
   "2026-12-09": 213,
   "2026-12-10": 25,
   "2026-12-11": 231,
-  "2026-12-12": 238,
+  "2026-12-12": 237,
   "2026-12-13": 28,
-  "2026-12-14": 270,
+  "2026-12-14": 267,
   "2026-12-15": 123,
-  "2026-12-16": 389,
+  "2026-12-16": 388,
   "2026-12-17": 389,
-  "2026-12-18": 348,
+  "2026-12-18": 347,
   "2026-12-19": 474,
   "2026-12-20": 10,
   "2026-12-21": 11,
-  "2026-12-22": 333,
-  "2026-12-23": 946,
-  "2026-12-24": 169,
-  "2026-12-25": 1252,
-  "2026-12-26": 656,
+  "2026-12-22": 332,
+  "2026-12-23": 940,
+  "2026-12-24": 168,
+  "2026-12-25": 1243,
+  "2026-12-26": 653,
   "2026-12-27": 11,
   "2026-12-28": 12,
-  "2026-12-29": 620,
-  "2026-12-30": 1876,
-  "2026-12-31": 796
+  "2026-12-29": 617,
+  "2026-12-30": 1872,
+  "2026-12-31": 792
  },
  "folders_skipped": [
   {
@@ -961,6 +961,21 @@
    }
   },
   {
+   "name": "hardtech-db-models",
+   "area": "HardTech",
+   "area_code": "4",
+   "project": "Stack-CAD-Simulators",
+   "project_code": "4.3",
+   "visibility": "public",
+   "included": true,
+   "total": 4,
+   "days": {
+    "2026-11-01": 1,
+    "2026-11-03": 1,
+    "2026-11-12": 2
+   }
+  },
+  {
    "name": "Projects-___",
    "area": "Projects",
    "area_code": "6",
@@ -988,39 +1003,6 @@
     "2026-11-04": 1,
     "2026-11-06": 1,
     "2026-11-12": 1,
-    "2026-11-17": 1,
-    "2026-11-18": 1,
-    "2026-11-25": 7,
-    "2026-12-12": 1,
-    "2026-12-14": 3,
-    "2026-12-16": 1,
-    "2026-12-18": 1,
-    "2026-12-22": 1,
-    "2026-12-23": 6,
-    "2026-12-24": 1,
-    "2026-12-25": 9,
-    "2026-12-26": 3,
-    "2026-12-29": 3,
-    "2026-12-30": 4,
-    "2026-12-31": 4
-   }
-  },
-  {
-   "name": "DuckPeng-___",
-   "area": "Projects",
-   "area_code": "6",
-   "project": "DuckPeng",
-   "project_code": "6.2",
-   "visibility": "public",
-   "included": true,
-   "total": 66,
-   "days": {
-    "2026-10-27": 1,
-    "2026-10-28": 5,
-    "2026-10-29": 9,
-    "2026-10-30": 3,
-    "2026-11-04": 1,
-    "2026-11-06": 1,
     "2026-11-17": 1,
     "2026-11-18": 1,
     "2026-11-25": 7,
@@ -1074,7 +1056,7 @@
    "area": "Projects",
    "area_code": "6",
    "project": "Library-KG",
-   "project_code": "6.3",
+   "project_code": "6.2",
    "visibility": "public",
    "included": true,
    "total": 49,
@@ -1716,6 +1698,16 @@
   },
   {
    "name": "cloud-me-pvt-vault",
+   "area": "Unix",
+   "area_code": "1",
+   "project": "Cloud-Me",
+   "project_code": "1.2",
+   "visibility": "private",
+   "included": false,
+   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
+  },
+  {
+   "name": "cloud-me_buro",
    "area": "Unix",
    "area_code": "1",
    "project": "Cloud-Me",
@@ -2982,17 +2974,7 @@
    }
   },
   {
-   "name": "lecole-42-projects",
-   "area": "42",
-   "area_code": "5",
-   "project": "42-projects",
-   "project_code": "5.5",
-   "visibility": "private",
-   "included": false,
-   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
-  },
-  {
-   "name": "lecole-42_back-Algo",
+   "name": "lecole-42_back-algo",
    "area": "42",
    "area_code": "5",
    "project": "42-algo",
@@ -3051,7 +3033,7 @@
    }
   },
   {
-   "name": "lecole-42_back-Graphic",
+   "name": "lecole-42_back-graphic",
    "area": "42",
    "area_code": "5",
    "project": "42-graphic",
@@ -3106,7 +3088,7 @@
    }
   },
   {
-   "name": "lecole-42_back-System",
+   "name": "lecole-42_back-system",
    "area": "42",
    "area_code": "5",
    "project": "42-system",
@@ -3178,7 +3160,7 @@
    }
   },
   {
-   "name": "lecole-42_cyber-Cyberwarfare",
+   "name": "lecole-42_cyber-cyberwarfare",
    "area": "42",
    "area_code": "5",
    "project": "42-cyberwarfare",
@@ -3218,7 +3200,7 @@
    "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
   },
   {
-   "name": "lecole-42_ml-Agentic",
+   "name": "lecole-42_ml-agentic",
    "area": "42",
    "area_code": "5",
    "project": "42-agentic",
@@ -3256,7 +3238,7 @@
    }
   },
   {
-   "name": "lecole-42_ml-DataScience",
+   "name": "lecole-42_ml-datascience",
    "area": "42",
    "area_code": "5",
    "project": "42-datascience",
@@ -3286,7 +3268,7 @@
    }
   },
   {
-   "name": "lecole-42_ml-MachineLearning",
+   "name": "lecole-42_ml-machinelearning",
    "area": "42",
    "area_code": "5",
    "project": "42-machinelearning",
@@ -3317,7 +3299,7 @@
    }
   },
   {
-   "name": "lecole-42_ops-Mylibs",
+   "name": "lecole-42_ops-mylibs",
    "area": "42",
    "area_code": "5",
    "project": "42-mylibs",
@@ -3423,6 +3405,16 @@
     "2026-12-30": 4,
     "2026-12-31": 4
    }
+  },
+  {
+   "name": "lecole-42_projects",
+   "area": "42",
+   "area_code": "5",
+   "project": "42-projects",
+   "project_code": "5.5",
+   "visibility": "private",
+   "included": false,
+   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
   },
   {
    "name": "z-archived-___",
@@ -3692,6 +3684,16 @@
    }
   },
   {
+   "name": "_db___",
+   "area": "Others",
+   "area_code": "7",
+   "project": "Pages",
+   "project_code": "7.2",
+   "visibility": "private",
+   "included": false,
+   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
+  },
+  {
    "name": "_front-html___",
    "area": "Others",
    "area_code": "7",
@@ -3718,16 +3720,6 @@
     "2026-12-30": 4,
     "2026-12-31": 4
    }
-  },
-  {
-   "name": "_git-lfs____",
-   "area": "Others",
-   "area_code": "7",
-   "project": "Pages",
-   "project_code": "7.2",
-   "visibility": "private",
-   "included": false,
-   "reason": "private repo: #1973 keeps private commit data out of the public _git-repos-master (scratch file only), so its per-day counts are not published"
   },
   {
    "name": "diegonmarcos",

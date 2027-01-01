@@ -636,6 +636,12 @@
         "lfs": {
           "const": true
         },
+        "data": {
+          "const": true
+        },
+        "pages": {
+          "const": true
+        },
         "school": {
           "const": "42"
         },
@@ -718,6 +724,8 @@
         "role": true,
         "group": true,
         "lfs": true,
+        "data": true,
+        "pages": true,
         "school": true,
         "status": true,
         "parts": true,
@@ -751,6 +759,8 @@
         "role": true,
         "group": true,
         "lfs": true,
+        "data": true,
+        "pages": true,
         "school": true,
         "status": true,
         "parts": true,

@@ -35,3 +35,5 @@ Hub: [[HardTech-___]]
 Group: [[4.HardTech]]
 
 GitHub: https://github.com/diegonmarcos/HardTech-Stack-CAD-Simulators
+
+Related (Stack-CAD-Simulators): [[hardtech-db-models]]
