@@ -820,7 +820,7 @@ else
 fi
 
 # #2545 the AGI catalog carries the fragments each inject hook adds, so the router-first reminder shows on the Hooks pages
-injected() { python3 -c 'import importlib.util,sys; s=importlib.util.spec_from_file_location("g",sys.argv[1]); g=importlib.util.module_from_spec(s); s.loader.exec_module(g); print(",".join(r["name"] for r in g.injects(sys.argv[2])))' "$SOT/gen-agi-context.py" "$1"; }
+injected() { PYTHONDONTWRITEBYTECODE=1 python3 -c 'import importlib.util,sys; s=importlib.util.spec_from_file_location("g",sys.argv[1]); g=importlib.util.module_from_spec(s); s.loader.exec_module(g); print(",".join(r["name"] for r in g.injects(sys.argv[2])))' "$SOT/gen-agi-context.py" "$1"; }
 check "the AGI catalog lists the router-first fragment on the UserPromptSubmit inject hook" "$(injected 'hook-engine.sh inject UserPromptSubmit' | grep -c router-first)" 1
 check "a guard wiring injects nothing into the AGI catalog" "$(injected 'hook-engine.sh guard')" ""
 
