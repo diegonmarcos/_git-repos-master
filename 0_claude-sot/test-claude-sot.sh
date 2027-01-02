@@ -819,6 +819,11 @@ else
   echo "skip — no cloud-me-pvt-my-ai checkout with the framework guard beside this repo"
 fi
 
+# #2545 the AGI catalog carries the fragments each inject hook adds, so the router-first reminder shows on the Hooks pages
+injected() { python3 -c 'import importlib.util,sys; s=importlib.util.spec_from_file_location("g",sys.argv[1]); g=importlib.util.module_from_spec(s); s.loader.exec_module(g); print(",".join(r["name"] for r in g.injects(sys.argv[2])))' "$SOT/gen-agi-context.py" "$1"; }
+check "the AGI catalog lists the router-first fragment on the UserPromptSubmit inject hook" "$(injected 'hook-engine.sh inject UserPromptSubmit' | grep -c router-first)" 1
+check "a guard wiring injects nothing into the AGI catalog" "$(injected 'hook-engine.sh guard')" ""
+
 # ── agent tracker (#2219 session heartbeat, #2330 sessions + subagents): behaviour against a fake endpoint, the wiring, and every carrier ──
 check "agent-tracker.sh tests (every event, throttle, privacy, never fails; fake endpoint) are green" \
   "$(bash "$SOT/cloud-marketplace/c3-infra/hooks/tests/agent-tracker.sh" >/dev/null 2>&1 && echo yes || echo no)" yes

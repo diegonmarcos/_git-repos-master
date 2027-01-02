@@ -137,6 +137,16 @@ def header(path):
     return "\n".join(lines).strip()
 
 
+def injects(script):
+    """#2545 The fragments hook-engine.sh adds when [script] is one of its inject wirings: one row per registry rule of that event."""
+    mode = script.split()
+    if mode[:2] != ["hook-engine.sh", "inject"]:
+        return []
+    registry = load(os.path.join(PLUGIN, "profiles/shared/hooks/principles/hooks-rules.json"))
+    return [{"name": os.path.splitext(os.path.basename(r["fragment"]))[0], "rule": r["id"], "fragment": r["fragment"], "tier": t, "reason": r.get("reason", "")}
+            for r in registry["rules"] if r["level"] == "inject" for t in r["tiers"] if t.split(":")[0] == mode[2]]
+
+
 LOADED_BY = {"shared": ["orchestration", "agent"], "orchestration": ["orchestration"], "agent": ["agent"], "packs": ["on demand"]}
 
 
@@ -166,6 +176,8 @@ def build_items(manifest, version):
             row.update(category=it.get("category", ""), events=w.get("events", it.get("events", [])), matcher=" / ".join(w.get("matcher", [])),
                        timeout=max(w.get("timeout", []) or [0]) or None, script=it["script"], wired_in=w.get("wired_in", []),
                        blocks_or_posts=it.get("blocks_or_posts", ""), header="" if it["id"] == "jev-gate" else header(path))
+            if injects(it["script"]):
+                row["injects"] = injects(it["script"])
         items.append(dict(row, **common))
     items += mcp_items(version)
     return items
