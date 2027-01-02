@@ -3,7 +3,7 @@
 ## Layout
 - `profiles/shared`, `profiles/orchestration`, `profiles/agent` hold rules, skills, hooks (and the lean agent definitions under orchestration/agents); `packs/<name>` hold on-demand skills; ponytail and the claude-api skill are packs that keep their own plugin directory. Why: a worker must not pay for orchestrator context. Guard: tests/profiles.py.
 - `skills/c3-infra/rules/*.md`, `hooks/*.sh` and `0_claude-sot/agents` are links into the profiles; `hooks/hooks.json` stays where the plugin loader reads it; mirrors receive real files. Why: one source, stable paths for sessions. Guard: tests/profiles.py, check-mirrors.sh.
-- `profiles.json` is the manifest: one entry per rule file, skill, hook, agent definition and MCP server, plus the fleet agent catalogue. Why: the UI and the tests read one declaration. Guard: tests/profiles.py.
+- `profiles.json` is the manifest: one entry per rule file, skill, hook, agent definition, MCP server and tool, plus the fleet agent catalogue. Why: the UI and the tests read one declaration. Guard: tests/profiles.py.
 - `parity.json` maps every hook, rule, fragment, skill and agent of the archived plugins to where it lives now; archived plugin manifests sit in `0_claude-sot/z_archive-plugins`. Why: nothing is dropped silently. Guard: tests/profiles.py.
 
 ## Profile detection
@@ -32,6 +32,6 @@ Schema (schemaVersion 1):
 * `categories[]`: id, purpose.
 * `plugins[]`: name, profile, version, description, counts {agents, skills, rules, hooks, mcps}, source, last_deploy.
 * `archived[]`: name, version, description, mapped_to.
-* `items[]`: id, kind (rule|skill|hook|agent|mcp), profile, category (hooks), name, description, why, guard, hard, source, plugin, events, matcher, timeout, script, blocks_or_posts, header, headings, tools, model, start_tokens, loaded_by, version, last_deploy.
+* `items[]`: id, kind (rule|skill|hook|agent|mcp|tool), profile, category (hooks), name, description, why, guard, hard, source, plugin, events, matcher, timeout, script, blocks_or_posts, header, headings, tools, model, start_tokens, loaded_by, version, last_deploy.
 * `fleet_agents[]`: id, name, harness, provider, model, location, container, profile, plugin_wiring, tracker {covered, evidence}, agent_key.
 * `mirror_sync`: checked, in_sync, total, drifted[], checked_at (from a real check-mirrors run; absent when none ran).
